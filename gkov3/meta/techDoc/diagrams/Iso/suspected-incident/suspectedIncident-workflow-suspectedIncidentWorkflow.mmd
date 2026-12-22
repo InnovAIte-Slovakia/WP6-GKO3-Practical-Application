@@ -1,0 +1,7 @@
+stateDiagram-v2
+[*] --> initial: start
+approved --> approved: update
+initial --> approved: approve
+initial --> rejected: reject
+initial --> initial: update
+rejected --> rejected: update

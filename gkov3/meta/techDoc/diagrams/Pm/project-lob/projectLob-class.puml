@@ -1,0 +1,14 @@
+@startuml
+hide circle
+projectLob : Generate Id() : initRule 
+projectLob : _migrationFiltered : json
+projectLob : code : String [512]
+projectLob : domainExpert : String<Ref<gkoUserInfo>> [512]
+projectLob::domainExpert --> gkoUserInfo::code
+projectLob : _migration : json
+projectLob : **name** : String [512]
+projectLob : **project** : String<Ref<project>> [512]
+projectLob::project --> project::code
+projectLob : disabled : Boolean
+projectLob : _migrationSla : json
+@enduml

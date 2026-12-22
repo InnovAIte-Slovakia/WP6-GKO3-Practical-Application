@@ -1,0 +1,10 @@
+@startuml
+hide circle
+company : Generate Id() : initRule 
+company : _migrationFiltered : json
+company : //**code**// : String [512]
+company : _migration : json
+company : **name** : String [512]
+company : disabled : Boolean
+company : _migrationSla : json
+@enduml

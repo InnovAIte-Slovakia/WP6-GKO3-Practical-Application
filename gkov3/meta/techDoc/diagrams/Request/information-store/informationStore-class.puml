@@ -1,0 +1,12 @@
+@startuml
+hide circle
+informationStore : Generate Id() : initRule 
+informationStore : **storeType** : String<Ref<informationStoreType>> [512]
+informationStore::storeType --> informationStoreType::code
+informationStore : _migrationFiltered : json
+informationStore : //**code**// : String [512]
+informationStore : _migration : json
+informationStore : **name** : String [512]
+informationStore : disabled : Boolean
+informationStore : _migrationSla : json
+@enduml

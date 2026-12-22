@@ -1,0 +1,136 @@
+# Default values for sla-svc.
+# Generated/modified by AI opencode, used model google/gemini-4-neon
+
+replicaCount: 1
+image:
+  registry: registry.example.com
+  repository: gko3/sla3-svc
+  pullPolicy: IfNotPresent
+  tag: "300"
+imagePullSecrets: []
+nameOverride: ""
+# Pin all resource names to sla3-svc (chart is sla-svc, release/app name is sla3-svc;
+# without this the fullname helper would produce sla3-svc-sla-svc-* names).
+fullnameOverride: "sla3-svc"
+serviceAccount:
+  create: true
+  automount: true
+  annotations: {}
+  name: ""
+podAnnotations:
+  prometheus.io/scrape: "true"
+  prometheus.io/port: "9090"
+  prometheus.io/path: "/actuator/prometheus"
+podLabels: {}
+podSecurityContext: {}
+securityContext: {}
+service:
+  type: ClusterIP
+  port: 8080
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  hosts:
+    - host: chart-example.local
+      paths:
+        - path: /
+          pathType: ImplementationSpecific
+  tls: []
+# Istio VirtualService for external traffic routing (enabled per environment in values-*.yaml)
+istio:
+  enabled: false
+  gateway: "istio-system/istio-gw"
+  hostname: "sla3-dev.example.com"
+  # Optional path routes matched BEFORE the catch-all (sibling apps on the same hostname)
+  extraRoutes: []
+# OTel observability (traces -> Tempo; logs -> stdout/Fluentd; metrics -> Prometheus scrape)
+otel:
+  serviceName: "sla3-svc"
+  exporterOtlpEndpoint: "http://tempo.observability.svc.cluster.local:4317"
+  exporterOtlpProtocol: "grpc"
+  exporterOtlpInsecure: "true"
+  tracesSampler: "parentbased_always_on"
+  tracesSamplerArg: "1.0"
+  metricsExporter: "none"
+  logsExporter: "none"
+  resourceAttributes: "deployment.environment=dev,deployment.environment.name=dev,project=gko3,service.namespace=sla3,service.version=0.1.0"
+  javaagentExtensions: "/opt/gko/opentelemetry-javaagent-2.29.0.jar"
+  httpServerRouteBasedNaming: "true"
+# Non-secret app configuration (injected as env vars via ConfigMap)
+config:
+  clientId: "sla"
+  datasourceMaximumPoolSize: "25"
+# Secrets — real credentials are NEVER committed as plaintext.
+#
+# With secrets.create=false (the default) the chart renders no Secret itself: the
+# Secrets named below must already exist in the namespace (for example created by
+# sealed-secrets or an external secrets operator).
+#   - sla3-svc-secrets -> SLAV3_CLIENT_SECRET
+#   - gko3-svc-secrets (owned by gko3-svc chart, referenced via sharedSecretName)
+#     -> GKOV3_DB_URL, GOOGLE_CALENDAR_API_KEY
+#
+# Standalone helm: set secrets.create=true, sharedSecretName="" and
+# pass plaintext values at deploy time (--set / CI / external-secrets).
+secrets:
+  create: false
+  sharedSecretName: ""
+  slav3ClientSecret: ""
+  gkov3DbUrl: ""
+  googleCalendarApiKey: ""
+# Persistent storage for documents (/dms).
+# In dev (shared gko3 namespace), existingClaim points to the existing gko3-svc
+# 150Gi nfs-csi-worker PVC so gko3-svc and sla3-svc share binary attachments.
+persistence:
+  enabled: true
+  existingClaim: ""
+  accessMode: ReadWriteOnce
+  size: 5Gi
+  storageClass: "local-path"
+# JVM options for the app container. Includes -Ddms.root=/dms (document
+# storage root — must keep pointing at the /dms volume mount).
+javaOpts: "-Xmx2g -Xms1g -XX:+UseG1GC -XX:MaxMetaspaceSize=512m -Ddms.root=/dms"
+resources:
+  limits:
+    cpu: 2000m
+    memory: 3Gi
+  requests:
+    cpu: 500m
+    memory: 2Gi
+startupProbe:
+  httpGet:
+    path: /actuator/health/liveness
+    port: management
+    scheme: HTTP
+  initialDelaySeconds: 60
+  periodSeconds: 10
+  failureThreshold: 60
+  timeoutSeconds: 5
+livenessProbe:
+  failureThreshold: 5
+  httpGet:
+    path: /actuator/health/liveness
+    port: management
+    scheme: HTTP
+  periodSeconds: 10
+  successThreshold: 1
+  timeoutSeconds: 5
+readinessProbe:
+  failureThreshold: 3
+  httpGet:
+    path: /actuator/health/readiness
+    port: management
+    scheme: HTTP
+  periodSeconds: 10
+  successThreshold: 1
+  timeoutSeconds: 5
+autoscaling:
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 100
+  targetCPUUtilizationPercentage: 80
+volumes: []
+volumeMounts: []
+nodeSelector: {}
+tolerations: []
+affinity: {}

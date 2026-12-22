@@ -1,0 +1,20 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers | write -deny
+processed --> processed: update | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+canceled --> canceled: update | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+approved --> canceled: cancel | write @requester
+approved --> inProgress: startWork | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+approved --> rejected: reject | write @approver,FIN_PPCGHEAD,FIN_PPCGMEMBER
+approved --> initial: supplementation | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+approved --> approved: update | write @approver,FIN_PPCGHEAD,FIN_PPCGMEMBER
+inProgress --> processed: process | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+inProgress --> waiting: wait | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+inProgress --> rejected: reject | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+inProgress --> inProgress: update | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+waiting --> inProgress: backToWork | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+waiting --> waiting: update | write FIN_PPCGHEAD,FIN_PPCGMEMBER
+initial --> canceled: cancel | write @requester
+initial --> approved: approve | write @approver
+initial --> rejected: reject | write @approver
+initial --> initial: update | write @requester,@approver
+rejected --> rejected: update | write @approver,@requester,FIN_PPCGHEAD,FIN_PPCGMEMBER

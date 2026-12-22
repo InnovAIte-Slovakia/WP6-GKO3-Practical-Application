@@ -1,0 +1,9 @@
+@startuml
+hide circle
+serviceCategory : _migrationFiltered : json
+serviceCategory : //**code**// : String [512]
+serviceCategory : _migration : json
+serviceCategory : **name** : String [512]
+serviceCategory : disabled : Boolean
+serviceCategory : _migrationSla : json
+@enduml

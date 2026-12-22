@@ -1,0 +1,60 @@
+gradle.properties
+.idea/
+
+# Spring Boot
+.gradle/
+build/
+bin/
+out/
+gko-old
+
+# STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# IntelliJ IDEA
+.idea/
+.metadata/
+*.iml
+*.ipr
+*.iws
+
+# Mac
+.DS_Store
+
+# Windows
+thumbs.db
+
+# VS Code
+.vscode/
+
+# Log files
+*.log
+
+# Package Files
+# *.jar
+*.war
+*.ear
+
+# Temp files
+*.tmp
+*.bak
+*~
+
+# venv
+.venv/
+
+__pycache__/
+
+*:Zone.Identifier
+
+# AI agents
+.roo/
+
+
+.rea-memory/

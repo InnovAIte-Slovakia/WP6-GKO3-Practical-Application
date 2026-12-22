@@ -1,0 +1,386 @@
+@startuml
+hide circle
+slaSupport : generateId() : initRule 
+slaSupport : copyProjectItem() : initRule 
+slaSupport : Copy SLA Item() : initRule 
+slaSupport : readAllHistoryCommunicationField() : readRule 
+slaSupport : slaBridgeEvent() : saveRule 
+slaSupport : Resolve Project Tags() : saveRule 
+slaSupport : calculateActiveCompany() : saveRule 
+slaSupport : copyProjectItem() : saveRule 
+slaSupport : Copy SLA Item() : saveRule 
+slaSupport : Calculate Prices() : saveRule 
+slaSupport : Add First Limit Item() : saveRule 
+slaSupport : Deduplicate Transition Logs() : saveRule 
+slaSupport : serviceType : String<Ref<serviceType>> [512]
+slaSupport::serviceType --> serviceType::code
+slaSupport : proposalNote : proposalNote
+slaSupport "0" *-- "1" proposalNote
+hide circle
+proposalNote : attachments : Array<attachment>
+proposalNote "0" *-- "n" DocFile
+hide circle
+DocFile : extendFileInfo() : inputRule 
+DocFile : extendFileInfo() : saveRule 
+DocFile : dmsUrl() : readRule 
+DocFile : //**fileName**// : String [100]
+DocFile : //created// : created
+DocFile "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+DocFile : docType : String<Ref<projectDocType>> [512]
+DocFile::docType --> projectDocType::code
+DocFile : //entityId// : String [512]
+DocFile : //noteId// : objectId
+DocFile : **dmsId** : String [512]
+DocFile : renameFileName : String [100]
+DocFile : //fileSize// : Long
+DocFile : //commentId// : objectId
+DocFile : //thumbnailContentType// : String [512]
+DocFile : **docFileId** : objectId
+DocFile : //**contentType**// : String [512]
+DocFile : //**dmsUrl**// : String [512]
+proposalNote : text : json
+proposalNote : //type// : String<Ref<noteType>> [512]
+proposalNote::type --> noteType::code
+proposalNote : parentId : String<Ref<>> [512]
+proposalNote::parentId --> ::code
+slaSupport : freezeRejectionNote : freezeRejectionNote
+slaSupport "0" *-- "1" freezeRejectionNote
+hide circle
+freezeRejectionNote : attachments : Array<attachment>
+freezeRejectionNote : text : json
+freezeRejectionNote : //type// : String<Ref<noteType>> [512]
+freezeRejectionNote::type --> noteType::code
+freezeRejectionNote : parentId : String<Ref<>> [512]
+freezeRejectionNote::parentId --> ::code
+slaSupport : dueDate : Date
+slaSupport : investmentAction : String<Ref<investmentAction>> [512]
+slaSupport::investmentAction --> investmentAction::code
+slaSupport : unfreezeAcceptationNote : unfreezeAcceptationNote
+slaSupport "0" *-- "1" unfreezeAcceptationNote
+hide circle
+unfreezeAcceptationNote : attachments : Array<attachment>
+unfreezeAcceptationNote : text : json
+unfreezeAcceptationNote : //type// : String<Ref<noteType>> [512]
+unfreezeAcceptationNote::type --> noteType::code
+unfreezeAcceptationNote : parentId : String<Ref<>> [512]
+unfreezeAcceptationNote::parentId --> ::code
+slaSupport : //path// : Array<path>
+slaSupport "0" *-- "n" path
+hide circle
+path : //**code**// : String<Ref<projectItem>> [512]
+path::code --> projectItem::code
+path : level : Int
+path : **pathId** : Long
+path : **classType** : String [512]
+path : **parentId** : String [512]
+path : **directParent** : Boolean
+slaSupport : domainExpert : String<Ref<gkoUserInfo>> [512]
+slaSupport::domainExpert --> gkoUserInfo::code
+slaSupport : limit : String<Ref<limit>> [512]
+slaSupport::limit --> limit::code
+slaSupport : //externalState// : String<Ref<entitiesStates>> [512]
+slaSupport::externalState --> entitiesStates::code
+slaSupport : cancelAcceptationNote : cancelAcceptationNote
+slaSupport "0" *-- "1" cancelAcceptationNote
+hide circle
+cancelAcceptationNote : attachments : Array<attachment>
+cancelAcceptationNote : text : json
+cancelAcceptationNote : //type// : String<Ref<noteType>> [512]
+cancelAcceptationNote::type --> noteType::code
+cancelAcceptationNote : parentId : String<Ref<>> [512]
+cancelAcceptationNote::parentId --> ::code
+slaSupport : parentMilestone : String<Ref<milestone>> [512]
+slaSupport::parentMilestone --> milestone::code
+slaSupport : solver : String<Ref<gkoUserInfo>> [512]
+slaSupport::solver --> gkoUserInfo::code
+slaSupport : proposalPlannedDate : Datetime
+slaSupport : timeDemand : Duration
+slaSupport : priceExcludingVat : currency
+slaSupport : //parentProject// : String<Ref<project>> [512]
+slaSupport::parentProject --> project::code
+slaSupport : //workflow// : workflow
+slaSupport "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+slaSupport : freezeRequestNote : freezeRequestNote
+slaSupport "0" *-- "1" freezeRequestNote
+hide circle
+freezeRequestNote : attachments : Array<attachment>
+freezeRequestNote : text : json
+freezeRequestNote : //type// : String<Ref<noteType>> [512]
+freezeRequestNote::type --> noteType::code
+freezeRequestNote : parentId : String<Ref<>> [512]
+freezeRequestNote::parentId --> ::code
+slaSupport : //work// : work
+slaSupport "0" *-- "1" work
+hide circle
+work : split : Array<split>
+work "0" *-- "n" split
+hide circle
+split : **itemId** : Long
+split : role : String<Ref<projectRole>> [512]
+split::role --> projectRole::code
+split : //**code**// : String [512]
+split : **workHours** : Duration
+work : **totalWorkHours** : Duration
+slaSupport : serviceAcceptationNote : serviceAcceptationNote
+slaSupport "0" *-- "1" serviceAcceptationNote
+hide circle
+serviceAcceptationNote : attachments : Array<attachment>
+serviceAcceptationNote : text : json
+serviceAcceptationNote : //type// : String<Ref<noteType>> [512]
+serviceAcceptationNote::type --> noteType::code
+serviceAcceptationNote : parentId : String<Ref<>> [512]
+serviceAcceptationNote::parentId --> ::code
+slaSupport : projectTags : Array<String<Ref<projectTag>>>
+slaSupport::projectTags --> projectTag::code
+slaSupport : customerSlaId : String [512]
+slaSupport : buildNumberForDelivery : String [512]
+slaSupport : proposalPlannedAcceptationDate : Datetime
+slaSupport : //transitionLogs// : Array<transitionLog>
+slaSupport "0" *-- "n" TransitionLogModel
+hide circle
+TransitionLogModel : overstepTime : String [512]
+TransitionLogModel : oldState : String [512]
+TransitionLogModel : //created// : Datetime
+TransitionLogModel : //slaItemId// : String [512]
+TransitionLogModel : newStateExternal : String [512]
+TransitionLogModel : public : Boolean
+TransitionLogModel : //createdBy// : String [512]
+TransitionLogModel : overstep : Boolean
+TransitionLogModel : action : String [512]
+TransitionLogModel : oldStateExternal : String [512]
+TransitionLogModel : nextStepDate : Datetime
+TransitionLogModel : id : objectId
+TransitionLogModel : newState : String [512]
+slaSupport : transitionLogCorrection : Array<transitionLogCorrection>
+slaSupport "0" *-- "n" transitionLogCorrection
+hide circle
+transitionLogCorrection : Apply Transition Log Correction() : inputRule 
+transitionLogCorrection : overstepTime : String [512]
+transitionLogCorrection : overstep : Boolean
+transitionLogCorrection : nextStepDate : Datetime
+transitionLogCorrection : **id** : objectId
+slaSupport : unfreezeRequestNote : unfreezeRequestNote
+slaSupport "0" *-- "1" unfreezeRequestNote
+hide circle
+unfreezeRequestNote : attachments : Array<attachment>
+unfreezeRequestNote : text : json
+unfreezeRequestNote : //type// : String<Ref<noteType>> [512]
+unfreezeRequestNote::type --> noteType::code
+unfreezeRequestNote : parentId : String<Ref<>> [512]
+unfreezeRequestNote::parentId --> ::code
+slaSupport : commentNote : commentNote
+slaSupport "0" *-- "1" commentNote
+hide circle
+commentNote : attachments : Array<attachment>
+commentNote : text : json
+commentNote : //type// : String<Ref<noteType>> [512]
+commentNote::type --> noteType::code
+commentNote : parentId : String<Ref<>> [512]
+commentNote::parentId --> ::code
+slaSupport : businessPriority : String<Ref<businessPriority>> [512]
+slaSupport::businessPriority --> businessPriority::code
+slaSupport : billingDate : Date
+slaSupport : controllingItems : Array<controllingItem>
+slaSupport "0" *-- "n" controllingItem
+hide circle
+controllingItem : projectTag : String<Ref<projectTag>> [512]
+controllingItem::projectTag --> projectTag::code
+controllingItem : project : String<Ref<controllingProject>> [512]
+controllingItem::project --> controllingProject::code
+controllingItem : weight : Int
+controllingItem : category : String<Ref<controllingCategory>> [512]
+controllingItem::category --> controllingCategory::code
+slaSupport : revisedName : String [512]
+slaSupport : cancelRejectionNote : cancelRejectionNote
+slaSupport "0" *-- "1" cancelRejectionNote
+hide circle
+cancelRejectionNote : attachments : Array<attachment>
+cancelRejectionNote : text : json
+cancelRejectionNote : //type// : String<Ref<noteType>> [512]
+cancelRejectionNote::type --> noteType::code
+cancelRejectionNote : parentId : String<Ref<>> [512]
+cancelRejectionNote::parentId --> ::code
+slaSupport : freezeAcceptationNote : freezeAcceptationNote
+slaSupport "0" *-- "1" freezeAcceptationNote
+hide circle
+freezeAcceptationNote : attachments : Array<attachment>
+freezeAcceptationNote : text : json
+freezeAcceptationNote : //type// : String<Ref<noteType>> [512]
+freezeAcceptationNote::type --> noteType::code
+freezeAcceptationNote : parentId : String<Ref<>> [512]
+freezeAcceptationNote::parentId --> ::code
+slaSupport : **name** : String [512]
+slaSupport : **parentItem** : String [512]
+slaSupport : _migration : json
+slaSupport : unfreezeRejectionNote : unfreezeRejectionNote
+slaSupport "0" *-- "1" unfreezeRejectionNote
+hide circle
+unfreezeRejectionNote : attachments : Array<attachment>
+unfreezeRejectionNote : text : json
+unfreezeRejectionNote : //type// : String<Ref<noteType>> [512]
+unfreezeRejectionNote::type --> noteType::code
+unfreezeRejectionNote : parentId : String<Ref<>> [512]
+unfreezeRejectionNote::parentId --> ::code
+slaSupport : revisedDescriptionNote : revisedDescriptionNote
+slaSupport "0" *-- "1" revisedDescriptionNote
+hide circle
+revisedDescriptionNote : attachments : Array<attachment>
+revisedDescriptionNote : text : json
+revisedDescriptionNote : //type// : String<Ref<noteType>> [512]
+revisedDescriptionNote::type --> noteType::code
+revisedDescriptionNote : parentId : String<Ref<>> [512]
+revisedDescriptionNote::parentId --> ::code
+slaSupport : supplementationNote : supplementationNote
+slaSupport "0" *-- "1" supplementationNote
+hide circle
+supplementationNote : attachments : Array<attachment>
+supplementationNote : text : json
+supplementationNote : //type// : String<Ref<noteType>> [512]
+supplementationNote::type --> noteType::code
+supplementationNote : parentId : String<Ref<>> [512]
+supplementationNote::parentId --> ::code
+slaSupport : billingData : Array<billingData>
+slaSupport "0" *-- "n" BillingDataModel
+hide circle
+BillingDataModel : date : Date
+BillingDataModel : priceIncludingVat : currency
+BillingDataModel : installmentPercent : Int
+slaSupport : startDate : Date
+slaSupport : lob : String<Ref<projectLob>> [512]
+slaSupport::lob --> projectLob::code
+slaSupport : rejectionNote : rejectionNote
+slaSupport "0" *-- "1" rejectionNote
+hide circle
+rejectionNote : attachments : Array<attachment>
+rejectionNote : text : json
+rejectionNote : //type// : String<Ref<noteType>> [512]
+rejectionNote::type --> noteType::code
+rejectionNote : parentId : String<Ref<>> [512]
+rejectionNote::parentId --> ::code
+slaSupport : supervisor : String<Ref<slaUserInfo>> [512]
+slaSupport::supervisor --> slaUserInfo::code
+slaSupport : //freezeProcessEnterState// : String [512]
+slaSupport : //**code**// : String [512]
+slaSupport : customerInternalSlaId : String [512]
+slaSupport : serviceRejectionNote : serviceRejectionNote
+slaSupport "0" *-- "1" serviceRejectionNote
+hide circle
+serviceRejectionNote : attachments : Array<attachment>
+serviceRejectionNote : text : json
+serviceRejectionNote : //type// : String<Ref<noteType>> [512]
+serviceRejectionNote::type --> noteType::code
+serviceRejectionNote : parentId : String<Ref<>> [512]
+serviceRejectionNote::parentId --> ::code
+slaSupport : solutionNote : solutionNote
+slaSupport "0" *-- "1" solutionNote
+hide circle
+solutionNote : attachments : Array<attachment>
+solutionNote : text : json
+solutionNote : //type// : String<Ref<noteType>> [512]
+solutionNote::type --> noteType::code
+solutionNote : parentId : String<Ref<>> [512]
+solutionNote::parentId --> ::code
+slaSupport : environmentDeployment : String<Ref<projectEnvironment>> [512]
+slaSupport::environmentDeployment --> projectEnvironment::code
+slaSupport : //activeCompany// : String<Ref<company>> [512]
+slaSupport::activeCompany --> company::code
+slaSupport : limitItems : Array<limitItem>
+slaSupport "0" *-- "n" limitItem
+hide circle
+limitItem : timeDemand : Duration
+limitItem : limit : String<Ref<limit>> [512]
+limitItem::limit --> limit::code
+limitItem : //slaItemId// : String [512]
+limitItem : **id** : objectId
+limitItem : proposalAccepted : Datetime
+slaSupport : descriptionNote : descriptionNote
+slaSupport "0" *-- "1" descriptionNote
+hide circle
+descriptionNote : attachments : Array<attachment>
+descriptionNote : text : json
+descriptionNote : //type// : String<Ref<noteType>> [512]
+descriptionNote::type --> noteType::code
+descriptionNote : parentId : String<Ref<>> [512]
+descriptionNote::parentId --> ::code
+slaSupport : customerPriority : String<Ref<projectPriority>> [512]
+slaSupport::customerPriority --> projectPriority::code
+slaSupport : subRequesterCompany : String<Ref<company>> [512]
+slaSupport::subRequesterCompany --> company::code
+slaSupport : acceptationProtocolSigned : Date
+slaSupport : projectPart : String<Ref<projectParts>> [512]
+slaSupport::projectPart --> projectParts::code
+slaSupport : salesReturnNote : salesReturnNote
+slaSupport "0" *-- "1" salesReturnNote
+hide circle
+salesReturnNote : attachments : Array<attachment>
+salesReturnNote : text : json
+salesReturnNote : //type// : String<Ref<noteType>> [512]
+salesReturnNote::type --> noteType::code
+salesReturnNote : parentId : String<Ref<>> [512]
+salesReturnNote::parentId --> ::code
+slaSupport : nextStepDate : Datetime
+slaSupport : priceIncludingVat : currency
+slaSupport : resolutionTime : Duration
+slaSupport : submitterCompany : String<Ref<company>> [512]
+slaSupport::submitterCompany --> company::code
+slaSupport : cancelRequestNote : cancelRequestNote
+slaSupport "0" *-- "1" cancelRequestNote
+hide circle
+cancelRequestNote : attachments : Array<attachment>
+cancelRequestNote : text : json
+cancelRequestNote : //type// : String<Ref<noteType>> [512]
+cancelRequestNote::type --> noteType::code
+cancelRequestNote : parentId : String<Ref<>> [512]
+cancelRequestNote::parentId --> ::code
+slaSupport : proposalReturnNote : proposalReturnNote
+slaSupport "0" *-- "1" proposalReturnNote
+hide circle
+proposalReturnNote : attachments : Array<attachment>
+proposalReturnNote : text : json
+proposalReturnNote : //type// : String<Ref<noteType>> [512]
+proposalReturnNote::type --> noteType::code
+proposalReturnNote : parentId : String<Ref<>> [512]
+proposalReturnNote::parentId --> ::code
+slaSupport : _migrationFiltered : json
+slaSupport : //taskPriority// : String<Ref<taskPriority>> [512]
+slaSupport::taskPriority --> taskPriority::code
+slaSupport : solutionDuration : Duration
+slaSupport : _migrationSla : json
+slaSupport : cooperationNote : cooperationNote
+slaSupport "0" *-- "1" cooperationNote
+hide circle
+cooperationNote : attachments : Array<attachment>
+cooperationNote : text : json
+cooperationNote : //type// : String<Ref<noteType>> [512]
+cooperationNote::type --> noteType::code
+cooperationNote : parentId : String<Ref<>> [512]
+cooperationNote::parentId --> ::code
+slaSupport : environment : String<Ref<projectEnvironment>> [512]
+slaSupport::environment --> projectEnvironment::code
+slaSupport : //sdpVersion// : Int
+slaSupport : servicePlannedDate : Datetime
+slaSupport : //cancelProcessEnterState// : String [512]
+slaSupport : build : String [512]
+slaSupport : //parentSlaRequest// : String<Ref<projectItem>> [512]
+slaSupport::parentSlaRequest --> projectItem::code
+slaSupport : ranking : Int
+slaSupport : //reopenCount// : Int
+slaSupport : acceptationNote : acceptationNote
+slaSupport "0" *-- "1" acceptationNote
+hide circle
+acceptationNote : attachments : Array<attachment>
+acceptationNote : text : json
+acceptationNote : //type// : String<Ref<noteType>> [512]
+acceptationNote::type --> noteType::code
+acceptationNote : parentId : String<Ref<>> [512]
+acceptationNote::parentId --> ::code
+@enduml

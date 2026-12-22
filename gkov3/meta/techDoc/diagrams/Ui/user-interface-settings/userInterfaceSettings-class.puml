@@ -1,0 +1,10 @@
+@startuml
+hide circle
+userInterfaceSettings : Set Current User() : initRule 
+userInterfaceSettings : Enforce Current User() : saveRule 
+userInterfaceSettings : settings : json
+userInterfaceSettings : **code** : String [512]
+userInterfaceSettings : id : objectId
+userInterfaceSettings : //**user**// : String<Ref<gkoUserInfo>> [512]
+userInterfaceSettings::user --> gkoUserInfo::code
+@enduml

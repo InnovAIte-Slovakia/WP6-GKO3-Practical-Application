@@ -1,0 +1,32 @@
+<included xmlns:log4j="http://jakarta.apache.org/log4j/">
+
+    <include resource="logback-core-dev.xml"/>
+
+    <!--
+    <logger name="com.gratex.upm3.core.policy.businesslogic.CreatePolicy" level="DEBUG">
+      <appender-ref ref="FILE" />
+    </logger>
+
+
+    <logger name="com.gratex.bl.mongo.MongoClientFactory" level="INFO">
+        <appender-ref ref="STDOUT" />
+    </logger>
+    -->
+
+    <logger name="com.gratex.upm3.core.app.controller" level="WARN" additivity="false">
+        <appender-ref ref="STDOUT" />
+    </logger>
+
+    <logger name="com.gratex.upm3.core" level="DEBUG" additivity="false">
+        <appender-ref ref="STDOUT" />
+    </logger>
+
+  <logger name="org.springframework.security.oauth2" level="DEBUG" />
+  <logger name="org.springframework.security.jwt" level="DEBUG" />
+  <logger name="org.springframework" level="DEBUG"/>
+  <logger name="org.springframework.http.client" level="DEBUG"/>
+  <logger name="org.springframework.http.client.support" level="DEBUG"/>
+  <logger name="org.springframework.web.client.RestTemplate" level="DEBUG"/>
+  <logger name="com.progress.appserv.services.security" level="DEBUG"/>
+
+</included>

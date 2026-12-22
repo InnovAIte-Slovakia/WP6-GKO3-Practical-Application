@@ -1,0 +1,9 @@
+@startuml
+hide circle
+projectItemPath : code : String [512]
+projectItemPath : level : Int
+projectItemPath : pathId : Int
+projectItemPath : classType : String [512]
+projectItemPath : parentId : String [512]
+projectItemPath : directParent : Boolean
+@enduml

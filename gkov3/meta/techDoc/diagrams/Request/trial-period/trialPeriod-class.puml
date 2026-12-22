@@ -1,0 +1,9 @@
+@startuml
+hide circle
+trialPeriod : _migrationFiltered : json
+trialPeriod : //**code**// : String [512]
+trialPeriod : _migration : json
+trialPeriod : **name** : String [512]
+trialPeriod : disabled : Boolean
+trialPeriod : _migrationSla : json
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+hide circle
+informationStoreType : Generate Id() : initRule 
+informationStoreType : _migrationFiltered : json
+informationStoreType : //**code**// : String [512]
+informationStoreType : **approvers** : Array<String<Ref<gkoUserInfo>>>
+informationStoreType::approvers --> gkoUserInfo::code
+informationStoreType : _migrationSla : json
+informationStoreType : projectRequired : Boolean
+informationStoreType : _migration : json
+informationStoreType : **name** : String [512]
+informationStoreType : disabled : Boolean
+informationStoreType : **administrators** : Array<String<Ref<gkoUserInfo>>>
+informationStoreType::administrators --> gkoUserInfo::code
+@enduml

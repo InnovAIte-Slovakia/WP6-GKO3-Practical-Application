@@ -1,0 +1,30 @@
+@startuml
+hide circle
+sqlEvent : runAs : String [512]
+sqlEvent : **eventId** : objectId
+sqlEvent : server : String [512]
+sqlEvent : lastErrorStack : String [32768]
+sqlEvent : **retryCount** : Int
+sqlEvent : //entityId// : String [512]
+sqlEvent : **maxRetryCount** : Int
+sqlEvent : **priority** : Int
+sqlEvent : repository : String [512]
+sqlEvent : **nextRetryTime** : Datetime
+sqlEvent : **transactionId** : objectId
+sqlEvent : **nextRetryDelay** : Duration
+sqlEvent : **executionTime** : Datetime
+sqlEvent : blocked : Boolean
+sqlEvent : spanContext : Object
+sqlEvent : disabled : Boolean
+sqlEvent : **beanName** : String [512]
+sqlEvent : parameters : Object
+sqlEvent : errors : Array<error>
+sqlEvent "0" *-- "n" error
+hide circle
+error : traceId : String [512]
+error : spanId : String [512]
+error : payload : String [512]
+error : **created** : Datetime
+error : **message** : String [512]
+error : **transactionId** : objectId
+@enduml

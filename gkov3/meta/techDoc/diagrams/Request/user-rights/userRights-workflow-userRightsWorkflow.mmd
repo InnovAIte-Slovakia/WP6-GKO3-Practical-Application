@@ -1,0 +1,16 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers | write -deny
+canceled --> canceled: update
+approved --> inProgress: startWork
+approved --> rejected: reject
+approved --> initial: supplementation
+approved --> approved: update
+inProgress --> processed: process
+inProgress --> rejected: reject
+inProgress --> initial: supplementation
+inProgress --> inProgress: update
+initial --> canceled: cancel
+initial --> approved: approve
+initial --> rejected: reject
+initial --> initial: update
+rejected --> rejected: update

@@ -1,0 +1,10 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers
+canceled --> canceled: update
+approved --> canceled: cancel
+approved --> approved: update
+initial --> canceled: cancel
+initial --> rejected: reject
+initial --> approved: approve
+initial --> initial: update
+rejected --> rejected: update

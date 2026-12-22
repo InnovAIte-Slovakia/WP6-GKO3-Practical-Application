@@ -1,0 +1,11 @@
+stateDiagram-v2
+[*] --> inProgress: start
+canceled --> canceled: update
+inProgress --> canceled: cancel
+inProgress --> waiting: wait
+inProgress --> inProgress: update
+inProgress --> completed: complete
+waiting --> inProgress: backToWork
+waiting --> waiting: update
+completed --> inProgress: backToWork
+completed --> completed: update

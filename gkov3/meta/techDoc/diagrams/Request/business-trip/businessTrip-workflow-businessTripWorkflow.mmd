@@ -1,0 +1,13 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers
+canceled --> canceled: update | write SS_PMO,@requester
+approved --> rejected: reject | write SS_PMO,@approver
+approved --> approved: update | write SS_PMO,@approver
+approved --> realized: realize | setDefaultRealDates | write SS_PMO,@requester
+initial --> canceled: cancel
+initial --> approved: approve
+initial --> rejected: reject
+initial --> initial: update
+rejected --> rejected: update | write SS_PMO,@approver
+realized --> approved: supplementation
+realized --> realized: update

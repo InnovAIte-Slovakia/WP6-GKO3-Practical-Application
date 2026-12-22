@@ -1,0 +1,88 @@
+@startuml
+hide circle
+gkoUserInfo : Generate Id() : initRule 
+gkoUserInfo : Compute Name() : saveRule 
+gkoUserInfo : lastName : String [512]
+gkoUserInfo : personalId : String [512]
+gkoUserInfo : //**code**// : String [512]
+gkoUserInfo : userNote : userNote
+gkoUserInfo "0" *-- "1" userNote
+hide circle
+userNote : attachments : Array<attachment>
+userNote "0" *-- "n" DocFile
+hide circle
+DocFile : extendFileInfo() : inputRule 
+DocFile : extendFileInfo() : saveRule 
+DocFile : dmsUrl() : readRule 
+DocFile : //**fileName**// : String [100]
+DocFile : //created// : created
+DocFile "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+DocFile : docType : String<Ref<projectDocType>> [512]
+DocFile::docType --> projectDocType::code
+DocFile : //entityId// : String [512]
+DocFile : //noteId// : objectId
+DocFile : **dmsId** : String [512]
+DocFile : renameFileName : String [100]
+DocFile : //fileSize// : Long
+DocFile : //commentId// : objectId
+DocFile : //thumbnailContentType// : String [512]
+DocFile : **docFileId** : objectId
+DocFile : //**contentType**// : String [512]
+DocFile : //**dmsUrl**// : String [512]
+userNote : text : json
+userNote : //type// : String<Ref<noteType>> [512]
+userNote::type --> noteType::code
+userNote : parentId : objectId
+gkoUserInfo : roles : Array<String<Ref<userRole>>>
+gkoUserInfo::roles --> userRole::code
+gkoUserInfo : **login** : String [512]
+gkoUserInfo : division : String<Ref<division>> [512]
+gkoUserInfo::division --> division::code
+gkoUserInfo : terminationDate : Date
+gkoUserInfo : inactivityReason : String [512]
+gkoUserInfo : company : String<Ref<company>> [512]
+gkoUserInfo::company --> company::code
+gkoUserInfo : department : String<Ref<department>> [512]
+gkoUserInfo::department --> department::code
+gkoUserInfo : workingHours : String<Ref<workingHours>> [512]
+gkoUserInfo::workingHours --> workingHours::code
+gkoUserInfo : email : String [512]
+gkoUserInfo : initialGtiTraining : Date
+gkoUserInfo : seniorExecutives : Array<String<Ref<gkoUserInfo>>>
+gkoUserInfo::seniorExecutives --> gkoUserInfo::code
+gkoUserInfo : _migrationFiltered : json
+gkoUserInfo : //workflow// : workflow
+gkoUserInfo "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+gkoUserInfo : teamLeaderNote : teamLeaderNote
+gkoUserInfo "0" *-- "1" teamLeaderNote
+hide circle
+teamLeaderNote : attachments : Array<attachment>
+teamLeaderNote : text : json
+teamLeaderNote : //type// : String<Ref<noteType>> [512]
+teamLeaderNote::type --> noteType::code
+teamLeaderNote : parentId : objectId
+gkoUserInfo : _migrationSla : json
+gkoUserInfo : firstName : String [512]
+gkoUserInfo : oouAbsolvedOn : Date
+gkoUserInfo : excludedFromWorkReport : Boolean
+gkoUserInfo : _migration : json
+gkoUserInfo : //name// : String [512]
+gkoUserInfo : pboNote : pboNote
+gkoUserInfo "0" *-- "1" pboNote
+hide circle
+pboNote : attachments : Array<attachment>
+pboNote : text : json
+pboNote : //type// : String<Ref<noteType>> [512]
+pboNote::type --> noteType::code
+pboNote : parentId : objectId
+gkoUserInfo : startDate : Date
+@enduml

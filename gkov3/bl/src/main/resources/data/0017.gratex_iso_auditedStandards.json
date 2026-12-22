@@ -1,0 +1,44 @@
+{
+  "service": "auditedStandardsService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "ISO9001",
+      "name": "ISO 9001 QMS"
+    },
+    {
+      "code": "ISO14001",
+      "name": "ISO 14001 EMS"
+    },
+    {
+      "code": "ISO27001",
+      "name": "ISO/IEC 27001 ISMS"
+    },
+    {
+      "code": "ISO20000",
+      "name": "ISO/IEC 20000-1 ITSM"
+    },
+    {
+      "code": "ISO45001",
+      "name": "ISO 45001 BOZP"
+    },
+    {
+      "code": "ISO25000",
+      "name": "ISO/IEC 25000 SQuaRE"
+    },
+    {
+      "code": "ISO10000",
+      "name": "ISO 10000 QMCS"
+    },
+    {
+      "code": "ISO37001",
+      "name": "ISO 37001 ABMS"
+    },
+    {
+      "code": "TSX",
+      "name": "TISAX"
+    }
+  ]
+}

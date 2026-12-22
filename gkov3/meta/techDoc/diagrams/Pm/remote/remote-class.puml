@@ -1,0 +1,9 @@
+@startuml
+hide circle
+remote : _migrationFiltered : json
+remote : //**code**// : String [512]
+remote : _migration : json
+remote : **name** : String [512]
+remote : disabled : Boolean
+remote : _migrationSla : json
+@enduml

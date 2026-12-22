@@ -1,0 +1,12 @@
+@startuml
+hide circle
+investmentAction : Generate Id() : initRule 
+investmentAction : _migrationFiltered : json
+investmentAction : //**code**// : String [512]
+investmentAction : _migration : json
+investmentAction : **name** : String [512]
+investmentAction : **project** : String<Ref<project>> [512]
+investmentAction::project --> project::code
+investmentAction : disabled : Boolean
+investmentAction : _migrationSla : json
+@enduml

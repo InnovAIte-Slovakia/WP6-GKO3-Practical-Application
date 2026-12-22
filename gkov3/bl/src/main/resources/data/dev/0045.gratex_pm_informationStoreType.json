@@ -1,0 +1,252 @@
+{
+  "service": "informationStoreTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "Create",
+      "name": "Create New Store",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "Domain",
+      "name": "Domain",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "GIT",
+      "name": "GIT",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "OraDb",
+      "name": "Oracle DataBase",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "sd-sdsmember"
+      ],
+      "approvers": [
+        "sd-sdsmember"
+      ]
+    },
+    {
+      "code": "TFS",
+      "name": "Team Foundation Server",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "FileShare",
+      "name": "File Share",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "SSNavision",
+      "name": "SourceSafe Navision",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "SSCommon",
+      "name": "SourceSafe Common",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "SourceSafeCUSTB",
+      "name": "SourceSafe CUSTB ",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "LDAP_GKO",
+      "name": "LDAP-GKO",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "SourceSafeInsys",
+      "name": "SourceSafe Src INSYS",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "realshop",
+      "name": "www.realshop.sk",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sls-head"
+      ]
+    },
+    {
+      "code": "SecureShare",
+      "name": "NEPOUZIVAT",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "Project",
+      "name": "Project",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "ss-pmo"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "GKO_SLA",
+      "name": "SLA",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [
+        "is-slamember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "AU_ENVIRO_ACCESS",
+      "name": "AU Environment Access",
+      "disabled": true,
+      "projectRequired": true,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "EXTERNAL_ENVIRONMENT",
+      "name": "External Environment",
+      "disabled": true,
+      "projectRequired": true,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    },
+    {
+      "code": "DOMENA_REALSHOP",
+      "name": "Domain REALSHOP",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sls-head"
+      ]
+    },
+    {
+      "code": "Jenkins",
+      "name": "Jenkins",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [
+        "is-itsgmember"
+      ],
+      "approvers": [
+        "sd-head",
+        "sd-director"
+      ]
+    }
+  ]
+}

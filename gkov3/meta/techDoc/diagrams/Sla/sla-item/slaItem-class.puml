@@ -1,0 +1,40 @@
+@startuml
+hide circle
+slaItem : serviceType : String<Ref<serviceType>> [512]
+slaItem::serviceType --> serviceType::code
+slaItem : //**code**// : String [512]
+slaItem : //parentProject// : String<Ref<>> [512]
+slaItem::parentProject --> ::code
+slaItem : customerInternalSlaId : String [512]
+slaItem : workflow : workflow
+slaItem "0" *-- "1" workflow
+hide circle
+workflow : context : String<Ref<allEntitiesStates>> [512]
+workflow::context --> allEntitiesStates::code
+workflow : state : String [512]
+workflow : workflowId : String [512]
+slaItem : dueDate : Date
+slaItem : customerSlaId : String [512]
+slaItem : activeCompany : String<Ref<company>> [512]
+slaItem::activeCompany --> company::code
+slaItem : businessPriority : String<Ref<businessPriority>> [512]
+slaItem::businessPriority --> businessPriority::code
+slaItem : //parentSlaRequest// : String<Ref<>> [512]
+slaItem::parentSlaRequest --> ::code
+slaItem : **name** : String [512]
+slaItem : limit : String<Ref<limit>> [512]
+slaItem::limit --> limit::code
+slaItem : //externalState// : String<Ref<entitiesStates>> [512]
+slaItem::externalState --> entitiesStates::code
+slaItem : nextStepDate : Datetime
+slaItem : startDate : Date
+slaItem : supervisor : String<Ref<slaUserInfo>> [512]
+slaItem::supervisor --> slaUserInfo::code
+slaItem : **classType** : String [512]
+slaItem : lob : String<Ref<projectLob>> [512]
+slaItem::lob --> projectLob::code
+slaItem : //parentMilestone// : String<Ref<>> [512]
+slaItem::parentMilestone --> ::code
+slaItem : solver : String<Ref<gkoUserInfo>> [512]
+slaItem::solver --> gkoUserInfo::code
+@enduml

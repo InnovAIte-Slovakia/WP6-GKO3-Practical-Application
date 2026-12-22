@@ -1,0 +1,9 @@
+@startuml
+hide circle
+educationCategory : _migrationFiltered : json
+educationCategory : //**code**// : String [512]
+educationCategory : _migration : json
+educationCategory : **name** : String [512]
+educationCategory : disabled : Boolean
+educationCategory : _migrationSla : json
+@enduml

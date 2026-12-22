@@ -1,0 +1,16 @@
+@startuml
+hide circle
+limit : Generate Id() : initRule 
+limit : Resolve Currency() : saveRule 
+limit : priceExcludingVat : Decimal
+limit : _migrationFiltered : json
+limit : //**code**// : String [512]
+limit : **project** : String<Ref<project>> [512]
+limit::project --> project::code
+limit : _migrationSla : json
+limit : _migration : json
+limit : **name** : String [512]
+limit : disabled : Boolean
+limit : //currency// : String<Ref<currencyEnum>> [512]
+limit::currency --> currencyEnum::code
+@enduml

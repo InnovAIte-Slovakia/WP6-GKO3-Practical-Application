@@ -1,0 +1,4 @@
+FINDING
+trieda FIND ma len dva stavy Active a Inactive (action Deactivate).
+je potrebne aby v nej v stave Active bolo mozne vytvarat dokumenty triedy RACT, ktore s FINDingom musia byt previazane a ich zoznam na FINDingu viditelny.
+ak je RACT prisluchajuci k FINDingu v inom stave ako closed, nieje mozne vykonat akciu Deactivate.

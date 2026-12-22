@@ -1,0 +1,46 @@
+stateDiagram-v2
+[*] --> initial: start | nextStepDate_start | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+testingAccepted --> testingAccepted: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+testingAccepted --> serviceDelivered: deliverService | nextStepDate_deliverService
+initial --> initial: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+initial --> registered: register | nextStepDate_register
+rejected --> registered: backToRegistered | nextStepDate_backToRegistered
+rejected --> rejected: update | nextStepDate_update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+serviceDelivered --> serviceAccepted: acceptService | nextStepDate_acceptService
+serviceDelivered --> serviceDelivered: update | nextStepDate_update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+serviceDelivered --> serviceNotAccepted: doNotAcceptService | nextStepDate_doNotAcceptService
+registered --> rejected: reject | nextStepDate_reject
+registered --> registered: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+registered --> solutionInProgress: solutionToProgress | nextStepDate_solutionToProgress | Create Implementation Task
+frozen --> unfreezeRequested: requestUnfreeze | Reopen Canceled Tasks | nextStepDate_requestUnfreeze
+frozen --> frozen: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solved --> inTesting: toTesting | nextStepDate_toTesting
+solved --> solutionInProgress: backToSolutionInProgress | nextStepDate_backToSolutionInProgress | Reopen Implementation Task
+solved --> solved: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solved --> serviceDelivered: deliverService | nextStepDate_deliverService
+inTesting --> testingNotAccepted: doNotAcceptTest | nextStepDate_doNotAcceptTest
+inTesting --> testingAccepted: acceptTest | nextStepDate_acceptTest
+inTesting --> inTesting: update | nextStepDate_update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+freezeRequested --> freezeRequested: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+freezeRequested --> frozen: acceptFreeze | nextStepDate_acceptFreeze | Cancel Opened Tasks
+freezeRequested --> freezeRequested: rejectFreeze | nextStepDate_rejectFreeze | Restore Freeze Entry State
+testingNotAccepted --> testingNotAccepted: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+testingNotAccepted --> solutionInProgress: solutionToProgress | nextStepDate_solutionToProgress | Reopen Implementation Task
+testingNotAccepted --> inTesting: backToTesting | nextStepDate_backToTesting
+canceled --> canceled: reopen | Restore Cancel Entry State | nextStepDate_reopen
+unfreezeRequested --> frozen: acceptUnfreeze | Restore Freeze Entry State | nextStepDate_acceptUnfreeze
+unfreezeRequested --> frozen: rejectUnfreeze | nextStepDate_rejectUnfreeze
+unfreezeRequested --> unfreezeRequested: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+serviceNotAccepted --> serviceDelivered: backToServiceDelivered | nextStepDate_backToServiceDelivered
+serviceNotAccepted --> serviceNotAccepted: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+serviceNotAccepted --> solutionInProgress: solutionToProgress | nextStepDate_solutionToProgress | Reopen Implementation Task
+serviceAccepted --> serviceNotAccepted: reopen | nextStepDate_reopen
+serviceAccepted --> serviceAccepted: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solutionInProgress --> cooperation: requestCooperation | nextStepDate_requestCooperation
+solutionInProgress --> solutionInProgress: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solutionInProgress --> solved: toSolved | nextStepDate_toSolved
+cancelRequested --> cancelRequested: update | nextStepDate_update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+cancelRequested --> cancelRequested: rejectCancel | Restore Cancel Entry State | nextStepDate_rejectCancel
+cancelRequested --> canceled: acceptCancel | nextStepDate_acceptCancel | Cancel Opened Tasks
+cooperation --> cooperation: update | nextStepDate_update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+cooperation --> solutionInProgress: provideCooperation | taskBackToProgress | nextStepDate_provideCooperation

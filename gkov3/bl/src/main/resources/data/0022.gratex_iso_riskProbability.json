@@ -1,0 +1,33 @@
+{
+  "service": "riskProbabilityScoreService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "veryLow",
+      "name": "Very low (0.2)",
+      "value": "0.2"
+    },
+    {
+      "code": "low",
+      "name": "Low (0.4)",
+      "value": "0.4"
+    },
+    {
+      "code": "medium",
+      "name": "Medium (0.6)",
+      "value": "0.6"
+    },
+    {
+      "code": "high",
+      "name": "High (0.8)",
+      "value": "0.8"
+    },
+    {
+      "code": "veryHigh",
+      "name": "Very high (1.0)",
+      "value": "1.0"
+    }
+  ]
+}

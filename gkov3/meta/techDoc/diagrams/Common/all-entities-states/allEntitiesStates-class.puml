@@ -1,0 +1,21 @@
+@startuml
+hide circle
+allEntitiesStates : lookupColorCode() : readRule 
+allEntitiesStates : //**code**// : String [512]
+allEntitiesStates : _migrationFiltered : json
+allEntitiesStates : colorId : String [512]
+allEntitiesStates : _migrationSla : json
+allEntitiesStates : **name** : String [512]
+allEntitiesStates : _migration : json
+allEntitiesStates : action : String [512]
+allEntitiesStates : colorCode : String<Ref<colorPalette>> [512]
+allEntitiesStates::colorCode --> colorPalette::code
+allEntitiesStates : disabled : Boolean
+allEntitiesStates : //**state**// : state
+allEntitiesStates "0" *-- "1" state
+hide circle
+state : code : String [512]
+state : name : String [512]
+allEntitiesStates : colorPalette : String [512]
+allEntitiesStates : //**workflowId**// : String [512]
+@enduml

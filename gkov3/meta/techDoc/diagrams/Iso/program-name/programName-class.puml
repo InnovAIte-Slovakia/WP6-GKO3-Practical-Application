@@ -1,0 +1,12 @@
+@startuml
+hide circle
+programName : generateId() : initRule 
+programName : _migrationFiltered : json
+programName : //**code**// : String [512]
+programName : educationProgram : String<Ref<educationProgram>> [512]
+programName::educationProgram --> educationProgram::code
+programName : _migration : json
+programName : **name** : String [512]
+programName : disabled : Boolean
+programName : _migrationSla : json
+@enduml

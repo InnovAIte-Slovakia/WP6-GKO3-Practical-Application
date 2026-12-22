@@ -1,0 +1,18 @@
+{
+  "service": "holidayCalendarService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "GraTexSk",
+      "name": "GraTex SK",
+      "default" : true,
+      "googleCalendarCodes" : [
+        "en.slovak#holiday@group.v.calendar.google.com",
+        "c_xxx@group.calendar.google.com"
+      ]
+
+    }
+   ]
+}

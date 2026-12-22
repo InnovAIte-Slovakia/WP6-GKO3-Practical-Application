@@ -1,0 +1,9 @@
+@startuml
+hide circle
+importance : _migrationFiltered : json
+importance : //**code**// : String [512]
+importance : _migration : json
+importance : **name** : String [512]
+importance : disabled : Boolean
+importance : _migrationSla : json
+@enduml

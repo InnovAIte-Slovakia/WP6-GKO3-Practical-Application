@@ -1,0 +1,151 @@
+# Generated/modified by AI opencode, used model google/gemini-4-neon
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "sla-svc.fullname" . }}
+  labels:
+    {{- include "sla-svc.labels" . | nindent 4 }}
+spec:
+  {{- if not .Values.autoscaling.enabled }}
+  replicas: {{ .Values.replicaCount }}
+  {{- end }}
+  selector:
+    matchLabels:
+      {{- include "sla-svc.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      annotations:
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        checksum/secret: {{ include (print $.Template.BasePath "/secrets.yaml") . | sha256sum }}
+        checksum/secret-chart: {{ include (print $.Template.BasePath "/secrets.yaml") . | sha256sum }}
+        {{- with .Values.podAnnotations }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+      labels:
+        {{- include "sla-svc.labels" . | nindent 8 }}
+        {{- with .Values.podLabels }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+    spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      serviceAccountName: {{ include "sla-svc.serviceAccountName" . }}
+      {{- with .Values.podSecurityContext }}
+      securityContext:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      containers:
+        - name: {{ .Chart.Name }}
+          {{- with .Values.securityContext }}
+          securityContext:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          image: {{ include "sla-svc.image" . }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          env:
+            - name: SPRING_CLOUD_BOOTSTRAP_ENABLED
+              value: 'true'
+            - name: SPRING_PROFILES_ACTIVE
+              value: kubernetes,default
+            - name: APP_IMAGE
+              value: {{ include "sla-svc.image" . }}
+            - name: JAVA_OPTS
+              value: "{{ .Values.javaOpts }}"
+            - name: KUBERNETES_NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+            - name: KUBERNETES_POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+            - name: KUBERNETES_POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+            {{- if .Values.secrets.sharedSecretName }}
+            - name: GKOV3_DB_URL
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.secrets.sharedSecretName }}
+                  key: GKOV3_DB_URL
+            - name: GOOGLE_CALENDAR_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.secrets.sharedSecretName }}
+                  key: GOOGLE_CALENDAR_API_KEY
+            {{- end }}
+          envFrom:
+            - configMapRef:
+                name: {{ include "sla-svc.fullname" . }}
+            - secretRef:
+                name: {{ include "sla-svc.secretName" . }}
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.port }}
+              protocol: TCP
+            - containerPort: 9090
+              name: management
+              protocol: TCP
+          {{- with .Values.startupProbe }}
+          startupProbe:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          {{- with .Values.livenessProbe }}
+          livenessProbe:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          {{- with .Values.readinessProbe }}
+          readinessProbe:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          {{- with .Values.resources }}
+          resources:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          volumeMounts:
+            {{- if .Values.persistence.enabled }}
+            - name: document-storage
+              mountPath: /dms
+            {{- end }}
+            {{- if .Values.extraCaCerts }}
+            - name: extra-ca-certs
+              mountPath: /var/configs
+              readOnly: true
+            {{- end }}
+            {{- with .Values.volumeMounts }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+      volumes:
+        {{- if .Values.persistence.enabled }}
+        - name: document-storage
+          persistentVolumeClaim:
+            claimName: {{ .Values.persistence.existingClaim | default (include "sla-svc.fullname" .) }}
+        {{- end }}
+        {{- if .Values.extraCaCerts }}
+        - name: extra-ca-certs
+          projected:
+            sources:
+              - configMap:
+                  name: {{ include "sla-svc.fullname" . }}-extra-ca-certs
+                  items:
+                  - key: extra-ca-certs-bundle.pem
+                    path: extra-ca-certs-bundle.pem
+        {{- end }}
+        {{- with .Values.volumes }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+      {{- with .Values.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}

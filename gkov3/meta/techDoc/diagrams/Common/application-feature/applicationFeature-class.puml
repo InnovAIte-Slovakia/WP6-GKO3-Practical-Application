@@ -1,0 +1,8 @@
+@startuml
+hide circle
+applicationFeature : //**code**// : String [512]
+applicationFeature : _migrationFiltered : json
+applicationFeature : **name** : String [512]
+applicationFeature : _migration : json
+applicationFeature : _migrationSla : json
+@enduml

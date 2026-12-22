@@ -1,0 +1,10 @@
+@startuml
+hide circle
+notificationTransitions : //**code**// : String [512]
+notificationTransitions : targetState : String [512]
+notificationTransitions : **name** : String [512]
+notificationTransitions : action : String [512]
+notificationTransitions : sourceState : String [512]
+notificationTransitions : workflowId : String [512]
+notificationTransitions : classType : String [512]
+@enduml

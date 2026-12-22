@@ -1,0 +1,6 @@
+@startuml
+hide circle
+userRole : //**code**// : String [512]
+userRole : activities : Array<string>
+userRole : **name** : String [512]
+@enduml

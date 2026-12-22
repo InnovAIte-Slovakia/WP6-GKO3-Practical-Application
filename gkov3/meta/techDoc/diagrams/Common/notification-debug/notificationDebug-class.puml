@@ -1,0 +1,22 @@
+@startuml
+hide circle
+notificationDebug : generateId() : initRule 
+notificationDebug : //**code**// : String [512]
+notificationDebug : **outboxCode** : String [512]
+notificationDebug : created : String [512]
+notificationDebug : subject : String [1000]
+notificationDebug : profile : String [512]
+notificationDebug : entityId : String [512]
+notificationDebug : grouping : String [512]
+notificationDebug : users : Array<string>
+notificationDebug : transactionId : String [512]
+notificationDebug : payload : Object
+notificationDebug : recipients : Array<string>
+notificationDebug : targetState : String [512]
+notificationDebug : action : String [512]
+notificationDebug : text : String [20000]
+notificationDebug : mailFrom : String [512]
+notificationDebug : sourceState : String [512]
+notificationDebug : workflowId : String [512]
+notificationDebug : outcome : String [512]
+@enduml

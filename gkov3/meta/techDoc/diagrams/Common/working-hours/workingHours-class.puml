@@ -1,0 +1,10 @@
+@startuml
+hide circle
+workingHours : _migrationFiltered : json
+workingHours : //**code**// : String [512]
+workingHours : _migration : json
+workingHours : **name** : String [512]
+workingHours : disabled : Boolean
+workingHours : workRatio : Decimal
+workingHours : _migrationSla : json
+@enduml

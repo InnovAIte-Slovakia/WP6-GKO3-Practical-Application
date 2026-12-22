@@ -1,0 +1,11 @@
+@startuml
+hide circle
+opportunityImpact : types : Array<String<Ref<opportunityImpactType>>>
+opportunityImpact::types --> opportunityImpactType::code
+opportunityImpact : _migrationFiltered : json
+opportunityImpact : //**code**// : String [512]
+opportunityImpact : _migration : json
+opportunityImpact : **name** : String [512]
+opportunityImpact : disabled : Boolean
+opportunityImpact : _migrationSla : json
+@enduml

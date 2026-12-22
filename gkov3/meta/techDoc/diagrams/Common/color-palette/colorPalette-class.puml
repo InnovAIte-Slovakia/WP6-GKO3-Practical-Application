@@ -1,0 +1,15 @@
+@startuml
+hide circle
+colorPalette : generateId() : initRule 
+colorPalette : borderColor : String [512]
+colorPalette : backgroundColor : String [512]
+colorPalette : //**code**// : String [512]
+colorPalette : darkColor : String [512]
+colorPalette : **color** : String [512]
+colorPalette : **colorId** : String [512]
+colorPalette : icon : String [512]
+colorPalette : textColor : String [512]
+colorPalette : **name** : String [512]
+colorPalette : colorPalette : String [512]
+colorPalette : opacity : Decimal
+@enduml

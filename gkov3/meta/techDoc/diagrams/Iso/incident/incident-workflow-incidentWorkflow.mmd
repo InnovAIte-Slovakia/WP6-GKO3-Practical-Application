@@ -1,0 +1,7 @@
+stateDiagram-v2
+[*] --> initial: start
+analysed --> analysed: update
+analysed --> closed: close
+initial --> analysed: analyse
+initial --> initial: update
+closed --> closed: update

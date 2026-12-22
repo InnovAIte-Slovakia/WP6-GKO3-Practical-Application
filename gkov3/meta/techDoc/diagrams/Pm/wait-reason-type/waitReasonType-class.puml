@@ -1,0 +1,9 @@
+@startuml
+hide circle
+waitReasonType : _migrationFiltered : json
+waitReasonType : //**code**// : String [512]
+waitReasonType : _migration : json
+waitReasonType : **name** : String [512]
+waitReasonType : disabled : Boolean
+waitReasonType : _migrationSla : json
+@enduml

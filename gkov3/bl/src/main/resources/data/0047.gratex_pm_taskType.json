@@ -1,0 +1,64 @@
+{
+  "service": "taskTypeService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "appraisal",
+      "name": "Appraisal"
+    },
+    {
+      "code": "bug",
+      "name": "Bug"
+    },
+    {
+      "code": "chr",
+      "name": "Change Request"
+    },
+    {
+      "code": "consult",
+      "name": "Consultation"
+    },
+    {
+      "code": "di",
+      "name": "Data Intervention"
+    },
+    {
+      "code": "impl",
+      "name": "Task"
+    },
+    {
+      "code": "internalChr",
+      "name": "Internal Change Request"
+    },
+    {
+      "code": "internalSup",
+      "name": "Internal Support"
+    },
+    {
+      "code": "postRealisation",
+      "name": "Post Realization"
+    },
+    {
+      "code": "presales",
+      "name": "Presales Task"
+    },
+    {
+      "code": "rd",
+      "name": "R&D"
+    },
+    {
+      "code": "sdp",
+      "name": "Service Delivery Proposal"
+    },
+    {
+      "code": "sup",
+      "name": "Customer Support"
+    },
+    {
+      "code": "test",
+      "name": "Test Task"
+    }
+  ]
+}

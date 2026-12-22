@@ -1,0 +1,12 @@
+{
+  "service": "notificationSettingsService",
+  "flags": {
+    "initialOnly": true
+  },
+  "data": [
+    {
+      "code": "notification-settings",
+      "deliveryMode": "DEBUG"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+@startuml
+hide circle
+supportType : _migrationFiltered : json
+supportType : //**code**// : String [512]
+supportType : _migration : json
+supportType : **name** : String [512]
+supportType : disabled : Boolean
+supportType : _migrationSla : json
+@enduml

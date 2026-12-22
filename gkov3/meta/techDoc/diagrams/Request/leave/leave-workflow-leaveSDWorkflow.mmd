@@ -1,0 +1,19 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers | write SS_PMO,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+canceled --> canceled: update | write SS_PMO,@requester,@approver
+approved --> canceled: cancel | write SS_PMO,@requester
+approved --> rejected: reject | write SS_PMO,@approver
+approved --> approved: update | write SS_PMO,@approver
+inProgress --> canceled: cancel
+inProgress --> rejected: reject
+inProgress --> approvedByPMO: approve | Resolve Division Approvers
+inProgress --> inProgress: update | write SS_PMO
+initial --> canceled: cancel
+initial --> inProgress: startWork
+initial --> rejected: reject
+initial --> initial: update | write SS_PMO,@requester,@approver
+rejected --> rejected: update | write SS_PMO,@approver
+approvedByPMO --> canceled: cancel | write SS_PMO,@requester
+approvedByPMO --> rejected: reject | write SS_PMO,@approver
+approvedByPMO --> approved: approve | write SS_PMO,@approver
+approvedByPMO --> approvedByPMO: update | write SS_PMO,@approver

@@ -1,0 +1,20 @@
+INCIDENT
+hned na zaciatku mozem vyplnat vsetky atributy.
+pri vytvoreni do stavu INITIAL su vsak povinne tieto:
+- name
+- date of incident
+- place
+- description
+
+pri prechode do ANALYSED je treba vyplnit
+- typeOfIncident
+- incidentCategory
+- importance
+- owner
+
+pri prechode do CLOSED je treba vyplnit
+- reason
+- accidentEnd
+- transitionToNormal
+
+v stavoch INITIAL a ANALYSED musi byt z incidentu mozne vytvorit RACT, ktory bude s incidentom previazany a v nom po vytvoreni viditelny

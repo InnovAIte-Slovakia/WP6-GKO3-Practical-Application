@@ -1,0 +1,8 @@
+stateDiagram-v2
+[*] --> inProgress: start
+inProgress --> inProgress: update
+inProgress --> closed: close | Require No Open Tasks
+inProgress --> supported: toSupported
+closed --> closed: update
+supported --> supported: update
+supported --> closed: close | Require No Open Tasks

@@ -1,0 +1,76 @@
+{
+  "service": "applicationFeatureService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "milestone-oriented",
+      "name": "Milestone Oriented"
+    },
+    {
+      "code": "approver-required",
+      "name": "Approver Required"
+    },
+    {
+      "code": "send-solution",
+      "name": "Send solution"
+    },
+    {
+      "code": "issue",
+      "name": "Issue"
+    },
+    {
+      "code": "bug",
+      "name": "Bug"
+    },
+    {
+      "code": "chr",
+      "name": "Change Request"
+    },
+    {
+      "code": "sup",
+      "name": "Support Request"
+    },
+    {
+      "code": "inf",
+      "name": "Infrastructure Request"
+    },
+    {
+      "code": "no-cooperation-after-delivery",
+      "name": "No Cooperation After Delivery"
+    },
+    {
+      "code": "timedemand-required",
+      "name": "Time Demand Required"
+    },
+    {
+      "code": "environment-required",
+      "name": "Environment Required"
+    },
+    {
+      "code": "esb-off",
+      "name": "ESB - off"
+    },
+    {
+      "code": "two-stage-acceptation",
+      "name": "Two-Stage Acceptation"
+    },
+    {
+      "code": "internal-user-note-sync",
+      "name": "Internal user note sync"
+    },
+    {
+      "code": "gko-task-synchro-off",
+      "name": "GKO Task Synchronization Disabled"
+    },
+    {
+      "code": "notifications-off",
+      "name": "Notifications - off"
+    },
+    {
+      "code": "overdue-allowed",
+      "name": "Overdue allowed"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+@startuml
+hide circle
+efficiencyInspection : _migrationFiltered : json
+efficiencyInspection : //**code**// : String [512]
+efficiencyInspection : _migration : json
+efficiencyInspection : **name** : String [512]
+efficiencyInspection : disabled : Boolean
+efficiencyInspection : _migrationSla : json
+@enduml

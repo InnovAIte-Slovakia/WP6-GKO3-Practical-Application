@@ -1,0 +1,74 @@
+@startuml
+hide circle
+riskAnalysis : generateId() : initRule 
+riskAnalysis : resolveFields() : readRule 
+riskAnalysis : //**code**// : String [512]
+riskAnalysis : _migrationFiltered : json
+riskAnalysis : //workflow// : workflow
+riskAnalysis "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+riskAnalysis : validFrom : Date
+riskAnalysis : descriptionNote : descriptionNote
+riskAnalysis "0" *-- "1" descriptionNote
+hide circle
+descriptionNote : attachments : Array<attachment>
+descriptionNote "0" *-- "n" DocFile
+hide circle
+DocFile : extendFileInfo() : inputRule 
+DocFile : extendFileInfo() : saveRule 
+DocFile : dmsUrl() : readRule 
+DocFile : //**fileName**// : String [100]
+DocFile : //created// : created
+DocFile "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+DocFile : docType : String<Ref<projectDocType>> [512]
+DocFile::docType --> projectDocType::code
+DocFile : //entityId// : String [512]
+DocFile : //noteId// : objectId
+DocFile : **dmsId** : String [512]
+DocFile : renameFileName : String [100]
+DocFile : //fileSize// : Long
+DocFile : //commentId// : objectId
+DocFile : //thumbnailContentType// : String [512]
+DocFile : **docFileId** : objectId
+DocFile : //**contentType**// : String [512]
+DocFile : //**dmsUrl**// : String [512]
+descriptionNote : text : json
+descriptionNote : //type// : String<Ref<noteType>> [512]
+descriptionNote::type --> noteType::code
+descriptionNote : parentId : objectId
+riskAnalysis : commentNote : commentNote
+riskAnalysis "0" *-- "1" commentNote
+hide circle
+commentNote : attachments : Array<attachment>
+commentNote : text : json
+commentNote : //type// : String<Ref<noteType>> [512]
+commentNote::type --> noteType::code
+commentNote : parentId : objectId
+riskAnalysis : risks : Array<risk>
+riskAnalysis "0" *-- "n" risk
+hide circle
+risk : //riskAnalysisId// : String [512]
+risk : probabilityScore : String<Ref<riskProbabilityScore>> [512]
+risk::probabilityScore --> riskProbabilityScore::code
+risk : score : String<Ref<riskScore>> [512]
+risk::score --> riskScore::code
+risk : lastScore : String<Ref<riskScore>> [512]
+risk::lastScore --> riskScore::code
+risk : risk : String<Ref<risk>> [512]
+risk::risk --> risk::code
+risk : **id** : objectId
+risk : impactScore : String<Ref<riskImpactScore>> [512]
+risk::impactScore --> riskImpactScore::code
+risk : strategy : String<Ref<riskStrategy>> [512]
+risk::strategy --> riskStrategy::code
+riskAnalysis : _migration : json
+riskAnalysis : name : String [512]
+@enduml

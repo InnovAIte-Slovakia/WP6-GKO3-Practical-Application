@@ -1,0 +1,23 @@
+@startuml
+hide circle
+risk : owner : String<Ref<gkoUserInfo>> [512]
+risk::owner --> gkoUserInfo::code
+risk : _migrationFiltered : json
+risk : //**code**// : String [512]
+risk : impacts : Array<String<Ref<riskImpact>>>
+risk::impacts --> riskImpact::code
+risk : _migrationSla : json
+risk : measures : Array<String<Ref<riskMeasure>>>
+risk::measures --> riskMeasure::code
+risk : assets : Array<String<Ref<riskAsset>>>
+risk::assets --> riskAsset::code
+risk : riskType : String<Ref<riskType>> [512]
+risk::riskType --> riskType::code
+risk : _migration : json
+risk : **name** : String [512]
+risk : threats : Array<String<Ref<riskThreat>>>
+risk::threats --> riskThreat::code
+risk : vulnerabilities : Array<String<Ref<riskVulnerability>>>
+risk::vulnerabilities --> riskVulnerability::code
+risk : disabled : Boolean
+@enduml

@@ -1,0 +1,35 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+    plugins {
+        id 'io.freefair.lombok' version '9.8.2'
+    }
+}
+
+include 'bl-gko'
+project(':bl-gko').projectDir = new File('gkov3/bl')
+
+include 'bl-sla'
+project(':bl-sla').projectDir = new File('slav3/bl')
+
+for (p in ['telemetry', 'interfaces', 'core', 'core-batch', 'rql', 'cache', 'events', 'rql', 'gratex-rql-mongo',
+           'config', 'generic-resolver', 'gratex-rql-parser', 'http-json', 'http-json-dms', 'http-json-mongo',
+           'mongo-repository', 'core-workflow', 'docx-eval', 'jodconverter',
+           'core-utils', 'rql-db',  'dms-fs', 'mail', 'tools-doc',
+           'http-report','stream-xlsx', 'xlsx-import', 'core-report', 
+           'driver-base', 
+           'http-recaptcha', 'mongo-base',
+           'metaCompiler11', 'sql-xlsx', 'sql-repository',
+           'core-json', 'http-client5',
+            'driver-postgresql', 'mongo-postgresql', 'mongo-sql',
+           'logbook-spring-boot-autoconfigure', 'logbook-spring', 'logbook-loki', 'logbook-opensearch', 'logbook-cxf',
+            'openid-security', 'holiday-calendar', 'core-test', 'test-support'
+           ]) {
+    println new File(".").absolutePath
+    include ':' + p
+    project(':' + p).projectDir = new File('shared/spring-boot-libs/' + p)
+
+    include ':gko-common'
+    project(':gko-common').projectDir = new File('shared/gko-common/')
+}

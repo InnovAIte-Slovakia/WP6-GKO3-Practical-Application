@@ -1,0 +1,40 @@
+{
+  "service": "processService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "V01-2",
+      "name": "Integrated management system"
+    },
+    {
+      "code": "V01-3",
+      "name": "Quality management system"
+    },
+    {
+      "code": "V02",
+      "name": "Environmental management system"
+    },
+    {
+      "code": "V03",
+      "name": "Health and safety management"
+    },
+    {
+      "code": "V03-1",
+      "name": "Information security management system"
+    },
+    {
+      "code": "V03-2",
+      "name": "IT Service management system"
+    },
+    {
+      "code": "V03-3",
+      "name": "Software quality requirements and evalution"
+    },
+    {
+      "code": "V03-4",
+      "name": "Customer satisfaction - Quality management"
+    }
+  ]
+}

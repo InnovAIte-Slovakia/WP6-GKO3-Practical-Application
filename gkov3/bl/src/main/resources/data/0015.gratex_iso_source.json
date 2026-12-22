@@ -1,0 +1,58 @@
+{
+  "service": "sourceService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "001",
+      "name": "Risk elimination plan",
+      "disabled": true
+    },
+    {
+      "code": "002",
+      "name": "Audit finding"
+    },
+    {
+      "code": "003",
+      "name": "Incident"
+    },
+    {
+      "code": "004",
+      "name": "Health and safety inspection"
+    },
+    {
+      "code": "005",
+      "name": "Environmental management inspection"
+    },
+    {
+      "code": "006",
+      "name": "Other"
+    },
+    {
+      "code": "007",
+      "name": "Opportunity management plan",
+      "disabled": true
+    },
+    {
+      "code": "008",
+      "name": "Continuity plan test"
+    },
+    {
+      "code": "009",
+      "name": "Legal compliance"
+    },
+    {
+      "code": "010",
+      "name": "TISAX"
+    },
+    {
+      "code": "011",
+      "name": "Risk Analysis"
+    },
+    {
+      "code": "012",
+      "name": "Opportunity Analysis"
+    }
+  ]
+}

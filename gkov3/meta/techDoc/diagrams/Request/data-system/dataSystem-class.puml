@@ -1,0 +1,9 @@
+@startuml
+hide circle
+dataSystem : _migrationFiltered : json
+dataSystem : //**code**// : String [512]
+dataSystem : _migration : json
+dataSystem : **name** : String [512]
+dataSystem : disabled : Boolean
+dataSystem : _migrationSla : json
+@enduml

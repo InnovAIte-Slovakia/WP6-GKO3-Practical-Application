@@ -1,0 +1,9 @@
+@startuml
+hide circle
+auditedStandards : _migrationFiltered : json
+auditedStandards : //**code**// : String [512]
+auditedStandards : _migration : json
+auditedStandards : **name** : String [512]
+auditedStandards : disabled : Boolean
+auditedStandards : _migrationSla : json
+@enduml

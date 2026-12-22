@@ -1,0 +1,13 @@
+@startuml
+hide circle
+opportunity : owner : String<Ref<gkoUserInfo>> [512]
+opportunity::owner --> gkoUserInfo::code
+opportunity : _migrationFiltered : json
+opportunity : //**code**// : String [512]
+opportunity : _migration : json
+opportunity : **name** : String [512]
+opportunity : disabled : Boolean
+opportunity : impacts : Array<String<Ref<opportunityImpact>>>
+opportunity::impacts --> opportunityImpact::code
+opportunity : _migrationSla : json
+@enduml

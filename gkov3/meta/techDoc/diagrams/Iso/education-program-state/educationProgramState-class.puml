@@ -1,0 +1,18 @@
+@startuml
+hide circle
+educationProgramState : generateId() : initRule 
+educationProgramState : _migrationFiltered : json
+educationProgramState : //**code**// : String [512]
+educationProgramState : //workflow// : workflow
+educationProgramState "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+educationProgramState : _migration : json
+educationProgramState : **name** : String [512]
+educationProgramState : disabled : Boolean
+educationProgramState : _migrationSla : json
+@enduml

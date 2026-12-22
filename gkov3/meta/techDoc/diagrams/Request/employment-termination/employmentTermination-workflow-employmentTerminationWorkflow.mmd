@@ -1,0 +1,8 @@
+stateDiagram-v2
+[*] --> initial: start | Resolve Approvers
+canceled --> canceled: update | write SS_PMO,@approver,@requester,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+approved --> canceled: cancel | write SS_PMO,@approver,@requester,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+approved --> approved: update | write SS_PMO,@approver,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+initial --> canceled: cancel | write SS_PMO,@approver,@requester,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+initial --> approved: approve | write SS_PMO,@approver,@requester,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER
+initial --> initial: update | write SS_PMO,@approver,@requester,FIN_PEMGHEAD,FIN_HRMGHEAD,FIN_HRMGMEMBER,FIN_PEMGMEMBER

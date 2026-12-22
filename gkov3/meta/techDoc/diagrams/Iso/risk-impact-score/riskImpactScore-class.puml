@@ -1,0 +1,10 @@
+@startuml
+hide circle
+riskImpactScore : _migrationFiltered : json
+riskImpactScore : //**code**// : String [512]
+riskImpactScore : _migration : json
+riskImpactScore : **name** : String [512]
+riskImpactScore : disabled : Boolean
+riskImpactScore : value : Decimal
+riskImpactScore : _migrationSla : json
+@enduml

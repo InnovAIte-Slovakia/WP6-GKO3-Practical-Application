@@ -1,0 +1,99 @@
+@startuml
+hide circle
+milestone : generateId() : initRule 
+milestone : copyProjectItem() : initRule 
+milestone : readAllHistoryCommunicationField() : readRule 
+milestone : copyProjectItem() : saveRule 
+milestone : //**code**// : String [512]
+milestone : //parentProject// : String<Ref<project>> [512]
+milestone::parentProject --> project::code
+milestone : _migrationFiltered : json
+milestone : //workflow// : workflow
+milestone "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+milestone : //work// : work
+milestone "0" *-- "1" work
+hide circle
+work : split : Array<split>
+work "0" *-- "n" split
+hide circle
+split : **itemId** : Long
+split : role : String<Ref<projectRole>> [512]
+split::role --> projectRole::code
+split : //**code**// : String [512]
+split : **workHours** : Duration
+work : **totalWorkHours** : Duration
+milestone : dueDate : Date
+milestone : environmentDeployment : String<Ref<projectEnvironment>> [512]
+milestone::environmentDeployment --> projectEnvironment::code
+milestone : descriptionNote : descriptionNote
+milestone "0" *-- "1" descriptionNote
+hide circle
+descriptionNote : attachments : Array<attachment>
+descriptionNote "0" *-- "n" DocFile
+hide circle
+DocFile : extendFileInfo() : inputRule 
+DocFile : extendFileInfo() : saveRule 
+DocFile : dmsUrl() : readRule 
+DocFile : //**fileName**// : String [100]
+DocFile : //created// : created
+DocFile "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+DocFile : docType : String<Ref<projectDocType>> [512]
+DocFile::docType --> projectDocType::code
+DocFile : //entityId// : String [512]
+DocFile : //noteId// : objectId
+DocFile : **dmsId** : String [512]
+DocFile : renameFileName : String [100]
+DocFile : //fileSize// : Long
+DocFile : //commentId// : objectId
+DocFile : //thumbnailContentType// : String [512]
+DocFile : **docFileId** : objectId
+DocFile : //**contentType**// : String [512]
+DocFile : //**dmsUrl**// : String [512]
+descriptionNote : text : json
+descriptionNote : //type// : String<Ref<noteType>> [512]
+descriptionNote::type --> noteType::code
+descriptionNote : parentId : String<Ref<>> [512]
+descriptionNote::parentId --> ::code
+milestone : commentNote : commentNote
+milestone "0" *-- "1" commentNote
+hide circle
+commentNote : attachments : Array<attachment>
+commentNote : text : json
+commentNote : //type// : String<Ref<noteType>> [512]
+commentNote::type --> noteType::code
+commentNote : parentId : String<Ref<>> [512]
+commentNote::parentId --> ::code
+milestone : //path// : Array<path>
+milestone "0" *-- "n" path
+hide circle
+path : //**code**// : String<Ref<projectItem>> [512]
+path::code --> projectItem::code
+path : level : Int
+path : **pathId** : Long
+path : **classType** : String [512]
+path : **parentId** : String [512]
+path : **directParent** : Boolean
+milestone : //parentSlaRequest// : String<Ref<projectItem>> [512]
+milestone::parentSlaRequest --> projectItem::code
+milestone : **name** : String [512]
+milestone : **parentItem** : String [512]
+milestone : _migration : json
+milestone : estimate : estimate
+milestone "0" *-- "1" estimate
+hide circle
+estimate : split : Array<split>
+estimate : **totalWorkHours** : Duration
+estimate : dueDate : Date
+milestone : startDate : Date
+milestone : //parentMilestone// : String<Ref<milestone>> [512]
+milestone::parentMilestone --> milestone::code
+@enduml

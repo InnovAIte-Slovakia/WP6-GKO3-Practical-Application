@@ -1,0 +1,10 @@
+@startuml
+hide circle
+opportunityImpactScore : _migrationFiltered : json
+opportunityImpactScore : //**code**// : String [512]
+opportunityImpactScore : _migration : json
+opportunityImpactScore : **name** : String [512]
+opportunityImpactScore : disabled : Boolean
+opportunityImpactScore : value : Decimal
+opportunityImpactScore : _migrationSla : json
+@enduml

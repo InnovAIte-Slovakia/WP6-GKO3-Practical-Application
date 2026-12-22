@@ -1,0 +1,16 @@
+{
+  "service": "opportunityStrategyService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "applicable",
+      "name": "Applicable"
+    },
+    {
+      "code": "notApplicable",
+      "name": "Not applicable"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+# Default values for gko-svc.
+# Generated/modified by AI Kilo Code, used model gti-litellm/google/gemini-4-argon
+
+# This will set the replicaset count more information can be found here: https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/
+replicaCount: 1
+# This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/
+image:
+  registry: registry.example.com
+  repository: gko3/gko3-svc
+  # This sets the pull policy for images.
+  pullPolicy: IfNotPresent
+  # Overrides the image tag whose default is the chart appVersion.
+  tag: "300"
+# This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
+imagePullSecrets: []
+# This is to override the chart name.
+nameOverride: ""
+# Pin all resource names to gko3-svc (chart is gko-svc, release/app name is gko3-svc;
+# without this the fullname helper would produce gko3-svc-gko-svc-* names).
+fullnameOverride: "gko3-svc"
+# This section builds out the service account more information can be found here: https://kubernetes.io/docs/concepts/security/service-accounts/
+serviceAccount:
+  # Specifies whether a service account should be created
+  create: true
+  # Automatically mount a ServiceAccount's API credentials?
+  automount: true
+  # Annotations to add to the service account
+  annotations: {}
+  # The name of the service account to use.
+  # If not set and create is true, a name is generated using the fullname template
+  name: ""
+# This is for setting Kubernetes Annotations to a Pod.
+# For more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
+podAnnotations:
+  prometheus.io/scrape: "true"
+  prometheus.io/port: "9090"
+  prometheus.io/path: "/actuator/prometheus"
+# This is for setting Kubernetes Labels to a Pod.
+# For more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
+podLabels: {}
+podSecurityContext: {}
+# fsGroup: 2000
+
+securityContext: {}
+# capabilities:
+#   drop:
+#   - ALL
+# readOnlyRootFilesystem: true
+# runAsNonRoot: true
+# runAsUser: 1000
+
+# This is for setting up a service more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/
+service:
+  # This sets the service type more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types
+  type: ClusterIP
+  # This sets the ports more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/#field-spec-ports
+  port: 8080
+# This block is for setting up the ingress for more information can be found here: https://kubernetes.io/docs/concepts/services-networking/ingress/
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  hosts:
+    - host: chart-example.local
+      paths:
+        - path: /
+          pathType: ImplementationSpecific
+  tls: []
+# Istio VirtualService for external traffic routing (enabled per environment in values-*.yaml)
+istio:
+  enabled: false
+  gateway: "istio-system/istio-gw"
+  hostname: "gko3-dev.example.com"
+  # Optional path routes matched BEFORE the catch-all (sibling apps on the same hostname)
+  extraRoutes: []
+# OTel observability (traces -> Tempo)
+otel:
+  serviceName: "gko3-svc"
+  exporterOtlpEndpoint: "http://tempo.observability.svc.cluster.local:4317"
+  exporterOtlpProtocol: "grpc"
+  exporterOtlpInsecure: "true"
+  tracesSampler: "parentbased_always_on"
+  tracesSamplerArg: "1.0"
+  metricsExporter: "none"
+  resourceAttributes: "deployment.environment=dev,project=gko3,service.version=0.1.1"
+  # Custom extension for span name customization
+  javaagentExtensions: "/opt/gko/opentelemetry-javaagent-2.29.0.jar"
+  httpServerRouteBasedNaming: "true"
+# Non-secret app configuration (injected as env vars via ConfigMap)
+config:
+  clientId: "gko"
+  datasourceMaximumPoolSize: "25"
+# Secrets — real credentials are NEVER committed as plaintext.
+#
+# With secrets.create=false (the default) the chart renders no Secret itself: the
+# Secrets named below must already exist in the namespace (for example created by
+# sealed-secrets or an external secrets operator).
+#   gko3-svc-secrets       -> GKOV3_CLIENT_SECRET, GKOV3_DB_URL (app env vars)
+#   gko3-svc-db            -> username/password of the gko3 DB owner (CNPG bootstrap.initdb.secret)
+#   gko3-svc-pg-superuser  -> postgres superuser credentials (CNPG superuserSecret)
+#
+# Manual helm: set secrets.create=true and inject the plaintext
+# values at deploy time (--set / CI / external-secrets):
+#
+#   helm upgrade --install gko3-svc . -n <ns> \
+#     --set secrets.create=true \
+#     --set secrets.gkov3ClientSecret=$KC_SECRET \
+#     --set secrets.dbPassword=$DB_PW \
+#     --set secrets.pgSuperuserPassword=$PG_SUPER_PW
+#
+# Where the values come from:
+#   gkov3ClientSecret   — Keycloak admin console (realm gko3 -> Clients -> gko-app
+#                         -> Credentials) or the vault where the dev team stored it.
+#   gkov3DbUrl          — CONSTRUCTED, not fetched: the kubernetes profile has no
+#                         datasource username/password properties, so the creds must
+#                         be embedded in the JDBC URL:
+#                         jdbc:postgresql://<user>:<password>@gko3-svc-postgres-rw.gko3.svc.cluster.local:5432/gko3_db
+#   dbUsername          — optional, defaults to postgres.auth.username (gko3)
+#   dbPassword          — GENERATED (openssl rand -hex 24). It does not exist
+#                         anywhere yet: CNPG reads it from the sealed Secret at
+#                         cluster creation and it BECOMES the gko3 user's password.
+#   pgSuperuserPassword — GENERATED the same way; becomes the postgres superuser
+#                         password via the CNPG superuserSecret.
+#
+# NOTE: CNPG only reads initdb.secret / superuserSecret at cluster CREATION —
+# re-sealing after the cluster exists has no effect until it is recreated.
+secrets:
+  create: false
+  gkov3ClientSecret: ""
+  gkov3DbUrl: ""
+  dbUsername: ""
+  dbPassword: ""
+  pgSuperuserPassword: ""
+# PostgreSQL — CloudNativePG (CNPG) Cluster.
+# Runs inside the gko3 namespace next to the app; the app connects to the -rw service
+# gko3-svc-postgres-rw.gko3.svc.cluster.local:5432. The app auto-creates its schema
+# (135 tables) on first boot against the empty DB.
+postgres:
+  cluster:
+    enabled: true
+    instances: 1
+    # Standard CNPG image (no extensions needed by gko)
+    imageName: registry.example.com/library/cnpg/postgresql:18.1-standard-trixie
+    storage:
+      size: 60Gi
+      storageClass: local-path
+    resources:
+      requests:
+        cpu: 500m
+        memory: 2Gi
+      limits:
+        # Canonical form on purpose: CNPG rewrites 1000m -> "1", which keeps
+        # ArgoCD permanently OutOfSync (endless selfHeal loop).
+        cpu: "1"
+        memory: 2Gi
+    nodeSelector: {}
+    postgresql:
+      parameters:
+        max_connections: '100'
+        shared_buffers: 512MB
+        effective_cache_size: 1536MB
+        maintenance_work_mem: 128MB
+        checkpoint_completion_target: '0.9'
+        wal_buffers: 16MB
+        default_statistics_target: '100'
+        random_page_cost: '1.1'
+        effective_io_concurrency: '200'
+        work_mem: 8MB
+        huge_pages: 'off'
+        min_wal_size: 1GB
+        max_wal_size: 2GB
+        log_min_duration_statement: '50'
+        # Required by the gko app (XA/akka prepared transactions);
+        # replaces gkov3/docker/docker-compose-db/pginit.sql
+        max_prepared_transactions: '100'
+      shared_preload_libraries:
+        - pg_stat_statements
+        - pgaudit
+    annotations:
+      prometheus.io/path: metrics
+      prometheus.io/port: '9187'
+      prometheus.io/scrape: 'true'
+  auth:
+    database: gko3_db
+    username: gko3
+  pooler:
+    enabled: false
+  nodeport:
+    enabled: false
+# Persistent storage for documents
+persistence:
+  enabled: true
+  accessMode: ReadWriteOnce
+  size: 5Gi
+  storageClass: "local-path"
+# JVM options for the app container. Includes -Ddms.root=/dms (document
+# storage root — must keep pointing at the /dms volume mount). Environment
+# overlays may raise -Xmx here for heavy runs (e.g. bulk DMS import),
+# together with resources.limits.memory.
+javaOpts: "-Xmx2g -Xms1g -XX:+UseG1GC -XX:MaxMetaspaceSize=512m -Ddms.root=/dms"
+resources:
+  limits:
+    cpu: 2000m
+    memory: 3Gi
+  requests:
+    cpu: 1000m
+    memory: 3Gi
+# This is to setup the liveness and readiness probes more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/
+startupProbe:
+  httpGet:
+    path: /actuator/health/liveness
+    port: management
+    scheme: HTTP
+  initialDelaySeconds: 60
+  periodSeconds: 10
+  failureThreshold: 60
+  timeoutSeconds: 5
+livenessProbe:
+  failureThreshold: 5
+  httpGet:
+    path: /actuator/health/liveness
+    port: management
+    scheme: HTTP
+  periodSeconds: 10
+  successThreshold: 1
+  timeoutSeconds: 5
+readinessProbe:
+  failureThreshold: 3
+  httpGet:
+    path: /actuator/health/readiness
+    port: management
+    scheme: HTTP
+  periodSeconds: 10
+  successThreshold: 1
+  timeoutSeconds: 1
+# This section is for setting up autoscaling more information can be found here: https://kubernetes.io/docs/concepts/workloads/autoscaling/
+autoscaling:
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 100
+  targetCPUUtilizationPercentage: 80
+  # targetMemoryUtilizationPercentage: 80
+# Additional volumes on the output Deployment definition.
+volumes: []
+# - name: foo
+#   secret:
+#     secretName: mysecret
+#     optional: false
+
+# Additional volumeMounts on the output Deployment definition.
+volumeMounts: []
+# - name: foo
+#   mountPath: "/etc/foo"
+#   readOnly: true
+
+nodeSelector: {}
+tolerations: []
+affinity: {}

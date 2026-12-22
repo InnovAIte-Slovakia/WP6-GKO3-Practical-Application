@@ -1,0 +1,362 @@
+{
+    "controller": {
+        "baseUrl": "pm/project-member",
+        "permissions": {
+            "read": [
+                "pm#read"
+            ],
+            "write": [
+                "pm#office",
+                "sla#office"
+            ]
+        },
+        "roles": {
+            "read": [
+                "ESB_SLA",
+                "SS_PMO",
+                "IS_SLADIRECTOR",
+                "FIN_PPCGHEAD",
+                "FIN_PRJCONTROLLING",
+                "ALL_MEMBER",
+                "IS_SLAMEMBER",
+                "IS_SLAHEAD"
+            ],
+            "write": [
+                "SS_PMO",
+                "ESB_SLA",
+                "IS_SLADIRECTOR",
+                "IS_SLAMEMBER",
+                "IS_SLAHEAD"
+            ]
+        }
+    },
+    "entityModel": {
+        "updateInfo": true,
+        "init": {
+            "rules": {
+                "Generate Id": {
+                    "name": "Generate Id",
+                    "description": "Generates a unique project member code with prefix PMB using GkoUtils.generateEntityCode",
+                    "implementedInClass": "com.gratex.bl.gko.ProjectMemberModel"
+                }
+            }
+        },
+        "input": {
+            "validations": {
+                "checkWritePermissions": {
+                    "name": "checkWritePermissions",
+                    "implementedInClass": "com.gratex.bl.gko.ProjectMemberModel"
+                }
+            }
+        },
+        "beanPath": "com.gratex.bl.gko.ProjectMemberModel",
+        "name": "Migration",
+        "save": {
+            "rules": {
+                "releaseUserProjectCache": {
+                    "name": "releaseUserProjectCache",
+                    "implementedInClass": "com.gratex.bl.gko.ProjectMemberModel"
+                }
+            }
+        },
+        "json": false,
+        "description": "Interface providing migration-related metadata fields for tracking data imported from legacy systems",
+        "type": "object",
+        "properties": {
+            "approver": {
+                "default": false,
+                "name": "Approver",
+                "description": "Indicates this member can approve tasks on the project",
+                "type": "boolean",
+                "required": true
+            },
+            "_migrationFiltered": {
+                "internal": true,
+                "name": "Migration Filtered",
+                "description": "Filtered subset of the migration payload after processing, retaining only fields relevant to the target entity structure",
+                "type": "json"
+            },
+            "_warnings": {
+                "framework": true,
+                "name": "Optional warnings",
+                "skipHistory": true,
+                "description": "Optional warnings stored for entity",
+                "persistent": false,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.model.WarningModel",
+                    "type": "object",
+                    "properties": {
+                        "hints": {
+                            "name": "Warning free hints",
+                            "description": "Warning free hints",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "id": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Warning id",
+                            "description": "Warning id",
+                            "type": "objectId"
+                        },
+                        "message": {
+                            "name": "Warning message",
+                            "description": "Warning message",
+                            "type": "string",
+                            "required": true
+                        }
+                    }
+                }
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "code": {
+                "name": "Entity Id",
+                "description": "Unique entity identifier (primary key)",
+                "entityId": true,
+                "type": "string",
+                "calculated": true,
+                "required": true
+            },
+            "role": {
+                "ref": {
+                    "predicates": {
+                        "Same Projects": {
+                            "name": "Same Projects",
+                            "description": "Validates that the selected role is defined on the current project or one of its ancestor projects; prevents cross-project role assignment",
+                            "implementedInClass": "com.gratex.bl.gko.ProjectMemberModel"
+                        }
+                    },
+                    "checkConstraintDiff": true,
+                    "repository": "projectRoleRepository",
+                    "checkConstraint": true,
+                    "entity": "projectRole"
+                },
+                "name": "Role",
+                "description": "The project role assigned to this member for work estimation and billing; must be defined on the current project or one of its ancestor projects",
+                "type": "string"
+            },
+            "tester": {
+                "default": false,
+                "name": "Tester",
+                "description": "Indicates this member performs testing activities on the project",
+                "type": "boolean",
+                "required": true
+            },
+            "_meta": {
+                "framework": true,
+                "name": "Free metadata",
+                "description": "System free meta data provided for client",
+                "additionalProperties": true,
+                "persistent": false,
+                "type": "object",
+                "calculated": true
+            },
+            "project": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "projectRepository",
+                    "checkConstraint": true,
+                    "entity": "project"
+                },
+                "name": "Project",
+                "description": "The project this member belongs to; scoped per-project with a cache index for fast lookup",
+                "index": [
+                    {
+                        "cache": true,
+                        "name": "project"
+                    }
+                ],
+                "type": "string",
+                "required": true
+            },
+            "admin": {
+                "default": false,
+                "name": "Admin",
+                "description": "Indicates this member has administrative rights on the project including SLA items, should be appointed if SLA part is driven mainly by local project admin, not by SLA office",
+                "type": "boolean",
+                "required": true
+            },
+            "_migrationSla": {
+                "internal": true,
+                "name": "Migration SLA",
+                "description": "Raw JSON payload from the legacy SLA system import, stored internally and not exposed through the public API",
+                "type": "json"
+            },
+            "salesUser": {
+                "default": false,
+                "name": "Sales User",
+                "description": "Indicates this member has a sales role on the project",
+                "type": "boolean",
+                "required": true
+            },
+            "_migration": {
+                "internal": true,
+                "name": "Migration",
+                "description": "Raw JSON payload from the legacy system import, stored internally and not exposed through the public API",
+                "type": "json"
+            },
+            "analyst": {
+                "default": false,
+                "name": "Analyst",
+                "description": "Indicates this member performs analysis work on the project",
+                "type": "boolean",
+                "required": true
+            },
+            "disabled": {
+                "default": false,
+                "name": "Disabled",
+                "description": "Indicates this enum/lookup entry is disabled and should not be offered for selection in the UI or API",
+                "type": "boolean"
+            },
+            "_id": {
+                "internal": true,
+                "framework": true,
+                "name": "Internal generated id",
+                "skipHistory": true,
+                "description": "Internal id generated automatically by database.",
+                "type": "any"
+            },
+            "user": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "allUserInfoRepository",
+                    "checkConstraint": true,
+                    "entity": "allUserInfo"
+                },
+                "name": "User",
+                "description": "The team member user assigned to this project",
+                "type": "string",
+                "required": true
+            },
+            "supervisor": {
+                "default": false,
+                "name": "Supervisor",
+                "description": "Indicates this member acts as a supervisor for SLA items on the project",
+                "type": "boolean",
+                "required": true
+            },
+            "solver": {
+                "default": false,
+                "name": "Solver",
+                "description": "Indicates this member can be assigned as a solver for tasks and SLA items",
+                "type": "boolean",
+                "required": true
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "gratex.pm.projectMember",
+    "modules": [
+        "pm"
+    ]
+}

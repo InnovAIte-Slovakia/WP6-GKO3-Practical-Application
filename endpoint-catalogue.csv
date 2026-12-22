@@ -1,0 +1,879 @@
+method,path,tags,summary,operationId,description,parameters,requestBody,responses,deprecated
+GET,/app/ui-logout/,ui-controller,,logout,,,,200,False
+GET,/brq/absence-type/?{rqlQuery},universal-api-controller,,/brq/absence-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/absence-type/export/csv/,universal-api-controller,,/brq/absence-type/export/csv/GET,,,,,False
+GET,/brq/absence-type/export/xlsx/,universal-api-controller,,/brq/absence-type/export/xlsx/GET,,,,,False
+GET,/brq/absence-type/{entityId},universal-api-controller,,/brq/absence-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/absence/,universal-api-controller,,/brq/absence/POST,,,application/json,,False
+GET,/brq/absence/?{rqlQuery},universal-api-controller,,/brq/absence/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/absence/export/csv/,universal-api-controller,,/brq/absence/export/csv/GET,,,,,False
+GET,/brq/absence/export/xlsx/,universal-api-controller,,/brq/absence/export/xlsx/GET,,,,,False
+POST,/brq/absence/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/absence/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/absence/multiCsv,universal-api-controller,,/brq/absence/multiCsvPOST,,,text/csv,,False
+POST,/brq/absence/ndjson,universal-api-controller,,/brq/absence/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/absence/{entityId},universal-api-controller,,/brq/absence/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/absence/{entityId},universal-api-controller,,/brq/absence/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/absence/{entityId}/action/{action},universal-api-controller,,/brq/absence/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/brq/business-trip-car/,universal-api-controller,,/brq/business-trip-car/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/business-trip-car/,universal-api-controller,,/brq/business-trip-car/POST,,,application/json,,False
+GET,/brq/business-trip-car/?{rqlQuery},universal-api-controller,,/brq/business-trip-car/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/business-trip-car/?{rqlQuery},universal-api-controller,,/brq/business-trip-car/POST_1,,,application/json,,False
+GET,/brq/business-trip-car/export/csv/,universal-api-controller,,/brq/business-trip-car/export/csv/GET,,,,,False
+GET,/brq/business-trip-car/export/xlsx/,universal-api-controller,,/brq/business-trip-car/export/xlsx/GET,,,,,False
+POST,/brq/business-trip-car/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/business-trip-car/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/business-trip-car/multiCsv,universal-api-controller,,/brq/business-trip-car/multiCsvPOST,,,text/csv,,False
+POST,/brq/business-trip-car/ndjson,universal-api-controller,,/brq/business-trip-car/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/business-trip-car/{entityId},universal-api-controller,,/brq/business-trip-car/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/business-trip-car/{entityId},universal-api-controller,,/brq/business-trip-car/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/business-trip-car/{entityId}/action/{action},universal-api-controller,,/brq/business-trip-car/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/brq/business-trip/,universal-api-controller,,/brq/business-trip/POST,,,application/json,,False
+GET,/brq/business-trip/?{rqlQuery},universal-api-controller,,/brq/business-trip/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/business-trip/export/csv/,universal-api-controller,,/brq/business-trip/export/csv/GET,,,,,False
+GET,/brq/business-trip/export/xlsx/,universal-api-controller,,/brq/business-trip/export/xlsx/GET,,,,,False
+POST,/brq/business-trip/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/business-trip/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/business-trip/multiCsv,universal-api-controller,,/brq/business-trip/multiCsvPOST,,,text/csv,,False
+POST,/brq/business-trip/ndjson,universal-api-controller,,/brq/business-trip/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/business-trip/{entityId},universal-api-controller,,/brq/business-trip/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/business-trip/{entityId},universal-api-controller,,/brq/business-trip/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/business-trip/{entityId}/action/{action},universal-api-controller,,/brq/business-trip/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/brq/computer-type/?{rqlQuery},universal-api-controller,,/brq/computer-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/computer-type/export/csv/,universal-api-controller,,/brq/computer-type/export/csv/GET,,,,,False
+GET,/brq/computer-type/export/xlsx/,universal-api-controller,,/brq/computer-type/export/xlsx/GET,,,,,False
+GET,/brq/computer-type/{entityId},universal-api-controller,,/brq/computer-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/brq/data-access-request-type/?{rqlQuery},universal-api-controller,,/brq/data-access-request-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/data-access-request-type/export/csv/,universal-api-controller,,/brq/data-access-request-type/export/csv/GET,,,,,False
+GET,/brq/data-access-request-type/export/xlsx/,universal-api-controller,,/brq/data-access-request-type/export/xlsx/GET,,,,,False
+GET,/brq/data-access-request-type/{entityId},universal-api-controller,,/brq/data-access-request-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/brq/data-access-type/?{rqlQuery},universal-api-controller,,/brq/data-access-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/data-access-type/export/csv/,universal-api-controller,,/brq/data-access-type/export/csv/GET,,,,,False
+GET,/brq/data-access-type/export/xlsx/,universal-api-controller,,/brq/data-access-type/export/xlsx/GET,,,,,False
+GET,/brq/data-access-type/{entityId},universal-api-controller,,/brq/data-access-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/data-access/,universal-api-controller,,/brq/data-access/POST,,,application/json,,False
+GET,/brq/data-access/?{rqlQuery},universal-api-controller,,/brq/data-access/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/data-access/export/csv/,universal-api-controller,,/brq/data-access/export/csv/GET,,,,,False
+GET,/brq/data-access/export/xlsx/,universal-api-controller,,/brq/data-access/export/xlsx/GET,,,,,False
+POST,/brq/data-access/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/data-access/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/data-access/multiCsv,universal-api-controller,,/brq/data-access/multiCsvPOST,,,text/csv,,False
+POST,/brq/data-access/ndjson,universal-api-controller,,/brq/data-access/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/data-access/{entityId},universal-api-controller,,/brq/data-access/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/data-access/{entityId},universal-api-controller,,/brq/data-access/{entityId}POST,,{entityId},application/json,,False
+GET,/brq/data-system/?{rqlQuery},universal-api-controller,,/brq/data-system/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/data-system/export/csv/,universal-api-controller,,/brq/data-system/export/csv/GET,,,,,False
+GET,/brq/data-system/export/xlsx/,universal-api-controller,,/brq/data-system/export/xlsx/GET,,,,,False
+GET,/brq/data-system/{entityId},universal-api-controller,,/brq/data-system/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/employment-change/,universal-api-controller,,/brq/employment-change/POST,,,application/json,,False
+GET,/brq/employment-change/?{rqlQuery},universal-api-controller,,/brq/employment-change/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/employment-change/export/csv/,universal-api-controller,,/brq/employment-change/export/csv/GET,,,,,False
+GET,/brq/employment-change/export/xlsx/,universal-api-controller,,/brq/employment-change/export/xlsx/GET,,,,,False
+POST,/brq/employment-change/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/employment-change/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/employment-change/multiCsv,universal-api-controller,,/brq/employment-change/multiCsvPOST,,,text/csv,,False
+POST,/brq/employment-change/ndjson,universal-api-controller,,/brq/employment-change/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/employment-change/{entityId},universal-api-controller,,/brq/employment-change/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/employment-change/{entityId},universal-api-controller,,/brq/employment-change/{entityId}POST,,{entityId},application/json,,False
+GET,/brq/employment-contract/?{rqlQuery},universal-api-controller,,/brq/employment-contract/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/employment-contract/export/csv/,universal-api-controller,,/brq/employment-contract/export/csv/GET,,,,,False
+GET,/brq/employment-contract/export/xlsx/,universal-api-controller,,/brq/employment-contract/export/xlsx/GET,,,,,False
+GET,/brq/employment-contract/{entityId},universal-api-controller,,/brq/employment-contract/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/brq/employment-position/?{rqlQuery},universal-api-controller,,/brq/employment-position/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/employment-position/export/csv/,universal-api-controller,,/brq/employment-position/export/csv/GET,,,,,False
+GET,/brq/employment-position/export/xlsx/,universal-api-controller,,/brq/employment-position/export/xlsx/GET,,,,,False
+GET,/brq/employment-position/{entityId},universal-api-controller,,/brq/employment-position/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/brq/employment-termination/,universal-api-controller,,/brq/employment-termination/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/employment-termination/,universal-api-controller,,/brq/employment-termination/POST,,,application/json,,False
+GET,/brq/employment-termination/?{rqlQuery},universal-api-controller,,/brq/employment-termination/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/employment-termination/?{rqlQuery},universal-api-controller,,/brq/employment-termination/POST_1,,,application/json,,False
+GET,/brq/employment-termination/export/csv/,universal-api-controller,,/brq/employment-termination/export/csv/GET,,,,,False
+GET,/brq/employment-termination/export/xlsx/,universal-api-controller,,/brq/employment-termination/export/xlsx/GET,,,,,False
+POST,/brq/employment-termination/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/employment-termination/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/employment-termination/multiCsv,universal-api-controller,,/brq/employment-termination/multiCsvPOST,,,text/csv,,False
+POST,/brq/employment-termination/ndjson,universal-api-controller,,/brq/employment-termination/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/employment-termination/{entityId},universal-api-controller,,/brq/employment-termination/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/employment-termination/{entityId},universal-api-controller,,/brq/employment-termination/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/employment-termination/{entityId}/action/{action},universal-api-controller,,/brq/employment-termination/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/brq/employment/,universal-api-controller,,/brq/employment/POST,,,application/json,,False
+GET,/brq/employment/?{rqlQuery},universal-api-controller,,/brq/employment/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/employment/export/csv/,universal-api-controller,,/brq/employment/export/csv/GET,,,,,False
+GET,/brq/employment/export/xlsx/,universal-api-controller,,/brq/employment/export/xlsx/GET,,,,,False
+POST,/brq/employment/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/employment/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/employment/multiCsv,universal-api-controller,,/brq/employment/multiCsvPOST,,,text/csv,,False
+POST,/brq/employment/ndjson,universal-api-controller,,/brq/employment/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/employment/{entityId},universal-api-controller,,/brq/employment/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/employment/{entityId},universal-api-controller,,/brq/employment/{entityId}POST,,{entityId},application/json,,False
+GET,/brq/information-store-type/,universal-api-controller,,/brq/information-store-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/information-store-type/,universal-api-controller,,/brq/information-store-type/POST,,,application/json,,False
+GET,/brq/information-store-type/?{rqlQuery},universal-api-controller,,/brq/information-store-type/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/information-store-type/?{rqlQuery},universal-api-controller,,/brq/information-store-type/POST_1,,,application/json,,False
+GET,/brq/information-store-type/export/csv/,universal-api-controller,,/brq/information-store-type/export/csv/GET,,,,,False
+GET,/brq/information-store-type/export/xlsx/,universal-api-controller,,/brq/information-store-type/export/xlsx/GET,,,,,False
+POST,/brq/information-store-type/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/information-store-type/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/information-store-type/multiCsv,universal-api-controller,,/brq/information-store-type/multiCsvPOST,,,text/csv,,False
+POST,/brq/information-store-type/ndjson,universal-api-controller,,/brq/information-store-type/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/information-store-type/{entityId},universal-api-controller,,/brq/information-store-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/information-store-type/{entityId},universal-api-controller,,/brq/information-store-type/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/information-store/,universal-api-controller,,/brq/information-store/POST,,,application/json,,False
+GET,/brq/information-store/?{rqlQuery},universal-api-controller,,/brq/information-store/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/information-store/export/csv/,universal-api-controller,,/brq/information-store/export/csv/GET,,,,,False
+GET,/brq/information-store/export/xlsx/,universal-api-controller,,/brq/information-store/export/xlsx/GET,,,,,False
+POST,/brq/information-store/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/information-store/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/information-store/multiCsv,universal-api-controller,,/brq/information-store/multiCsvPOST,,,text/csv,,False
+POST,/brq/information-store/ndjson,universal-api-controller,,/brq/information-store/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/information-store/{entityId},universal-api-controller,,/brq/information-store/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/information-store/{entityId},universal-api-controller,,/brq/information-store/{entityId}POST,,{entityId},application/json,,False
+GET,/brq/leave/,universal-api-controller,,/brq/leave/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/leave/,universal-api-controller,,/brq/leave/POST,,,application/json,,False
+GET,/brq/leave/?{rqlQuery},universal-api-controller,,/brq/leave/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/brq/leave/?{rqlQuery},universal-api-controller,,/brq/leave/POST_1,,,application/json,,False
+GET,/brq/leave/export/csv/,universal-api-controller,,/brq/leave/export/csv/GET,,,,,False
+GET,/brq/leave/export/xlsx/,universal-api-controller,,/brq/leave/export/xlsx/GET,,,,,False
+POST,/brq/leave/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/leave/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/leave/multiCsv,universal-api-controller,,/brq/leave/multiCsvPOST,,,text/csv,,False
+POST,/brq/leave/ndjson,universal-api-controller,,/brq/leave/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/leave/{entityId},universal-api-controller,,/brq/leave/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/leave/{entityId},universal-api-controller,,/brq/leave/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/leave/{entityId}/action/{action},universal-api-controller,,/brq/leave/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/brq/means-of-transport/?{rqlQuery},universal-api-controller,,/brq/means-of-transport/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/means-of-transport/export/csv/,universal-api-controller,,/brq/means-of-transport/export/csv/GET,,,,,False
+GET,/brq/means-of-transport/export/xlsx/,universal-api-controller,,/brq/means-of-transport/export/xlsx/GET,,,,,False
+GET,/brq/means-of-transport/{entityId},universal-api-controller,,/brq/means-of-transport/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/purchase/,universal-api-controller,,/brq/purchase/POST,,,application/json,,False
+GET,/brq/purchase/?{rqlQuery},universal-api-controller,,/brq/purchase/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/purchase/export/csv/,universal-api-controller,,/brq/purchase/export/csv/GET,,,,,False
+GET,/brq/purchase/export/xlsx/,universal-api-controller,,/brq/purchase/export/xlsx/GET,,,,,False
+POST,/brq/purchase/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/purchase/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/purchase/multiCsv,universal-api-controller,,/brq/purchase/multiCsvPOST,,,text/csv,,False
+POST,/brq/purchase/ndjson,universal-api-controller,,/brq/purchase/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/purchase/{entityId},universal-api-controller,,/brq/purchase/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/purchase/{entityId},universal-api-controller,,/brq/purchase/{entityId}POST,,{entityId},application/json,,False
+POST,/brq/purchase/{entityId}/action/{action},universal-api-controller,,/brq/purchase/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/brq/trial-period/?{rqlQuery},universal-api-controller,,/brq/trial-period/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/trial-period/export/csv/,universal-api-controller,,/brq/trial-period/export/csv/GET,,,,,False
+GET,/brq/trial-period/export/xlsx/,universal-api-controller,,/brq/trial-period/export/xlsx/GET,,,,,False
+GET,/brq/trial-period/{entityId},universal-api-controller,,/brq/trial-period/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/brq/user-rights-type/?{rqlQuery},universal-api-controller,,/brq/user-rights-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/user-rights-type/export/csv/,universal-api-controller,,/brq/user-rights-type/export/csv/GET,,,,,False
+GET,/brq/user-rights-type/export/xlsx/,universal-api-controller,,/brq/user-rights-type/export/xlsx/GET,,,,,False
+GET,/brq/user-rights-type/{entityId},universal-api-controller,,/brq/user-rights-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/user-rights/,universal-api-controller,,/brq/user-rights/POST,,,application/json,,False
+GET,/brq/user-rights/?{rqlQuery},universal-api-controller,,/brq/user-rights/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/brq/user-rights/export/csv/,universal-api-controller,,/brq/user-rights/export/csv/GET,,,,,False
+GET,/brq/user-rights/export/xlsx/,universal-api-controller,,/brq/user-rights/export/xlsx/GET,,,,,False
+POST,/brq/user-rights/multi,universal-api-controller,JsonRestMultiUpdate summary example,/brq/user-rights/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/brq/user-rights/multiCsv,universal-api-controller,,/brq/user-rights/multiCsvPOST,,,text/csv,,False
+POST,/brq/user-rights/ndjson,universal-api-controller,,/brq/user-rights/ndjsonPOST,,,application/x-ndjson,,False
+GET,/brq/user-rights/{entityId},universal-api-controller,,/brq/user-rights/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/brq/user-rights/{entityId},universal-api-controller,,/brq/user-rights/{entityId}POST,,{entityId},application/json,,False
+GET,/cache/cacheStats,cache-controller,,cacheStats,,,,200,False
+GET,/cache/debug,cache-controller,,debug,,,,200,False
+POST,/cache/release,cache-controller,,release,,,,200,False
+POST,/cache/release/{type},cache-controller,,release_1,,,,200,False
+POST,/cache/release/{type}/{code},cache-controller,,releaseCode,,,,200,False
+POST,/common/comment/,universal-api-controller,,/common/comment/POST,,,application/json,,False
+GET,/common/comment/?{rqlQuery},universal-api-controller,,/common/comment/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/common/comment/export/csv/,universal-api-controller,,/common/comment/export/csv/GET,,,,,False
+GET,/common/comment/export/xlsx/,universal-api-controller,,/common/comment/export/xlsx/GET,,,,,False
+POST,/common/comment/multi,universal-api-controller,JsonRestMultiUpdate summary example,/common/comment/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/common/comment/multiCsv,universal-api-controller,,/common/comment/multiCsvPOST,,,text/csv,,False
+POST,/common/comment/ndjson,universal-api-controller,,/common/comment/ndjsonPOST,,,application/x-ndjson,,False
+GET,/common/comment/{entityId},universal-api-controller,,/common/comment/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/common/comment/{entityId},universal-api-controller,,/common/comment/{entityId}POST,,{entityId},application/json,,False
+GET,/common/currency-enum/?{rqlQuery},universal-api-controller,,/common/currency-enum/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/common/currency-enum/export/csv/,universal-api-controller,,/common/currency-enum/export/csv/GET,,,,,False
+GET,/common/currency-enum/export/xlsx/,universal-api-controller,,/common/currency-enum/export/xlsx/GET,,,,,False
+GET,/common/currency-enum/{entityId},universal-api-controller,,/common/currency-enum/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/common/note-type/?{rqlQuery},universal-api-controller,,/common/note-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/common/note-type/export/csv/,universal-api-controller,,/common/note-type/export/csv/GET,,,,,False
+GET,/common/note-type/export/xlsx/,universal-api-controller,,/common/note-type/export/xlsx/GET,,,,,False
+GET,/common/note-type/{entityId},universal-api-controller,,/common/note-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/common/working-hours/?{rqlQuery},universal-api-controller,,/common/working-hours/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/common/working-hours/export/csv/,universal-api-controller,,/common/working-hours/export/csv/GET,,,,,False
+GET,/common/working-hours/export/xlsx/,universal-api-controller,,/common/working-hours/export/xlsx/GET,,,,,False
+GET,/common/working-hours/{entityId},universal-api-controller,,/common/working-hours/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/dms/document,json-dms-rest-controller,,uploadDocument,,,,200,False
+GET,/dms/document/{docId},json-dms-rest-controller,,getFileInfo,,docId,,200,False
+GET,/dms/document/{docId}/content,json-dms-rest-controller,,contentDocument,,docId,,200,False
+GET,/dms/document/{docId}/content/download,json-dms-rest-controller,,downloadDocument,,docId,,200,False
+GET,/dms/document/{docId}/thumbnail,json-dms-rest-controller,,contentThumbnail,,docId,,200,False
+GET,/dms/document/{docId}/thumbnail/download,json-dms-rest-controller,,downloadThumbnail,,docId,,200,False
+POST,/doc/department/,universal-api-controller,,/doc/department/POST,,,application/json,,False
+GET,/doc/department/?{rqlQuery},universal-api-controller,,/doc/department/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/doc/department/export/csv/,universal-api-controller,,/doc/department/export/csv/GET,,,,,False
+GET,/doc/department/export/xlsx/,universal-api-controller,,/doc/department/export/xlsx/GET,,,,,False
+POST,/doc/department/multi,universal-api-controller,JsonRestMultiUpdate summary example,/doc/department/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/doc/department/multiCsv,universal-api-controller,,/doc/department/multiCsvPOST,,,text/csv,,False
+POST,/doc/department/ndjson,universal-api-controller,,/doc/department/ndjsonPOST,,,application/x-ndjson,,False
+GET,/doc/department/{entityId},universal-api-controller,,/doc/department/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/doc/department/{entityId},universal-api-controller,,/doc/department/{entityId}POST,,{entityId},application/json,,False
+GET,/doc/division/,universal-api-controller,,/doc/division/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/doc/division/,universal-api-controller,,/doc/division/POST,,,application/json,,False
+GET,/doc/division/?{rqlQuery},universal-api-controller,,/doc/division/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/doc/division/?{rqlQuery},universal-api-controller,,/doc/division/POST_1,,,application/json,,False
+GET,/doc/division/export/csv/,universal-api-controller,,/doc/division/export/csv/GET,,,,,False
+GET,/doc/division/export/xlsx/,universal-api-controller,,/doc/division/export/xlsx/GET,,,,,False
+POST,/doc/division/multi,universal-api-controller,JsonRestMultiUpdate summary example,/doc/division/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/doc/division/multiCsv,universal-api-controller,,/doc/division/multiCsvPOST,,,text/csv,,False
+POST,/doc/division/ndjson,universal-api-controller,,/doc/division/ndjsonPOST,,,application/x-ndjson,,False
+GET,/doc/division/{entityId},universal-api-controller,,/doc/division/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/doc/division/{entityId},universal-api-controller,,/doc/division/{entityId}POST,,{entityId},application/json,,False
+GET,/env/params,env-params-controller,,info_1,,,,200,False
+GET,/environment/envInfo,environment-controller,,envInfo,,,,200,False
+GET,/environment/info,environment-controller,,info,,,,200,False
+DELETE,/fw/registry,registry-service-controller,,deleteRegistry,,name,,200,False
+GET,/fw/registry,registry-service-controller,,getByName,,name,,200,False
+PUT,/fw/registry,registry-service-controller,,updateRegistry,,name,text/plain,200,False
+GET,/fw/registry/all,registry-service-controller,,getAll,,,,200,False
+GET,/fw/registry/allRql,registry-service-controller,,getAllRql,,,,200,False
+PUT,/groovyPatch/evalResource,groovy-eval-controller,,evalResource,,arg0,,200,False
+GET,/iso/action-type/?{rqlQuery},universal-api-controller,,/iso/action-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/action-type/export/csv/,universal-api-controller,,/iso/action-type/export/csv/GET,,,,,False
+GET,/iso/action-type/export/xlsx/,universal-api-controller,,/iso/action-type/export/xlsx/GET,,,,,False
+GET,/iso/action-type/{entityId},universal-api-controller,,/iso/action-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/audit-type/?{rqlQuery},universal-api-controller,,/iso/audit-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/audit-type/export/csv/,universal-api-controller,,/iso/audit-type/export/csv/GET,,,,,False
+GET,/iso/audit-type/export/xlsx/,universal-api-controller,,/iso/audit-type/export/xlsx/GET,,,,,False
+GET,/iso/audit-type/{entityId},universal-api-controller,,/iso/audit-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/audit/,universal-api-controller,,/iso/audit/POST,,,application/json,,False
+GET,/iso/audit/?{rqlQuery},universal-api-controller,,/iso/audit/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/audit/export/csv/,universal-api-controller,,/iso/audit/export/csv/GET,,,,,False
+GET,/iso/audit/export/xlsx/,universal-api-controller,,/iso/audit/export/xlsx/GET,,,,,False
+POST,/iso/audit/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/audit/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/audit/multiCsv,universal-api-controller,,/iso/audit/multiCsvPOST,,,text/csv,,False
+POST,/iso/audit/ndjson,universal-api-controller,,/iso/audit/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/audit/{entityId},universal-api-controller,,/iso/audit/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/audit/{entityId},universal-api-controller,,/iso/audit/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/audit/{entityId}/action/{action},universal-api-controller,,/iso/audit/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/audited-standards/?{rqlQuery},universal-api-controller,,/iso/audited-standards/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/audited-standards/export/csv/,universal-api-controller,,/iso/audited-standards/export/csv/GET,,,,,False
+GET,/iso/audited-standards/export/xlsx/,universal-api-controller,,/iso/audited-standards/export/xlsx/GET,,,,,False
+GET,/iso/audited-standards/{entityId},universal-api-controller,,/iso/audited-standards/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/document-type/?{rqlQuery},universal-api-controller,,/iso/document-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/document-type/export/csv/,universal-api-controller,,/iso/document-type/export/csv/GET,,,,,False
+GET,/iso/document-type/export/xlsx/,universal-api-controller,,/iso/document-type/export/xlsx/GET,,,,,False
+GET,/iso/document-type/{entityId},universal-api-controller,,/iso/document-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/education-category/?{rqlQuery},universal-api-controller,,/iso/education-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/education-category/export/csv/,universal-api-controller,,/iso/education-category/export/csv/GET,,,,,False
+GET,/iso/education-category/export/xlsx/,universal-api-controller,,/iso/education-category/export/xlsx/GET,,,,,False
+GET,/iso/education-category/{entityId},universal-api-controller,,/iso/education-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/education-program/,universal-api-controller,,/iso/education-program/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/education-program/,universal-api-controller,,/iso/education-program/POST,,,application/json,,False
+GET,/iso/education-program/?{rqlQuery},universal-api-controller,,/iso/education-program/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/education-program/?{rqlQuery},universal-api-controller,,/iso/education-program/POST_1,,,application/json,,False
+GET,/iso/education-program/export/csv/,universal-api-controller,,/iso/education-program/export/csv/GET,,,,,False
+GET,/iso/education-program/export/xlsx/,universal-api-controller,,/iso/education-program/export/xlsx/GET,,,,,False
+POST,/iso/education-program/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/education-program/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/education-program/multiCsv,universal-api-controller,,/iso/education-program/multiCsvPOST,,,text/csv,,False
+POST,/iso/education-program/ndjson,universal-api-controller,,/iso/education-program/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/education-program/{entityId},universal-api-controller,,/iso/education-program/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/education-program/{entityId},universal-api-controller,,/iso/education-program/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/education-program/{entityId}/action/{action},universal-api-controller,,/iso/education-program/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/education/,universal-api-controller,,/iso/education/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/education/,universal-api-controller,,/iso/education/POST,,,application/json,,False
+GET,/iso/education/?{rqlQuery},universal-api-controller,,/iso/education/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/education/?{rqlQuery},universal-api-controller,,/iso/education/POST_1,,,application/json,,False
+GET,/iso/education/export/csv/,universal-api-controller,,/iso/education/export/csv/GET,,,,,False
+GET,/iso/education/export/xlsx/,universal-api-controller,,/iso/education/export/xlsx/GET,,,,,False
+POST,/iso/education/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/education/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/education/multiCsv,universal-api-controller,,/iso/education/multiCsvPOST,,,text/csv,,False
+POST,/iso/education/ndjson,universal-api-controller,,/iso/education/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/education/{entityId},universal-api-controller,,/iso/education/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/education/{entityId},universal-api-controller,,/iso/education/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/education/{entityId}/action/{action},universal-api-controller,,/iso/education/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/efficiency-inspection/?{rqlQuery},universal-api-controller,,/iso/efficiency-inspection/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/efficiency-inspection/export/csv/,universal-api-controller,,/iso/efficiency-inspection/export/csv/GET,,,,,False
+GET,/iso/efficiency-inspection/export/xlsx/,universal-api-controller,,/iso/efficiency-inspection/export/xlsx/GET,,,,,False
+GET,/iso/efficiency-inspection/{entityId},universal-api-controller,,/iso/efficiency-inspection/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/finding/,universal-api-controller,,/iso/finding/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/finding/,universal-api-controller,,/iso/finding/POST,,,application/json,,False
+GET,/iso/finding/?{rqlQuery},universal-api-controller,,/iso/finding/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/finding/?{rqlQuery},universal-api-controller,,/iso/finding/POST_1,,,application/json,,False
+GET,/iso/finding/export/csv/,universal-api-controller,,/iso/finding/export/csv/GET,,,,,False
+GET,/iso/finding/export/xlsx/,universal-api-controller,,/iso/finding/export/xlsx/GET,,,,,False
+POST,/iso/finding/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/finding/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/finding/multiCsv,universal-api-controller,,/iso/finding/multiCsvPOST,,,text/csv,,False
+POST,/iso/finding/ndjson,universal-api-controller,,/iso/finding/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/finding/{entityId},universal-api-controller,,/iso/finding/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/finding/{entityId},universal-api-controller,,/iso/finding/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/finding/{entityId}/action/{action},universal-api-controller,,/iso/finding/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/importance/?{rqlQuery},universal-api-controller,,/iso/importance/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/importance/export/csv/,universal-api-controller,,/iso/importance/export/csv/GET,,,,,False
+GET,/iso/importance/export/xlsx/,universal-api-controller,,/iso/importance/export/xlsx/GET,,,,,False
+GET,/iso/importance/{entityId},universal-api-controller,,/iso/importance/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/incident-category/,universal-api-controller,,/iso/incident-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/incident-category/,universal-api-controller,,/iso/incident-category/POST,,,application/json,,False
+GET,/iso/incident-category/?{rqlQuery},universal-api-controller,,/iso/incident-category/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/incident-category/?{rqlQuery},universal-api-controller,,/iso/incident-category/POST_1,,,application/json,,False
+GET,/iso/incident-category/export/csv/,universal-api-controller,,/iso/incident-category/export/csv/GET,,,,,False
+GET,/iso/incident-category/export/xlsx/,universal-api-controller,,/iso/incident-category/export/xlsx/GET,,,,,False
+POST,/iso/incident-category/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/incident-category/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/incident-category/multiCsv,universal-api-controller,,/iso/incident-category/multiCsvPOST,,,text/csv,,False
+POST,/iso/incident-category/ndjson,universal-api-controller,,/iso/incident-category/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/incident-category/{entityId},universal-api-controller,,/iso/incident-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/incident-category/{entityId},universal-api-controller,,/iso/incident-category/{entityId}POST,,{entityId},application/json,,False
+GET,/iso/incident/,universal-api-controller,,/iso/incident/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/incident/,universal-api-controller,,/iso/incident/POST,,,application/json,,False
+GET,/iso/incident/?{rqlQuery},universal-api-controller,,/iso/incident/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/incident/?{rqlQuery},universal-api-controller,,/iso/incident/POST_1,,,application/json,,False
+GET,/iso/incident/export/csv/,universal-api-controller,,/iso/incident/export/csv/GET,,,,,False
+GET,/iso/incident/export/xlsx/,universal-api-controller,,/iso/incident/export/xlsx/GET,,,,,False
+POST,/iso/incident/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/incident/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/incident/multiCsv,universal-api-controller,,/iso/incident/multiCsvPOST,,,text/csv,,False
+POST,/iso/incident/ndjson,universal-api-controller,,/iso/incident/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/incident/{entityId},universal-api-controller,,/iso/incident/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/incident/{entityId},universal-api-controller,,/iso/incident/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/incident/{entityId}/action/{action},universal-api-controller,,/iso/incident/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/ismdocument/,universal-api-controller,,/iso/ismdocument/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/ismdocument/,universal-api-controller,,/iso/ismdocument/POST,,,application/json,,False
+GET,/iso/ismdocument/?{rqlQuery},universal-api-controller,,/iso/ismdocument/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/ismdocument/?{rqlQuery},universal-api-controller,,/iso/ismdocument/POST_1,,,application/json,,False
+GET,/iso/ismdocument/export/csv/,universal-api-controller,,/iso/ismdocument/export/csv/GET,,,,,False
+GET,/iso/ismdocument/export/xlsx/,universal-api-controller,,/iso/ismdocument/export/xlsx/GET,,,,,False
+POST,/iso/ismdocument/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/ismdocument/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/ismdocument/multiCsv,universal-api-controller,,/iso/ismdocument/multiCsvPOST,,,text/csv,,False
+POST,/iso/ismdocument/ndjson,universal-api-controller,,/iso/ismdocument/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/ismdocument/{entityId},universal-api-controller,,/iso/ismdocument/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/ismdocument/{entityId},universal-api-controller,,/iso/ismdocument/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/ismdocument/{entityId}/action/{action},universal-api-controller,,/iso/ismdocument/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/iso/opportunity-analysis/,universal-api-controller,,/iso/opportunity-analysis/POST,,,application/json,,False
+GET,/iso/opportunity-analysis/?{rqlQuery},universal-api-controller,,/iso/opportunity-analysis/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity-analysis/export/csv/,universal-api-controller,,/iso/opportunity-analysis/export/csv/GET,,,,,False
+GET,/iso/opportunity-analysis/export/xlsx/,universal-api-controller,,/iso/opportunity-analysis/export/xlsx/GET,,,,,False
+POST,/iso/opportunity-analysis/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/opportunity-analysis/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/opportunity-analysis/multiCsv,universal-api-controller,,/iso/opportunity-analysis/multiCsvPOST,,,text/csv,,False
+POST,/iso/opportunity-analysis/ndjson,universal-api-controller,,/iso/opportunity-analysis/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/opportunity-analysis/{entityId},universal-api-controller,,/iso/opportunity-analysis/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/opportunity-analysis/{entityId},universal-api-controller,,/iso/opportunity-analysis/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/opportunity-analysis/{entityId}/action/{action},universal-api-controller,,/iso/opportunity-analysis/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/opportunity-impact-type/?{rqlQuery},universal-api-controller,,/iso/opportunity-impact-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity-impact-type/export/csv/,universal-api-controller,,/iso/opportunity-impact-type/export/csv/GET,,,,,False
+GET,/iso/opportunity-impact-type/export/xlsx/,universal-api-controller,,/iso/opportunity-impact-type/export/xlsx/GET,,,,,False
+GET,/iso/opportunity-impact-type/{entityId},universal-api-controller,,/iso/opportunity-impact-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/opportunity-impact/?{rqlQuery},universal-api-controller,,/iso/opportunity-impact/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity-impact/export/csv/,universal-api-controller,,/iso/opportunity-impact/export/csv/GET,,,,,False
+GET,/iso/opportunity-impact/export/xlsx/,universal-api-controller,,/iso/opportunity-impact/export/xlsx/GET,,,,,False
+GET,/iso/opportunity-impact/{entityId},universal-api-controller,,/iso/opportunity-impact/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/opportunity-strategy/?{rqlQuery},universal-api-controller,,/iso/opportunity-strategy/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity-strategy/export/csv/,universal-api-controller,,/iso/opportunity-strategy/export/csv/GET,,,,,False
+GET,/iso/opportunity-strategy/export/xlsx/,universal-api-controller,,/iso/opportunity-strategy/export/xlsx/GET,,,,,False
+GET,/iso/opportunity-strategy/{entityId},universal-api-controller,,/iso/opportunity-strategy/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/opportunity-type/?{rqlQuery},universal-api-controller,,/iso/opportunity-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity-type/export/csv/,universal-api-controller,,/iso/opportunity-type/export/csv/GET,,,,,False
+GET,/iso/opportunity-type/export/xlsx/,universal-api-controller,,/iso/opportunity-type/export/xlsx/GET,,,,,False
+GET,/iso/opportunity-type/{entityId},universal-api-controller,,/iso/opportunity-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/opportunity/?{rqlQuery},universal-api-controller,,/iso/opportunity/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/opportunity/export/csv/,universal-api-controller,,/iso/opportunity/export/csv/GET,,,,,False
+GET,/iso/opportunity/export/xlsx/,universal-api-controller,,/iso/opportunity/export/xlsx/GET,,,,,False
+GET,/iso/opportunity/{entityId},universal-api-controller,,/iso/opportunity/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/process/?{rqlQuery},universal-api-controller,,/iso/process/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/process/export/csv/,universal-api-controller,,/iso/process/export/csv/GET,,,,,False
+GET,/iso/process/export/xlsx/,universal-api-controller,,/iso/process/export/xlsx/GET,,,,,False
+GET,/iso/process/{entityId},universal-api-controller,,/iso/process/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/program-name/,universal-api-controller,,/iso/program-name/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/program-name/,universal-api-controller,,/iso/program-name/POST,,,application/json,,False
+GET,/iso/program-name/?{rqlQuery},universal-api-controller,,/iso/program-name/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/program-name/?{rqlQuery},universal-api-controller,,/iso/program-name/POST_1,,,application/json,,False
+GET,/iso/program-name/export/csv/,universal-api-controller,,/iso/program-name/export/csv/GET,,,,,False
+GET,/iso/program-name/export/xlsx/,universal-api-controller,,/iso/program-name/export/xlsx/GET,,,,,False
+POST,/iso/program-name/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/program-name/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/program-name/multiCsv,universal-api-controller,,/iso/program-name/multiCsvPOST,,,text/csv,,False
+POST,/iso/program-name/ndjson,universal-api-controller,,/iso/program-name/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/program-name/{entityId},universal-api-controller,,/iso/program-name/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/program-name/{entityId},universal-api-controller,,/iso/program-name/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/program-name/{entityId}/action/{action},universal-api-controller,,/iso/program-name/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/resulting-action-type/?{rqlQuery},universal-api-controller,,/iso/resulting-action-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/resulting-action-type/export/csv/,universal-api-controller,,/iso/resulting-action-type/export/csv/GET,,,,,False
+GET,/iso/resulting-action-type/export/xlsx/,universal-api-controller,,/iso/resulting-action-type/export/xlsx/GET,,,,,False
+GET,/iso/resulting-action-type/{entityId},universal-api-controller,,/iso/resulting-action-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/resulting-action/,universal-api-controller,,/iso/resulting-action/POST,,,application/json,,False
+GET,/iso/resulting-action/?{rqlQuery},universal-api-controller,,/iso/resulting-action/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/resulting-action/export/csv/,universal-api-controller,,/iso/resulting-action/export/csv/GET,,,,,False
+GET,/iso/resulting-action/export/xlsx/,universal-api-controller,,/iso/resulting-action/export/xlsx/GET,,,,,False
+POST,/iso/resulting-action/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/resulting-action/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/resulting-action/multiCsv,universal-api-controller,,/iso/resulting-action/multiCsvPOST,,,text/csv,,False
+POST,/iso/resulting-action/ndjson,universal-api-controller,,/iso/resulting-action/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/resulting-action/{entityId},universal-api-controller,,/iso/resulting-action/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/resulting-action/{entityId},universal-api-controller,,/iso/resulting-action/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/resulting-action/{entityId}/action/{action},universal-api-controller,,/iso/resulting-action/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/risk-analysis/,universal-api-controller,,/iso/risk-analysis/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/risk-analysis/,universal-api-controller,,/iso/risk-analysis/POST,,,application/json,,False
+GET,/iso/risk-analysis/?{rqlQuery},universal-api-controller,,/iso/risk-analysis/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/risk-analysis/?{rqlQuery},universal-api-controller,,/iso/risk-analysis/POST_1,,,application/json,,False
+GET,/iso/risk-analysis/export/csv/,universal-api-controller,,/iso/risk-analysis/export/csv/GET,,,,,False
+GET,/iso/risk-analysis/export/xlsx/,universal-api-controller,,/iso/risk-analysis/export/xlsx/GET,,,,,False
+POST,/iso/risk-analysis/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/risk-analysis/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/risk-analysis/multiCsv,universal-api-controller,,/iso/risk-analysis/multiCsvPOST,,,text/csv,,False
+POST,/iso/risk-analysis/ndjson,universal-api-controller,,/iso/risk-analysis/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/risk-analysis/{entityId},universal-api-controller,,/iso/risk-analysis/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/risk-analysis/{entityId},universal-api-controller,,/iso/risk-analysis/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/risk-analysis/{entityId}/action/{action},universal-api-controller,,/iso/risk-analysis/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/iso/risk-asset-category/,universal-api-controller,,/iso/risk-asset-category/POST,,,application/json,,False
+GET,/iso/risk-asset-category/?{rqlQuery},universal-api-controller,,/iso/risk-asset-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-asset-category/export/csv/,universal-api-controller,,/iso/risk-asset-category/export/csv/GET,,,,,False
+GET,/iso/risk-asset-category/export/xlsx/,universal-api-controller,,/iso/risk-asset-category/export/xlsx/GET,,,,,False
+POST,/iso/risk-asset-category/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/risk-asset-category/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/risk-asset-category/multiCsv,universal-api-controller,,/iso/risk-asset-category/multiCsvPOST,,,text/csv,,False
+POST,/iso/risk-asset-category/ndjson,universal-api-controller,,/iso/risk-asset-category/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/risk-asset-category/{entityId},universal-api-controller,,/iso/risk-asset-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/risk-asset-category/{entityId},universal-api-controller,,/iso/risk-asset-category/{entityId}POST,,{entityId},application/json,,False
+GET,/iso/risk-asset-criticality/,universal-api-controller,,/iso/risk-asset-criticality/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/risk-asset-criticality/,universal-api-controller,,/iso/risk-asset-criticality/POST,,,application/json,,False
+GET,/iso/risk-asset-criticality/?{rqlQuery},universal-api-controller,,/iso/risk-asset-criticality/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/iso/risk-asset-criticality/?{rqlQuery},universal-api-controller,,/iso/risk-asset-criticality/POST_1,,,application/json,,False
+GET,/iso/risk-asset-criticality/export/csv/,universal-api-controller,,/iso/risk-asset-criticality/export/csv/GET,,,,,False
+GET,/iso/risk-asset-criticality/export/xlsx/,universal-api-controller,,/iso/risk-asset-criticality/export/xlsx/GET,,,,,False
+POST,/iso/risk-asset-criticality/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/risk-asset-criticality/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/risk-asset-criticality/multiCsv,universal-api-controller,,/iso/risk-asset-criticality/multiCsvPOST,,,text/csv,,False
+POST,/iso/risk-asset-criticality/ndjson,universal-api-controller,,/iso/risk-asset-criticality/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/risk-asset-criticality/{entityId},universal-api-controller,,/iso/risk-asset-criticality/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/risk-asset-criticality/{entityId},universal-api-controller,,/iso/risk-asset-criticality/{entityId}POST,,{entityId},application/json,,False
+GET,/iso/risk-asset/?{rqlQuery},universal-api-controller,,/iso/risk-asset/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-asset/export/csv/,universal-api-controller,,/iso/risk-asset/export/csv/GET,,,,,False
+GET,/iso/risk-asset/export/xlsx/,universal-api-controller,,/iso/risk-asset/export/xlsx/GET,,,,,False
+GET,/iso/risk-asset/{entityId},universal-api-controller,,/iso/risk-asset/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-impact-score/?{rqlQuery},universal-api-controller,,/iso/risk-impact-score/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-impact-score/export/csv/,universal-api-controller,,/iso/risk-impact-score/export/csv/GET,,,,,False
+GET,/iso/risk-impact-score/export/xlsx/,universal-api-controller,,/iso/risk-impact-score/export/xlsx/GET,,,,,False
+GET,/iso/risk-impact-score/{entityId},universal-api-controller,,/iso/risk-impact-score/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-impact/?{rqlQuery},universal-api-controller,,/iso/risk-impact/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-impact/export/csv/,universal-api-controller,,/iso/risk-impact/export/csv/GET,,,,,False
+GET,/iso/risk-impact/export/xlsx/,universal-api-controller,,/iso/risk-impact/export/xlsx/GET,,,,,False
+GET,/iso/risk-impact/{entityId},universal-api-controller,,/iso/risk-impact/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-measure/?{rqlQuery},universal-api-controller,,/iso/risk-measure/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-measure/export/csv/,universal-api-controller,,/iso/risk-measure/export/csv/GET,,,,,False
+GET,/iso/risk-measure/export/xlsx/,universal-api-controller,,/iso/risk-measure/export/xlsx/GET,,,,,False
+GET,/iso/risk-measure/{entityId},universal-api-controller,,/iso/risk-measure/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-probability-score/?{rqlQuery},universal-api-controller,,/iso/risk-probability-score/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-probability-score/export/csv/,universal-api-controller,,/iso/risk-probability-score/export/csv/GET,,,,,False
+GET,/iso/risk-probability-score/export/xlsx/,universal-api-controller,,/iso/risk-probability-score/export/xlsx/GET,,,,,False
+GET,/iso/risk-probability-score/{entityId},universal-api-controller,,/iso/risk-probability-score/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-score/?{rqlQuery},universal-api-controller,,/iso/risk-score/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-score/export/csv/,universal-api-controller,,/iso/risk-score/export/csv/GET,,,,,False
+GET,/iso/risk-score/export/xlsx/,universal-api-controller,,/iso/risk-score/export/xlsx/GET,,,,,False
+GET,/iso/risk-score/{entityId},universal-api-controller,,/iso/risk-score/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-strategy/?{rqlQuery},universal-api-controller,,/iso/risk-strategy/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-strategy/export/csv/,universal-api-controller,,/iso/risk-strategy/export/csv/GET,,,,,False
+GET,/iso/risk-strategy/export/xlsx/,universal-api-controller,,/iso/risk-strategy/export/xlsx/GET,,,,,False
+GET,/iso/risk-strategy/{entityId},universal-api-controller,,/iso/risk-strategy/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-threat-type/?{rqlQuery},universal-api-controller,,/iso/risk-threat-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-threat-type/export/csv/,universal-api-controller,,/iso/risk-threat-type/export/csv/GET,,,,,False
+GET,/iso/risk-threat-type/export/xlsx/,universal-api-controller,,/iso/risk-threat-type/export/xlsx/GET,,,,,False
+GET,/iso/risk-threat-type/{entityId},universal-api-controller,,/iso/risk-threat-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-threat/?{rqlQuery},universal-api-controller,,/iso/risk-threat/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-threat/export/csv/,universal-api-controller,,/iso/risk-threat/export/csv/GET,,,,,False
+GET,/iso/risk-threat/export/xlsx/,universal-api-controller,,/iso/risk-threat/export/xlsx/GET,,,,,False
+GET,/iso/risk-threat/{entityId},universal-api-controller,,/iso/risk-threat/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-vulnerability-type/?{rqlQuery},universal-api-controller,,/iso/risk-vulnerability-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-vulnerability-type/export/csv/,universal-api-controller,,/iso/risk-vulnerability-type/export/csv/GET,,,,,False
+GET,/iso/risk-vulnerability-type/export/xlsx/,universal-api-controller,,/iso/risk-vulnerability-type/export/xlsx/GET,,,,,False
+GET,/iso/risk-vulnerability-type/{entityId},universal-api-controller,,/iso/risk-vulnerability-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk-vulnerability/?{rqlQuery},universal-api-controller,,/iso/risk-vulnerability/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk-vulnerability/export/csv/,universal-api-controller,,/iso/risk-vulnerability/export/csv/GET,,,,,False
+GET,/iso/risk-vulnerability/export/xlsx/,universal-api-controller,,/iso/risk-vulnerability/export/xlsx/GET,,,,,False
+GET,/iso/risk-vulnerability/{entityId},universal-api-controller,,/iso/risk-vulnerability/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/risk/?{rqlQuery},universal-api-controller,,/iso/risk/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/risk/export/csv/,universal-api-controller,,/iso/risk/export/csv/GET,,,,,False
+GET,/iso/risk/export/xlsx/,universal-api-controller,,/iso/risk/export/xlsx/GET,,,,,False
+GET,/iso/risk/{entityId},universal-api-controller,,/iso/risk/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/iso/source/?{rqlQuery},universal-api-controller,,/iso/source/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/source/export/csv/,universal-api-controller,,/iso/source/export/csv/GET,,,,,False
+GET,/iso/source/export/xlsx/,universal-api-controller,,/iso/source/export/xlsx/GET,,,,,False
+GET,/iso/source/{entityId},universal-api-controller,,/iso/source/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/suspected-incident/,universal-api-controller,,/iso/suspected-incident/POST,,,application/json,,False
+GET,/iso/suspected-incident/?{rqlQuery},universal-api-controller,,/iso/suspected-incident/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/suspected-incident/export/csv/,universal-api-controller,,/iso/suspected-incident/export/csv/GET,,,,,False
+GET,/iso/suspected-incident/export/xlsx/,universal-api-controller,,/iso/suspected-incident/export/xlsx/GET,,,,,False
+POST,/iso/suspected-incident/multi,universal-api-controller,JsonRestMultiUpdate summary example,/iso/suspected-incident/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/iso/suspected-incident/multiCsv,universal-api-controller,,/iso/suspected-incident/multiCsvPOST,,,text/csv,,False
+POST,/iso/suspected-incident/ndjson,universal-api-controller,,/iso/suspected-incident/ndjsonPOST,,,application/x-ndjson,,False
+GET,/iso/suspected-incident/{entityId},universal-api-controller,,/iso/suspected-incident/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/iso/suspected-incident/{entityId},universal-api-controller,,/iso/suspected-incident/{entityId}POST,,{entityId},application/json,,False
+POST,/iso/suspected-incident/{entityId}/action/{action},universal-api-controller,,/iso/suspected-incident/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/iso/type-of-incident/?{rqlQuery},universal-api-controller,,/iso/type-of-incident/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/iso/type-of-incident/export/csv/,universal-api-controller,,/iso/type-of-incident/export/csv/GET,,,,,False
+GET,/iso/type-of-incident/export/xlsx/,universal-api-controller,,/iso/type-of-incident/export/xlsx/GET,,,,,False
+GET,/iso/type-of-incident/{entityId},universal-api-controller,,/iso/type-of-incident/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/ping,ping-controller,,pingAuthenticated,,,,200,False
+POST,/pm/bug/,universal-api-controller,,/pm/bug/POST,,,application/json,,False
+GET,/pm/bug/?{rqlQuery},universal-api-controller,,/pm/bug/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/bug/export/csv/,universal-api-controller,,/pm/bug/export/csv/GET,,,,,False
+GET,/pm/bug/export/xlsx/,universal-api-controller,,/pm/bug/export/xlsx/GET,,,,,False
+POST,/pm/bug/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/bug/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/bug/multiCsv,universal-api-controller,,/pm/bug/multiCsvPOST,,,text/csv,,False
+POST,/pm/bug/ndjson,universal-api-controller,,/pm/bug/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/bug/{entityId},universal-api-controller,,/pm/bug/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/bug/{entityId},universal-api-controller,,/pm/bug/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/bug/{entityId}/action/{action},universal-api-controller,,/pm/bug/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/build/?{rqlQuery},universal-api-controller,,/pm/build/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/build/export/csv/,universal-api-controller,,/pm/build/export/csv/GET,,,,,False
+GET,/pm/build/export/xlsx/,universal-api-controller,,/pm/build/export/xlsx/GET,,,,,False
+GET,/pm/build/{entityId},universal-api-controller,,/pm/build/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/change-request/,universal-api-controller,,/pm/change-request/POST,,,application/json,,False
+GET,/pm/change-request/?{rqlQuery},universal-api-controller,,/pm/change-request/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/change-request/export/csv/,universal-api-controller,,/pm/change-request/export/csv/GET,,,,,False
+GET,/pm/change-request/export/xlsx/,universal-api-controller,,/pm/change-request/export/xlsx/GET,,,,,False
+POST,/pm/change-request/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/change-request/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/change-request/multiCsv,universal-api-controller,,/pm/change-request/multiCsvPOST,,,text/csv,,False
+POST,/pm/change-request/ndjson,universal-api-controller,,/pm/change-request/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/change-request/{entityId},universal-api-controller,,/pm/change-request/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/change-request/{entityId},universal-api-controller,,/pm/change-request/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/change-request/{entityId}/action/{action},universal-api-controller,,/pm/change-request/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/chr-status/?{rqlQuery},universal-api-controller,,/pm/chr-status/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/chr-status/export/csv/,universal-api-controller,,/pm/chr-status/export/csv/GET,,,,,False
+GET,/pm/chr-status/export/xlsx/,universal-api-controller,,/pm/chr-status/export/xlsx/GET,,,,,False
+GET,/pm/chr-status/{entityId},universal-api-controller,,/pm/chr-status/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/company/,universal-api-controller,,/pm/company/POST,,,application/json,,False
+GET,/pm/company/?{rqlQuery},universal-api-controller,,/pm/company/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/company/export/csv/,universal-api-controller,,/pm/company/export/csv/GET,,,,,False
+GET,/pm/company/export/xlsx/,universal-api-controller,,/pm/company/export/xlsx/GET,,,,,False
+POST,/pm/company/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/company/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/company/multiCsv,universal-api-controller,,/pm/company/multiCsvPOST,,,text/csv,,False
+POST,/pm/company/ndjson,universal-api-controller,,/pm/company/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/company/{entityId},universal-api-controller,,/pm/company/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/company/{entityId},universal-api-controller,,/pm/company/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/contract/?{rqlQuery},universal-api-controller,,/pm/contract/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/contract/export/csv/,universal-api-controller,,/pm/contract/export/csv/GET,,,,,False
+GET,/pm/contract/export/xlsx/,universal-api-controller,,/pm/contract/export/xlsx/GET,,,,,False
+GET,/pm/contract/{entityId},universal-api-controller,,/pm/contract/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/controlling-category/?{rqlQuery},universal-api-controller,,/pm/controlling-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/controlling-category/export/csv/,universal-api-controller,,/pm/controlling-category/export/csv/GET,,,,,False
+GET,/pm/controlling-category/export/xlsx/,universal-api-controller,,/pm/controlling-category/export/xlsx/GET,,,,,False
+GET,/pm/controlling-category/{entityId},universal-api-controller,,/pm/controlling-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/controlling-project/,universal-api-controller,,/pm/controlling-project/POST,,,application/json,,False
+GET,/pm/controlling-project/?{rqlQuery},universal-api-controller,,/pm/controlling-project/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/controlling-project/export/csv/,universal-api-controller,,/pm/controlling-project/export/csv/GET,,,,,False
+GET,/pm/controlling-project/export/xlsx/,universal-api-controller,,/pm/controlling-project/export/xlsx/GET,,,,,False
+POST,/pm/controlling-project/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/controlling-project/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/controlling-project/multiCsv,universal-api-controller,,/pm/controlling-project/multiCsvPOST,,,text/csv,,False
+POST,/pm/controlling-project/ndjson,universal-api-controller,,/pm/controlling-project/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/controlling-project/{entityId},universal-api-controller,,/pm/controlling-project/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/controlling-project/{entityId},universal-api-controller,,/pm/controlling-project/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/expert-category/?{rqlQuery},universal-api-controller,,/pm/expert-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/expert-category/export/csv/,universal-api-controller,,/pm/expert-category/export/csv/GET,,,,,False
+GET,/pm/expert-category/export/xlsx/,universal-api-controller,,/pm/expert-category/export/xlsx/GET,,,,,False
+GET,/pm/expert-category/{entityId},universal-api-controller,,/pm/expert-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/expert-level/?{rqlQuery},universal-api-controller,,/pm/expert-level/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/expert-level/export/csv/,universal-api-controller,,/pm/expert-level/export/csv/GET,,,,,False
+GET,/pm/expert-level/export/xlsx/,universal-api-controller,,/pm/expert-level/export/xlsx/GET,,,,,False
+GET,/pm/expert-level/{entityId},universal-api-controller,,/pm/expert-level/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/free-tag/,universal-api-controller,,/pm/free-tag/POST,,,application/json,,False
+GET,/pm/free-tag/?{rqlQuery},universal-api-controller,,/pm/free-tag/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/free-tag/export/csv/,universal-api-controller,,/pm/free-tag/export/csv/GET,,,,,False
+GET,/pm/free-tag/export/xlsx/,universal-api-controller,,/pm/free-tag/export/xlsx/GET,,,,,False
+POST,/pm/free-tag/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/free-tag/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/free-tag/multiCsv,universal-api-controller,,/pm/free-tag/multiCsvPOST,,,text/csv,,False
+POST,/pm/free-tag/ndjson,universal-api-controller,,/pm/free-tag/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/free-tag/{entityId},universal-api-controller,,/pm/free-tag/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/free-tag/{entityId},universal-api-controller,,/pm/free-tag/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/free-tag/{entityId}/action/{action},universal-api-controller,,/pm/free-tag/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/implementation-category/?{rqlQuery},universal-api-controller,,/pm/implementation-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/implementation-category/export/csv/,universal-api-controller,,/pm/implementation-category/export/csv/GET,,,,,False
+GET,/pm/implementation-category/export/xlsx/,universal-api-controller,,/pm/implementation-category/export/xlsx/GET,,,,,False
+GET,/pm/implementation-category/{entityId},universal-api-controller,,/pm/implementation-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/investment-action/,universal-api-controller,,/pm/investment-action/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/investment-action/,universal-api-controller,,/pm/investment-action/POST,,,application/json,,False
+GET,/pm/investment-action/?{rqlQuery},universal-api-controller,,/pm/investment-action/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/investment-action/?{rqlQuery},universal-api-controller,,/pm/investment-action/POST_1,,,application/json,,False
+GET,/pm/investment-action/export/csv/,universal-api-controller,,/pm/investment-action/export/csv/GET,,,,,False
+GET,/pm/investment-action/export/xlsx/,universal-api-controller,,/pm/investment-action/export/xlsx/GET,,,,,False
+POST,/pm/investment-action/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/investment-action/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/investment-action/multiCsv,universal-api-controller,,/pm/investment-action/multiCsvPOST,,,text/csv,,False
+POST,/pm/investment-action/ndjson,universal-api-controller,,/pm/investment-action/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/investment-action/{entityId},universal-api-controller,,/pm/investment-action/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/investment-action/{entityId},universal-api-controller,,/pm/investment-action/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/issue/,universal-api-controller,,/pm/issue/POST,,,application/json,,False
+GET,/pm/issue/?{rqlQuery},universal-api-controller,,/pm/issue/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/issue/export/csv/,universal-api-controller,,/pm/issue/export/csv/GET,,,,,False
+GET,/pm/issue/export/xlsx/,universal-api-controller,,/pm/issue/export/xlsx/GET,,,,,False
+POST,/pm/issue/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/issue/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/issue/multiCsv,universal-api-controller,,/pm/issue/multiCsvPOST,,,text/csv,,False
+POST,/pm/issue/ndjson,universal-api-controller,,/pm/issue/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/issue/{entityId},universal-api-controller,,/pm/issue/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/issue/{entityId},universal-api-controller,,/pm/issue/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/issue/{entityId}/action/{action},universal-api-controller,,/pm/issue/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/pm/limit/,universal-api-controller,,/pm/limit/POST,,,application/json,,False
+GET,/pm/limit/?{rqlQuery},universal-api-controller,,/pm/limit/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/limit/export/csv/,universal-api-controller,,/pm/limit/export/csv/GET,,,,,False
+GET,/pm/limit/export/xlsx/,universal-api-controller,,/pm/limit/export/xlsx/GET,,,,,False
+POST,/pm/limit/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/limit/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/limit/multiCsv,universal-api-controller,,/pm/limit/multiCsvPOST,,,text/csv,,False
+POST,/pm/limit/ndjson,universal-api-controller,,/pm/limit/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/limit/{entityId},universal-api-controller,,/pm/limit/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/limit/{entityId},universal-api-controller,,/pm/limit/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/milestone/,universal-api-controller,,/pm/milestone/POST,,,application/json,,False
+GET,/pm/milestone/?{rqlQuery},universal-api-controller,,/pm/milestone/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/milestone/export/csv/,universal-api-controller,,/pm/milestone/export/csv/GET,,,,,False
+GET,/pm/milestone/export/xlsx/,universal-api-controller,,/pm/milestone/export/xlsx/GET,,,,,False
+POST,/pm/milestone/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/milestone/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/milestone/multiCsv,universal-api-controller,,/pm/milestone/multiCsvPOST,,,text/csv,,False
+POST,/pm/milestone/ndjson,universal-api-controller,,/pm/milestone/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/milestone/{entityId},universal-api-controller,,/pm/milestone/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/milestone/{entityId},universal-api-controller,,/pm/milestone/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/milestone/{entityId}/action/{action},universal-api-controller,,/pm/milestone/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/project-doc-type/?{rqlQuery},universal-api-controller,,/pm/project-doc-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-doc-type/export/csv/,universal-api-controller,,/pm/project-doc-type/export/csv/GET,,,,,False
+GET,/pm/project-doc-type/export/xlsx/,universal-api-controller,,/pm/project-doc-type/export/xlsx/GET,,,,,False
+GET,/pm/project-doc-type/{entityId},universal-api-controller,,/pm/project-doc-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/project-environment/,universal-api-controller,,/pm/project-environment/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-environment/,universal-api-controller,,/pm/project-environment/POST,,,application/json,,False
+GET,/pm/project-environment/?{rqlQuery},universal-api-controller,,/pm/project-environment/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-environment/?{rqlQuery},universal-api-controller,,/pm/project-environment/POST_1,,,application/json,,False
+GET,/pm/project-environment/export/csv/,universal-api-controller,,/pm/project-environment/export/csv/GET,,,,,False
+GET,/pm/project-environment/export/xlsx/,universal-api-controller,,/pm/project-environment/export/xlsx/GET,,,,,False
+POST,/pm/project-environment/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-environment/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-environment/multiCsv,universal-api-controller,,/pm/project-environment/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-environment/ndjson,universal-api-controller,,/pm/project-environment/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-environment/{entityId},universal-api-controller,,/pm/project-environment/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-environment/{entityId},universal-api-controller,,/pm/project-environment/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/project-expert-level/?{rqlQuery},universal-api-controller,,/pm/project-expert-level/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-expert-level/export/csv/,universal-api-controller,,/pm/project-expert-level/export/csv/GET,,,,,False
+GET,/pm/project-expert-level/export/xlsx/,universal-api-controller,,/pm/project-expert-level/export/xlsx/GET,,,,,False
+GET,/pm/project-expert-level/{entityId},universal-api-controller,,/pm/project-expert-level/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/project-item/?{rqlQuery},universal-api-controller,,/pm/project-item/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-item/export/csv/,universal-api-controller,,/pm/project-item/export/csv/GET,,,,,False
+GET,/pm/project-item/export/xlsx/,universal-api-controller,,/pm/project-item/export/xlsx/GET,,,,,False
+GET,/pm/project-item/{entityId},universal-api-controller,,/pm/project-item/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-lob/,universal-api-controller,,/pm/project-lob/POST,,,application/json,,False
+GET,/pm/project-lob/?{rqlQuery},universal-api-controller,,/pm/project-lob/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-lob/export/csv/,universal-api-controller,,/pm/project-lob/export/csv/GET,,,,,False
+GET,/pm/project-lob/export/xlsx/,universal-api-controller,,/pm/project-lob/export/xlsx/GET,,,,,False
+POST,/pm/project-lob/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-lob/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-lob/multiCsv,universal-api-controller,,/pm/project-lob/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-lob/ndjson,universal-api-controller,,/pm/project-lob/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-lob/{entityId},universal-api-controller,,/pm/project-lob/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-lob/{entityId},universal-api-controller,,/pm/project-lob/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/project-member/,universal-api-controller,,/pm/project-member/POST,,,application/json,,False
+GET,/pm/project-member/?{rqlQuery},universal-api-controller,,/pm/project-member/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-member/export/csv/,universal-api-controller,,/pm/project-member/export/csv/GET,,,,,False
+GET,/pm/project-member/export/xlsx/,universal-api-controller,,/pm/project-member/export/xlsx/GET,,,,,False
+POST,/pm/project-member/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-member/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-member/multiCsv,universal-api-controller,,/pm/project-member/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-member/ndjson,universal-api-controller,,/pm/project-member/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-member/{entityId},universal-api-controller,,/pm/project-member/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-member/{entityId},universal-api-controller,,/pm/project-member/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/project-priority/,universal-api-controller,,/pm/project-priority/POST,,,application/json,,False
+GET,/pm/project-priority/?{rqlQuery},universal-api-controller,,/pm/project-priority/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project-priority/export/csv/,universal-api-controller,,/pm/project-priority/export/csv/GET,,,,,False
+GET,/pm/project-priority/export/xlsx/,universal-api-controller,,/pm/project-priority/export/xlsx/GET,,,,,False
+POST,/pm/project-priority/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-priority/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-priority/multiCsv,universal-api-controller,,/pm/project-priority/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-priority/ndjson,universal-api-controller,,/pm/project-priority/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-priority/{entityId},universal-api-controller,,/pm/project-priority/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-priority/{entityId},universal-api-controller,,/pm/project-priority/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/project-role/,universal-api-controller,,/pm/project-role/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-role/,universal-api-controller,,/pm/project-role/POST,,,application/json,,False
+GET,/pm/project-role/?{rqlQuery},universal-api-controller,,/pm/project-role/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-role/?{rqlQuery},universal-api-controller,,/pm/project-role/POST_1,,,application/json,,False
+GET,/pm/project-role/export/csv/,universal-api-controller,,/pm/project-role/export/csv/GET,,,,,False
+GET,/pm/project-role/export/xlsx/,universal-api-controller,,/pm/project-role/export/xlsx/GET,,,,,False
+POST,/pm/project-role/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-role/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-role/multiCsv,universal-api-controller,,/pm/project-role/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-role/ndjson,universal-api-controller,,/pm/project-role/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-role/{entityId},universal-api-controller,,/pm/project-role/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-role/{entityId},universal-api-controller,,/pm/project-role/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/project-tag-role/,universal-api-controller,,/pm/project-tag-role/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-tag-role/,universal-api-controller,,/pm/project-tag-role/POST,,,application/json,,False
+GET,/pm/project-tag-role/?{rqlQuery},universal-api-controller,,/pm/project-tag-role/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/project-tag-role/?{rqlQuery},universal-api-controller,,/pm/project-tag-role/POST_1,,,application/json,,False
+GET,/pm/project-tag-role/export/csv/,universal-api-controller,,/pm/project-tag-role/export/csv/GET,,,,,False
+GET,/pm/project-tag-role/export/xlsx/,universal-api-controller,,/pm/project-tag-role/export/xlsx/GET,,,,,False
+POST,/pm/project-tag-role/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project-tag-role/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project-tag-role/multiCsv,universal-api-controller,,/pm/project-tag-role/multiCsvPOST,,,text/csv,,False
+POST,/pm/project-tag-role/ndjson,universal-api-controller,,/pm/project-tag-role/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project-tag-role/{entityId},universal-api-controller,,/pm/project-tag-role/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project-tag-role/{entityId},universal-api-controller,,/pm/project-tag-role/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/project/,universal-api-controller,,/pm/project/POST,,,application/json,,False
+GET,/pm/project/?{rqlQuery},universal-api-controller,,/pm/project/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/project/export/csv/,universal-api-controller,,/pm/project/export/csv/GET,,,,,False
+GET,/pm/project/export/xlsx/,universal-api-controller,,/pm/project/export/xlsx/GET,,,,,False
+POST,/pm/project/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/project/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/project/multiCsv,universal-api-controller,,/pm/project/multiCsvPOST,,,text/csv,,False
+POST,/pm/project/ndjson,universal-api-controller,,/pm/project/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/project/{entityId},universal-api-controller,,/pm/project/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/project/{entityId},universal-api-controller,,/pm/project/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/project/{entityId}/action/{action},universal-api-controller,,/pm/project/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/remote/?{rqlQuery},universal-api-controller,,/pm/remote/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/remote/export/csv/,universal-api-controller,,/pm/remote/export/csv/GET,,,,,False
+GET,/pm/remote/export/xlsx/,universal-api-controller,,/pm/remote/export/xlsx/GET,,,,,False
+GET,/pm/remote/{entityId},universal-api-controller,,/pm/remote/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/request-item/?{rqlQuery},universal-api-controller,,/pm/request-item/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/request-item/export/csv/,universal-api-controller,,/pm/request-item/export/csv/GET,,,,,False
+GET,/pm/request-item/export/xlsx/,universal-api-controller,,/pm/request-item/export/xlsx/GET,,,,,False
+GET,/pm/request-item/{entityId},universal-api-controller,,/pm/request-item/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/service-category/,universal-api-controller,,/pm/service-category/POST,,,application/json,,False
+GET,/pm/service-category/?{rqlQuery},universal-api-controller,,/pm/service-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/service-category/export/csv/,universal-api-controller,,/pm/service-category/export/csv/GET,,,,,False
+GET,/pm/service-category/export/xlsx/,universal-api-controller,,/pm/service-category/export/xlsx/GET,,,,,False
+POST,/pm/service-category/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/service-category/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/service-category/multiCsv,universal-api-controller,,/pm/service-category/multiCsvPOST,,,text/csv,,False
+POST,/pm/service-category/ndjson,universal-api-controller,,/pm/service-category/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/service-category/{entityId},universal-api-controller,,/pm/service-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/service-category/{entityId},universal-api-controller,,/pm/service-category/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/service-type/,universal-api-controller,,/pm/service-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/service-type/,universal-api-controller,,/pm/service-type/POST,,,application/json,,False
+GET,/pm/service-type/?{rqlQuery},universal-api-controller,,/pm/service-type/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/service-type/?{rqlQuery},universal-api-controller,,/pm/service-type/POST_1,,,application/json,,False
+GET,/pm/service-type/export/csv/,universal-api-controller,,/pm/service-type/export/csv/GET,,,,,False
+GET,/pm/service-type/export/xlsx/,universal-api-controller,,/pm/service-type/export/xlsx/GET,,,,,False
+POST,/pm/service-type/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/service-type/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/service-type/multiCsv,universal-api-controller,,/pm/service-type/multiCsvPOST,,,text/csv,,False
+POST,/pm/service-type/ndjson,universal-api-controller,,/pm/service-type/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/service-type/{entityId},universal-api-controller,,/pm/service-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/service-type/{entityId},universal-api-controller,,/pm/service-type/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/severity/?{rqlQuery},universal-api-controller,,/pm/severity/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/severity/export/csv/,universal-api-controller,,/pm/severity/export/csv/GET,,,,,False
+GET,/pm/severity/export/xlsx/,universal-api-controller,,/pm/severity/export/xlsx/GET,,,,,False
+GET,/pm/severity/{entityId},universal-api-controller,,/pm/severity/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/sla-bug/,universal-api-controller,,/pm/sla-bug/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-bug/,universal-api-controller,,/pm/sla-bug/POST,,,application/json,,False
+GET,/pm/sla-bug/?{rqlQuery},universal-api-controller,,/pm/sla-bug/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-bug/?{rqlQuery},universal-api-controller,,/pm/sla-bug/POST_1,,,application/json,,False
+GET,/pm/sla-bug/export/csv/,universal-api-controller,,/pm/sla-bug/export/csv/GET,,,,,False
+GET,/pm/sla-bug/export/xlsx/,universal-api-controller,,/pm/sla-bug/export/xlsx/GET,,,,,False
+POST,/pm/sla-bug/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/sla-bug/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/sla-bug/multiCsv,universal-api-controller,,/pm/sla-bug/multiCsvPOST,,,text/csv,,False
+POST,/pm/sla-bug/ndjson,universal-api-controller,,/pm/sla-bug/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/sla-bug/{entityId},universal-api-controller,,/pm/sla-bug/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/sla-bug/{entityId},universal-api-controller,,/pm/sla-bug/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/sla-bug/{entityId}/action/{action},universal-api-controller,,/pm/sla-bug/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+POST,/pm/sla-chr/,universal-api-controller,,/pm/sla-chr/POST,,,application/json,,False
+GET,/pm/sla-chr/?{rqlQuery},universal-api-controller,,/pm/sla-chr/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/sla-chr/export/csv/,universal-api-controller,,/pm/sla-chr/export/csv/GET,,,,,False
+GET,/pm/sla-chr/export/xlsx/,universal-api-controller,,/pm/sla-chr/export/xlsx/GET,,,,,False
+POST,/pm/sla-chr/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/sla-chr/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/sla-chr/multiCsv,universal-api-controller,,/pm/sla-chr/multiCsvPOST,,,text/csv,,False
+POST,/pm/sla-chr/ndjson,universal-api-controller,,/pm/sla-chr/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/sla-chr/{entityId},universal-api-controller,,/pm/sla-chr/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/sla-chr/{entityId},universal-api-controller,,/pm/sla-chr/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/sla-chr/{entityId}/action/{action},universal-api-controller,,/pm/sla-chr/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/sla-support/,universal-api-controller,,/pm/sla-support/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-support/,universal-api-controller,,/pm/sla-support/POST,,,application/json,,False
+GET,/pm/sla-support/?{rqlQuery},universal-api-controller,,/pm/sla-support/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-support/?{rqlQuery},universal-api-controller,,/pm/sla-support/POST_1,,,application/json,,False
+GET,/pm/sla-support/export/csv/,universal-api-controller,,/pm/sla-support/export/csv/GET,,,,,False
+GET,/pm/sla-support/export/xlsx/,universal-api-controller,,/pm/sla-support/export/xlsx/GET,,,,,False
+POST,/pm/sla-support/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/sla-support/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/sla-support/multiCsv,universal-api-controller,,/pm/sla-support/multiCsvPOST,,,text/csv,,False
+POST,/pm/sla-support/ndjson,universal-api-controller,,/pm/sla-support/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/sla-support/{entityId},universal-api-controller,,/pm/sla-support/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/sla-support/{entityId},universal-api-controller,,/pm/sla-support/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/sla-support/{entityId}/action/{action},universal-api-controller,,/pm/sla-support/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/sla-update/,universal-api-controller,,/pm/sla-update/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-update/,universal-api-controller,,/pm/sla-update/POST,,,application/json,,False
+GET,/pm/sla-update/?{rqlQuery},universal-api-controller,,/pm/sla-update/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/sla-update/?{rqlQuery},universal-api-controller,,/pm/sla-update/POST_1,,,application/json,,False
+GET,/pm/sla-update/export/csv/,universal-api-controller,,/pm/sla-update/export/csv/GET,,,,,False
+GET,/pm/sla-update/export/xlsx/,universal-api-controller,,/pm/sla-update/export/xlsx/GET,,,,,False
+POST,/pm/sla-update/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/sla-update/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/sla-update/multiCsv,universal-api-controller,,/pm/sla-update/multiCsvPOST,,,text/csv,,False
+POST,/pm/sla-update/ndjson,universal-api-controller,,/pm/sla-update/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/sla-update/{entityId},universal-api-controller,,/pm/sla-update/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/sla-update/{entityId},universal-api-controller,,/pm/sla-update/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/sla-update/{entityId}/action/{action},universal-api-controller,,/pm/sla-update/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/support-type/?{rqlQuery},universal-api-controller,,/pm/support-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/support-type/export/csv/,universal-api-controller,,/pm/support-type/export/csv/GET,,,,,False
+GET,/pm/support-type/export/xlsx/,universal-api-controller,,/pm/support-type/export/xlsx/GET,,,,,False
+GET,/pm/support-type/{entityId},universal-api-controller,,/pm/support-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/support/,universal-api-controller,,/pm/support/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/support/,universal-api-controller,,/pm/support/POST,,,application/json,,False
+GET,/pm/support/?{rqlQuery},universal-api-controller,,/pm/support/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/support/?{rqlQuery},universal-api-controller,,/pm/support/POST_1,,,application/json,,False
+GET,/pm/support/export/csv/,universal-api-controller,,/pm/support/export/csv/GET,,,,,False
+GET,/pm/support/export/xlsx/,universal-api-controller,,/pm/support/export/xlsx/GET,,,,,False
+POST,/pm/support/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/support/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/support/multiCsv,universal-api-controller,,/pm/support/multiCsvPOST,,,text/csv,,False
+POST,/pm/support/ndjson,universal-api-controller,,/pm/support/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/support/{entityId},universal-api-controller,,/pm/support/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/support/{entityId},universal-api-controller,,/pm/support/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/support/{entityId}/action/{action},universal-api-controller,,/pm/support/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/task-category/?{rqlQuery},universal-api-controller,,/pm/task-category/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/task-category/export/csv/,universal-api-controller,,/pm/task-category/export/csv/GET,,,,,False
+GET,/pm/task-category/export/xlsx/,universal-api-controller,,/pm/task-category/export/xlsx/GET,,,,,False
+GET,/pm/task-category/{entityId},universal-api-controller,,/pm/task-category/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/pm/task-priority/?{rqlQuery},universal-api-controller,,/pm/task-priority/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/task-priority/export/csv/,universal-api-controller,,/pm/task-priority/export/csv/GET,,,,,False
+GET,/pm/task-priority/export/xlsx/,universal-api-controller,,/pm/task-priority/export/xlsx/GET,,,,,False
+GET,/pm/task-priority/{entityId},universal-api-controller,,/pm/task-priority/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/task-subtype/,universal-api-controller,,/pm/task-subtype/POST,,,application/json,,False
+GET,/pm/task-subtype/?{rqlQuery},universal-api-controller,,/pm/task-subtype/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/task-subtype/export/csv/,universal-api-controller,,/pm/task-subtype/export/csv/GET,,,,,False
+GET,/pm/task-subtype/export/xlsx/,universal-api-controller,,/pm/task-subtype/export/xlsx/GET,,,,,False
+POST,/pm/task-subtype/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/task-subtype/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/task-subtype/multiCsv,universal-api-controller,,/pm/task-subtype/multiCsvPOST,,,text/csv,,False
+POST,/pm/task-subtype/ndjson,universal-api-controller,,/pm/task-subtype/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/task-subtype/{entityId},universal-api-controller,,/pm/task-subtype/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/task-subtype/{entityId},universal-api-controller,,/pm/task-subtype/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/task-type/,universal-api-controller,,/pm/task-type/POST,,,application/json,,False
+GET,/pm/task-type/?{rqlQuery},universal-api-controller,,/pm/task-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/task-type/export/csv/,universal-api-controller,,/pm/task-type/export/csv/GET,,,,,False
+GET,/pm/task-type/export/xlsx/,universal-api-controller,,/pm/task-type/export/xlsx/GET,,,,,False
+POST,/pm/task-type/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/task-type/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/task-type/multiCsv,universal-api-controller,,/pm/task-type/multiCsvPOST,,,text/csv,,False
+POST,/pm/task-type/ndjson,universal-api-controller,,/pm/task-type/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/task-type/{entityId},universal-api-controller,,/pm/task-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/task-type/{entityId},universal-api-controller,,/pm/task-type/{entityId}POST,,{entityId},application/json,,False
+GET,/pm/task/,universal-api-controller,,/pm/task/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/task/,universal-api-controller,,/pm/task/POST,,,application/json,,False
+GET,/pm/task/?{rqlQuery},universal-api-controller,,/pm/task/GET_1,REST search by rql query method,,,"200, 401, 403, 404",False
+POST,/pm/task/?{rqlQuery},universal-api-controller,,/pm/task/POST_1,,,application/json,,False
+GET,/pm/task/export/csv/,universal-api-controller,,/pm/task/export/csv/GET,,,,,False
+GET,/pm/task/export/xlsx/,universal-api-controller,,/pm/task/export/xlsx/GET,,,,,False
+POST,/pm/task/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/task/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/task/multiCsv,universal-api-controller,,/pm/task/multiCsvPOST,,,text/csv,,False
+POST,/pm/task/ndjson,universal-api-controller,,/pm/task/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/task/{entityId},universal-api-controller,,/pm/task/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/task/{entityId},universal-api-controller,,/pm/task/{entityId}POST,,{entityId},application/json,,False
+POST,/pm/task/{entityId}/action/{action},universal-api-controller,,/pm/task/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/pm/wait-reason-type/?{rqlQuery},universal-api-controller,,/pm/wait-reason-type/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/wait-reason-type/export/csv/,universal-api-controller,,/pm/wait-reason-type/export/csv/GET,,,,,False
+GET,/pm/wait-reason-type/export/xlsx/,universal-api-controller,,/pm/wait-reason-type/export/xlsx/GET,,,,,False
+GET,/pm/wait-reason-type/{entityId},universal-api-controller,,/pm/wait-reason-type/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/work-item/,universal-api-controller,,/pm/work-item/POST,,,application/json,,False
+GET,/pm/work-item/?{rqlQuery},universal-api-controller,,/pm/work-item/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/pm/work-item/export/csv/,universal-api-controller,,/pm/work-item/export/csv/GET,,,,,False
+GET,/pm/work-item/export/xlsx/,universal-api-controller,,/pm/work-item/export/xlsx/GET,,,,,False
+POST,/pm/work-item/multi,universal-api-controller,JsonRestMultiUpdate summary example,/pm/work-item/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/pm/work-item/multiCsv,universal-api-controller,,/pm/work-item/multiCsvPOST,,,text/csv,,False
+POST,/pm/work-item/ndjson,universal-api-controller,,/pm/work-item/ndjsonPOST,,,application/x-ndjson,,False
+GET,/pm/work-item/{entityId},universal-api-controller,,/pm/work-item/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/pm/work-item/{entityId},universal-api-controller,,/pm/work-item/{entityId}POST,,{entityId},application/json,,False
+GET,/public/ping,ping-controller,,pingPublic,,,,200,False
+GET,/public/techdoc/class-model,tech-doc-controller,,classModel,,"resolveRef, repository",,200,False
+GET,/public/techdoc/workflow,tech-doc-controller,,workflow,,id,,200,False
+POST,/scheduler/cancel,scheduler-controller,,cancelAll,,,,200,False
+POST,/scheduler/cancel/{id},scheduler-controller,,cancel,,id,,200,False
+GET,/scheduler/diagnostics/get,scheduler-controller,,diagnosticsGet,,,,200,False
+GET,/scheduler/diagnostics/start,scheduler-controller,,diagnosticsStart,,,,200,False
+GET,/scheduler/diagnostics/stop,scheduler-controller,,diagnosticsStop,,,,200,False
+GET,/scheduler/list,scheduler-controller,,list,,,,default,False
+POST,/scheduler/run-event/{batchId}/entity/{entityType}/entity-id/{entityId},scheduler-controller,,run_1,,"batchId, entityType, entityId",application/json,200,False
+POST,/scheduler/run/{id},scheduler-controller,,run,,id,,200,False
+GET,/scheduler/running,scheduler-controller,,running,,,,200,False
+GET,/scheduler/running/ui,scheduler-controller,,runningUi,,,,200,False
+GET,/scheduler/state,scheduler-controller,,state,,,,200,False
+POST,/scheduler/stop/{id},scheduler-controller,,stop,,id,,200,False
+GET,/scheduler/threads,scheduler-controller,,threads,,,,200,False
+GET,/scheduler/track/start,scheduler-controller,,trackStart,,,,200,False
+GET,/scheduler/track/stop,scheduler-controller,,trackStop,,,,200,False
+GET,/security/user-role/?{rqlQuery},universal-api-controller,,/security/user-role/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/security/user-role/export/csv/,universal-api-controller,,/security/user-role/export/csv/GET,,,,,False
+GET,/security/user-role/export/xlsx/,universal-api-controller,,/security/user-role/export/xlsx/GET,,,,,False
+GET,/security/user-role/{entityId},universal-api-controller,,/security/user-role/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+GET,/security/user-state/?{rqlQuery},universal-api-controller,,/security/user-state/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/security/user-state/export/csv/,universal-api-controller,,/security/user-state/export/csv/GET,,,,,False
+GET,/security/user-state/export/xlsx/,universal-api-controller,,/security/user-state/export/xlsx/GET,,,,,False
+GET,/security/user-state/{entityId},universal-api-controller,,/security/user-state/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/security/user/,universal-api-controller,,/security/user/POST,,,application/json,,False
+GET,/security/user/?{rqlQuery},universal-api-controller,,/security/user/GET,REST search by rql query method,,,"200, 401, 403, 404",False
+GET,/security/user/export/csv/,universal-api-controller,,/security/user/export/csv/GET,,,,,False
+GET,/security/user/export/xlsx/,universal-api-controller,,/security/user/export/xlsx/GET,,,,,False
+POST,/security/user/multi,universal-api-controller,JsonRestMultiUpdate summary example,/security/user/multiPOST,JsonRestMultiUpdate description example,,application/json,"200, 401, 403, 404",False
+POST,/security/user/multiCsv,universal-api-controller,,/security/user/multiCsvPOST,,,text/csv,,False
+POST,/security/user/ndjson,universal-api-controller,,/security/user/ndjsonPOST,,,application/x-ndjson,,False
+DELETE,/security/user/{entityId},universal-api-controller,,/security/user/{entityId}DELETE,,{entityId},,,False
+GET,/security/user/{entityId},universal-api-controller,,/security/user/{entityId}GET,REST get by entity id,{entityId},,"200, 401, 403, 404",False
+POST,/security/user/{entityId},universal-api-controller,,/security/user/{entityId}POST,,{entityId},application/json,,False
+POST,/security/user/{entityId}/action/{action},universal-api-controller,,/security/user/{entityId}/action/{action}POST,,"{entityId}, {action}",application/json,,False
+GET,/shutdown,shutdown-controller,,shutdown,,,,200,False
+GET,/system/event/nodes,event-controller,,nodes,,,,200,False
+GET,/system/event/queued,event-controller,,queued,,,,200,False
+GET,/system/event/restart,event-controller,,restart,,,,200,False
+GET,/system/event/scheduler,event-controller,,scheduler,,,,200,False
+GET,/ui/,ui-controller,,ui,,,,200,False

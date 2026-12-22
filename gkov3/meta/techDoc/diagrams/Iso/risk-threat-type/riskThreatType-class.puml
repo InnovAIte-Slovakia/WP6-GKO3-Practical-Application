@@ -1,0 +1,9 @@
+@startuml
+hide circle
+riskThreatType : _migrationFiltered : json
+riskThreatType : //**code**// : String [512]
+riskThreatType : _migration : json
+riskThreatType : **name** : String [512]
+riskThreatType : disabled : Boolean
+riskThreatType : _migrationSla : json
+@enduml

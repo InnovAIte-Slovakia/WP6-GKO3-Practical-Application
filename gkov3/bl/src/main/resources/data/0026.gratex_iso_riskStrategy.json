@@ -1,0 +1,24 @@
+{
+  "service": "riskStrategyService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "transfer",
+      "name": "Transfer"
+    },
+    {
+      "code": "mitigation",
+      "name": "Mitigation"
+    },
+    {
+      "code": "elimination",
+      "name": "Elimination"
+    },
+    {
+      "code": "acceptation",
+      "name": "Acceptation"
+    }
+  ]
+}

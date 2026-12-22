@@ -1,0 +1,35 @@
+@startuml
+hide circle
+projectItem : //**code**// : String [512]
+projectItem : //parentProject// : String<Ref<project>> [512]
+projectItem::parentProject --> project::code
+projectItem : workflow : workflow
+projectItem "0" *-- "1" workflow
+hide circle
+workflow : context : String<Ref<allEntitiesStates>> [512]
+workflow::context --> allEntitiesStates::code
+workflow : state : String [512]
+workflow : workflowId : String [512]
+projectItem : //work// : work
+projectItem "0" *-- "1" work
+hide circle
+work : **totalWorkHours** : Duration
+projectItem : dueDate : Date
+projectItem : path : Array<path>
+projectItem "0" *-- "n" path
+hide circle
+path : //**code**// : String<Ref<projectItem>> [512]
+path::code --> projectItem::code
+path : level : Int
+path : **pathId** : Long
+path : **classType** : String [512]
+path : **parentId** : String [512]
+path : **directParent** : Boolean
+projectItem : //parentSlaRequest// : String<Ref<projectItem>> [512]
+projectItem::parentSlaRequest --> projectItem::code
+projectItem : name : String [512]
+projectItem : **classType** : String [512]
+projectItem : startDate : Date
+projectItem : parentMilestone : String<Ref<milestone>> [512]
+projectItem::parentMilestone --> milestone::code
+@enduml

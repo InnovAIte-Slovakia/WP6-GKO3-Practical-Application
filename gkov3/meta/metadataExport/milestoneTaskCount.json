@@ -1,0 +1,203 @@
+{
+    "controller": {
+        "baseUrl": "pm/milestone-task-count",
+        "permissions": {
+            "read": [
+                "pm#read"
+            ]
+        },
+        "roles": {
+            "read": [
+                "ESB_SLA",
+                "SS_PMO",
+                "IS_SLADIRECTOR",
+                "FIN_PPCGHEAD",
+                "FIN_PRJCONTROLLING",
+                "ALL_MEMBER",
+                "IS_SLAMEMBER",
+                "IS_SLAHEAD"
+            ]
+        }
+    },
+    "entityModel": {
+        "beanPath": "com.gratex.bl.gko.milestone.MilestoneTaskCountModel",
+        "json": false,
+        "type": "object",
+        "properties": {
+            "code": {
+                "entityId": true,
+                "type": "string",
+                "required": true
+            },
+            "parentProject": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "projectRepository",
+                    "checkConstraint": true,
+                    "entity": "project"
+                },
+                "type": "string"
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "inProgress": {
+                "type": "long"
+            },
+            "waiting": {
+                "type": "long"
+            },
+            "initial": {
+                "type": "long"
+            },
+            "dueDate": {
+                "type": "date"
+            },
+            "testing": {
+                "type": "long"
+            },
+            "completed": {
+                "type": "long"
+            },
+            "canceled": {
+                "type": "long"
+            },
+            "approved": {
+                "type": "long"
+            },
+            "total": {
+                "type": "long"
+            },
+            "name": {
+                "type": "string"
+            },
+            "state": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "milestoneStateRepository",
+                    "checkConstraint": true,
+                    "entity": "milestoneState"
+                },
+                "type": "string"
+            },
+            "parentMilestone": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "milestoneRepository",
+                    "checkConstraint": true,
+                    "entity": "milestone"
+                },
+                "type": "string"
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "gratex.pm.milestoneTaskCount",
+    "modules": [
+        "pm"
+    ]
+}

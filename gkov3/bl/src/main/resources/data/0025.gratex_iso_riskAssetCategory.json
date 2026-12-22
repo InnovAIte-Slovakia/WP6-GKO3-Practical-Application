@@ -1,0 +1,44 @@
+{
+  "service": "riskAssetCategoryService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "hardware",
+      "name": "Hardware"
+    },
+    {
+      "code": "software",
+      "name": "Software"
+    },
+    {
+      "code": "networkInfrastructure",
+      "name": "Network infrastructure"
+    },
+    {
+      "code": "physicalAsset",
+      "name": "Physical asset"
+    },
+    {
+      "code": "informationAsset",
+      "name": "Information asset"
+    },
+    {
+      "code": "humanResources",
+      "name": "Human resources"
+    },
+    {
+      "code": "intangibleAsset",
+      "name": "Intangible asset"
+    },
+    {
+      "code": "financialAsset",
+      "name": "Financial asset"
+    },
+    {
+      "code": "service",
+      "name": "Service"
+    }
+  ]
+}

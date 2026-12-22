@@ -1,0 +1,14 @@
+{
+  "service": "companyService",
+  "flags": {
+    "force":  false
+  },
+  "data": [
+    {
+      "code": "GTI",
+      "name": "Gratex International a.s.",
+      "disabled": false
+    }
+
+  ]
+}

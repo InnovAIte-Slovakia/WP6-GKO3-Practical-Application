@@ -1,0 +1,191 @@
+{
+  "service": "departmentService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "SBD_BDG",
+      "name": "Business Development Group",
+      "disabled": false,
+      "division": "SBD",
+      "approvers": ["bdm-head", "sls-escmember", "bdm-bdghead"]
+    },
+    {
+      "code": "SBD_MBG",
+      "name": "Marketing And BIG Group",
+      "disabled": false,
+      "division": "SBD",
+      "approvers": ["bdm-head", "sls-escmember", "bdm-mbighead"]
+    },
+    {
+      "code": "SBD_MG",
+      "name": "Marketing Group",
+      "disabled": true,
+      "division": "SBD"
+    },
+    {
+      "code": "SBD_RSG",
+      "name": "Realshop",
+      "disabled": true,
+      "division": "SBD"
+    },
+    {
+      "code": "SBD_SA",
+      "name": "Sales Group",
+      "disabled": true,
+      "division": "SBD"
+    },
+    {
+      "code": "SBD_DMG",
+      "name": "Delivery Management Group",
+      "disabled": true,
+      "division": "SBD"
+    },
+    {
+      "code": "SS_PBO",
+      "name": "Project BackOffice Group",
+      "disabled": true,
+      "division": "SS"
+    },
+    {
+      "code": "SS_SLA",
+      "name": "Support & Maintenance Group",
+      "disabled": true,
+      "division": "SS"
+    },
+    {
+      "code": "SS_ITSG",
+      "name": "IT Services Group",
+      "disabled": true,
+      "division": "SS"
+    },
+    {
+      "code": "SD_SQAG",
+      "name": "Quality Assurance Group",
+      "disabled": true,
+      "division": "SD"
+    },
+    {
+      "code": "SD_SADG",
+      "name": "System Analysis & Design Group",
+      "disabled": true,
+      "division": "SD"
+    },
+    {
+      "code": "FIN_PPG",
+      "name": "Property Protection Group",
+      "disabled": false,
+      "division": "FIN",
+      "approvers": ["fin-ppghead", "fin-head", "fin-faghead"]
+    },
+    {
+      "code": "FIN_HRMG",
+      "name": "Human Resources Management Group",
+      "disabled": false,
+      "division": "FIN",
+      "approvers": ["fin-hrmghead", "fin-head", "fin-director", "fin-ppcghead"]
+    },
+    {
+      "code": "FIN_FAG",
+      "name": "Finance & Accounting Group",
+      "disabled": false,
+      "division": "FIN",
+      "approvers": ["fin-head","fin-director", "fin-faghead", "fin-ppcghead"]
+    },
+    {
+      "code": "FIN_PPCG",
+      "name": "Property Procurement & Controlling Group",
+      "disabled": false,
+      "division": "FIN",
+      "approvers": ["fin-ppcghead", "fin-head", "fin-director"]
+    },
+    {
+      "code": "FIN_PEMG",
+      "name": "Personal Management Group",
+      "disabled": false,
+      "division": "FIN",
+      "approvers": ["fin-pemghead", "fin-head", "fin-ppcghead", "fin-director"]
+    },
+    {
+      "code": "AU_DEPARTMENT",
+      "name": "AU DEPARTMENT",
+      "disabled": true,
+      "division": "AU_DIVISION"
+    },
+    {
+      "code": "SLS_ESC",
+      "name": "Enterprise Sales And Consulting",
+      "disabled": false,
+      "division": "SLS",
+      "approvers": ["sls-escmember", "sls-eschead", "sls-head"]
+    },
+    {
+      "code": "SLS_ISC",
+      "name": "Insurance Sales And Consulting",
+      "disabled": true,
+      "division": "SLS"
+    },
+    {
+      "code": "SLS_DO",
+      "name": "Delivery Organization",
+      "disabled": false,
+      "division": "SLS",
+      "approvers": ["sls-head", "sls-dohead", "sls-escmember"]
+    },
+    {
+      "code": "SLS_SPSP",
+      "name": "SME and Partners Sales, Procurement",
+      "disabled": false,
+      "division": "SLS",
+      "approvers": ["sls-head", "sls-dohead", "sls-spsphead", "sls-escmember"]
+    },
+    {
+      "code": "SLS_RSG",
+      "name": "Realshop",
+      "disabled": true,
+      "division": "SLS"
+    },
+    {
+      "code": "SD_SDS",
+      "name": "Software development",
+      "disabled": false,
+      "division": "SD",
+      "approvers": ["ss-pmo", "sd-teamleader", "sd-head", "sd-director"]
+    },
+    {
+      "code": "IS_Infrastructure_Services",
+      "name": "Infrastructure Services",
+      "disabled": true,
+      "division": "IS"
+    },
+    {
+      "code": "IC",
+      "name": "Insurance & Consulting",
+      "disabled": false,
+      "division": "IC",
+      "approvers": ["ic-head"]
+    },
+    {
+      "code": "IS_SLA",
+      "name": "Infrastructure Services SLA",
+      "disabled": false,
+      "division": "IS_SLA",
+      "approvers": ["is-slahead", "is-sladirector"]
+    },
+    {
+      "code": "IS_ITSG",
+      "name": "Infrastructure Services ITSG",
+      "disabled": false,
+      "division": "IS_ITSG",
+      "approvers": ["is-itsghead", "is-itsgdirector"]
+    },
+    {
+      "code": "SD_SDG",
+      "name": "Software Development Group",
+      "disabled": false,
+      "division": "SD",
+      "approvers": ["ss-pmo", "sd-teamleader", "sd-head", "sd-director"]
+    }
+  ]
+}

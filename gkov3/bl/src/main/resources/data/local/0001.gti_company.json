@@ -1,0 +1,43 @@
+{
+  "service": "companyService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "GTI",
+      "name": "Gratex International a.s.",
+      "disabled": false
+    },
+    {
+      "code": "CUSTA_SP",
+      "name": "Customer A a.s.",
+      "disabled": false
+    },
+    {
+      "code": "CUSTB",
+      "name": "Customer B",
+      "disabled": false
+    },
+    {
+      "code": "CUSTC",
+      "name": "Customer C a.s.",
+      "disabled": false
+    },
+    {
+      "code": "CUSTD",
+      "name": "Customer D a.s.",
+      "disabled": false
+    },
+    {
+      "code": "PARTNER_E",
+      "name": "Partner E a.s.",
+      "disabled": false
+    },
+    {
+      "code": "PARTNER_F",
+      "name": "PartnerF",
+      "disabled": false
+    }
+  ]
+}

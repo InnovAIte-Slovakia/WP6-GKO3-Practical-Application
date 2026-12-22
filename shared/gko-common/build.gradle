@@ -1,0 +1,46 @@
+// Generated/modified by AI Kilo Code 7.8.27-gratex-028, used model deepseek-v4.1-flash
+
+plugins.apply('java')
+plugins.apply('groovy')
+plugins.apply('java-library')
+plugins.apply('maven-publish')
+
+
+project.version = '1.0.2'
+project.group = 'com.gratex.bl.boot'
+
+/* metaCompiler{
+    metaSource = '../shared/portal-common/src/main/metaSources'
+} */
+
+
+dependencies {
+    api ("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+    api ('org.springframework.boot:spring-boot-starter-validation:'+ project.bootVersion)
+    api ('org.springframework.boot:spring-boot-starter-jdbc:'+ project.bootVersion)
+
+    api project(":core")
+    api project(":cache")
+    api project(":http-client5")
+    api project(":openid-security")
+    api project(":http-json-mongo")
+//    api project(":mail")
+    api project(":dms-fs")
+    api project(":core-workflow")
+//    api project(":http-recaptcha")
+    api project(":xlsx-import")
+    api project(":http-json-dms")
+//    api project(":docx-eval")
+    api project(":core-batch")
+    implementation project(":telemetry")
+    implementation project(":stream-xlsx")
+    implementation project(":docx-eval")
+
+    implementation group: 'org.slf4j', name: 'slf4j-api', version: '1.7.36'
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: '4.10.0'
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: '5.9.1'
+
+}
+
+//sourceCompatibility = JavaVersion.VERSION_11

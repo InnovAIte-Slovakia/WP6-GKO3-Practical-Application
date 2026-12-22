@@ -1,0 +1,34 @@
+@startuml
+hide circle
+slaUserInfo : Generate Id() : initRule 
+slaUserInfo : Compute Name() : saveRule 
+slaUserInfo : lastName : String [512]
+slaUserInfo : _migrationFiltered : json
+slaUserInfo : //**code**// : String [512]
+slaUserInfo : //workflow// : workflow
+slaUserInfo "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+slaUserInfo : roles : Array<String<Ref<userRole>>>
+slaUserInfo::roles --> userRole::code
+slaUserInfo : **login** : String [512]
+slaUserInfo : _migrationSla : json
+slaUserInfo : firstName : String [512]
+slaUserInfo : phone : String [512]
+slaUserInfo : _migration : json
+slaUserInfo : //name// : String [512]
+slaUserInfo : company : String<Ref<company>> [512]
+slaUserInfo::company --> company::code
+slaUserInfo : email : String [512]
+slaUserInfo : levels : Array<level>
+slaUserInfo "0" *-- "n" level
+hide circle
+level : level : String<Ref<expertLevel>> [512]
+level::level --> expertLevel::code
+level : category : String<Ref<expertCategory>> [512]
+level::category --> expertCategory::code
+@enduml

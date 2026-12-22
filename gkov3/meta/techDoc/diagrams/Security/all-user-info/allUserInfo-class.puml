@@ -1,0 +1,24 @@
+@startuml
+hide circle
+allUserInfo : Compute Name() : saveRule 
+allUserInfo : lastName : String [512]
+allUserInfo : **internal** : Boolean
+allUserInfo : _migrationFiltered : json
+allUserInfo : //**code**// : String [512]
+allUserInfo : //workflow// : workflow
+allUserInfo "0" *-- "1" workflow
+hide circle
+workflow : action : String [512]
+workflow : //**state**// : String [512]
+workflow : //**workflowId**// : String [512]
+allUserInfo : roles : Array<String<Ref<userRole>>>
+allUserInfo::roles --> userRole::code
+allUserInfo : **login** : String [512]
+allUserInfo : _migrationSla : json
+allUserInfo : firstName : String [512]
+allUserInfo : _migration : json
+allUserInfo : //name// : String [512]
+allUserInfo : company : String<Ref<company>> [512]
+allUserInfo::company --> company::code
+allUserInfo : email : String [512]
+@enduml

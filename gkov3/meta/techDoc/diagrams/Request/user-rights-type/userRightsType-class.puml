@@ -1,0 +1,13 @@
+@startuml
+hide circle
+userRightsType : **storeType** : String<Ref<informationStoreType>> [512]
+userRightsType::storeType --> informationStoreType::code
+userRightsType : _migrationFiltered : json
+userRightsType : //**code**// : String [512]
+userRightsType : _migration : json
+userRightsType : **name** : String [512]
+userRightsType : disabled : Boolean
+userRightsType : store : String<Ref<informationStore>> [512]
+userRightsType::store --> informationStore::code
+userRightsType : _migrationSla : json
+@enduml

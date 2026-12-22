@@ -1,0 +1,20 @@
+{
+  "service": "purchaseTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "trainingExam",
+      "name": "Training / Exam"
+    },
+    {
+      "code": "hardwareSoftware",
+      "name": "Hardware / Software"
+    },
+    {
+      "code": "others",
+      "name": "Others"
+    }
+  ]
+}

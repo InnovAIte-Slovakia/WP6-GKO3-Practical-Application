@@ -1,0 +1,383 @@
+{
+    "controller": {
+        "baseUrl": "common/notification-profile-task",
+        "permissions": {
+            "read": [
+                "allowAll"
+            ],
+            "write": [
+                "pm#office"
+            ]
+        },
+        "roles": {
+            "read": [
+                "FIN_DIRECTOR",
+                "SLS_SPSPDIRECTOR",
+                "IS_MEMBER",
+                "SD_HEAD",
+                "FIN_PRJCONTROLLING",
+                "ALL_MEMBER",
+                "SD_MEMBER",
+                "SLS_DOMEMBER",
+                "SLS_SPSPHEAD",
+                "FIN_PPGMEMBER",
+                "SLS_DIRECTOR",
+                "IS_ITSG_HEAD",
+                "SBD_BOARD",
+                "FIN_MEMBER",
+                "SLS_SPSPMEMBER",
+                "SBD_MBGMEMBER",
+                "CUSTOMER",
+                "ADMIN",
+                "FIN_HEAD",
+                "FIN_PEMGDIRECTOR",
+                "IS_ITSGMEMBER",
+                "SLS_ESCHEAD",
+                "IS_ITSGDIRECTOR",
+                "SLS_DOHEAD",
+                "FIN_PPCGHEAD",
+                "FIN_PPCGMEMBER",
+                "SBD_BDGDIRECTOR",
+                "FIN_FAGDIRECTOR",
+                "FIN_PEMGMEMBER",
+                "IS_SLAMEMBER",
+                "GTI_GKO_ADMIN",
+                "FIN_PPGDIRECTOR",
+                "SLS_ESCDIRECTOR",
+                "IC_DIRECTOR",
+                "FIN_FAGHEAD",
+                "GTI_GKO_BATCH",
+                "IS_SLADIRECTOR",
+                "FIN_PPGHEAD",
+                "SLS_MEMBER",
+                "SLS_HEAD",
+                "IC_HEAD",
+                "PROJECT_SALES_ADMIN",
+                "FIN_HRMGDIRECTOR",
+                "MONITOR",
+                "SBD_HEAD",
+                "FIN_HRMGHEAD",
+                "GITLAB_ADMINS",
+                "FIN_FAGMEMBER",
+                "SBD_MEMBER",
+                "DIRECTOR_BOARD",
+                "IS_BOARD",
+                "SD_TEAMLEADER",
+                "GTI_TEAMLEADER",
+                "SD_ORADBA",
+                "SD_BOARD",
+                "SBD_BDGMEMBER",
+                "SD_SDSMEMBER",
+                "UR_ADMIN",
+                "EXT_MEMBER",
+                "CASH_CLERK",
+                "FIN_PPCGDIRECTOR",
+                "ESB_SLA",
+                "SLS_ESCMEMBER",
+                "SBD_SECRETARY",
+                "PROJECT_SALES_READER",
+                "SD_DIRECTOR",
+                "FIN_PEMGHEAD",
+                "IC_MEMBER",
+                "SLS_DODIRECTOR",
+                "AU_MEMBER",
+                "FIN_HRMGMEMBER",
+                "IS_SLAHEAD",
+                "SBD_DIRECTOR",
+                "SLS_BOARD",
+                "GTI_MEMBER",
+                "SS_PMO",
+                "SBD_MBGHEAD",
+                "SBD_BDGHEAD",
+                "SBD_MBGDIRECTOR",
+                "ISO_TEAM"
+            ],
+            "write": [
+                "SS_PMO"
+            ]
+        }
+    },
+    "entityModel": {
+        "updateInfo": true,
+        "init": {
+            "rules": {
+                "generateId": {
+                    "name": "generateId",
+                    "implementedInClass": "com.gratex.bl.gko.notification.TaskNotificationProfileModel"
+                }
+            }
+        },
+        "input": {
+            "validations": {
+                "checkTriggers": {
+                    "name": "checkTriggers",
+                    "implementedInClass": "com.gratex.bl.gko.notification.TaskNotificationProfileModel"
+                },
+                "checkRecipientRoles": {
+                    "name": "checkRecipientRoles",
+                    "implementedInClass": "com.gratex.bl.gko.notification.TaskNotificationProfileModel"
+                }
+            }
+        },
+        "beanPath": "com.gratex.bl.gko.notification.TaskNotificationProfileModel",
+        "name": "Notification Profile",
+        "save": {
+            "rules": {
+                "releaseNotificationProfiles": {
+                    "name": "releaseNotificationProfiles",
+                    "implementedInClass": "com.gratex.bl.gko.notification.TaskNotificationProfileModel"
+                }
+            }
+        },
+        "json": false,
+        "description": "Common settings of a notification profile",
+        "type": "object",
+        "properties": {
+            "excludeAuthor": {
+                "default": true,
+                "name": "Exclude author",
+                "description": "Do not notify the user who made the change about their own change.",
+                "type": "boolean"
+            },
+            "_warnings": {
+                "framework": true,
+                "name": "Optional warnings",
+                "skipHistory": true,
+                "description": "Optional warnings stored for entity",
+                "persistent": false,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.model.WarningModel",
+                    "type": "object",
+                    "properties": {
+                        "hints": {
+                            "name": "Warning free hints",
+                            "description": "Warning free hints",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "id": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Warning id",
+                            "description": "Warning id",
+                            "type": "objectId"
+                        },
+                        "message": {
+                            "name": "Warning message",
+                            "description": "Warning message",
+                            "type": "string",
+                            "required": true
+                        }
+                    }
+                }
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "code": {
+                "name": "Entity Id",
+                "description": "Unique entity identifier (primary key)",
+                "entityId": true,
+                "type": "string",
+                "calculated": true,
+                "required": true
+            },
+            "_meta": {
+                "framework": true,
+                "name": "Free metadata",
+                "description": "System free meta data provided for client",
+                "additionalProperties": true,
+                "persistent": false,
+                "type": "object",
+                "calculated": true
+            },
+            "notifyOnSuccess": {
+                "default": true,
+                "name": "Notify on success",
+                "description": "Notify about successfully applied transitions.",
+                "type": "boolean"
+            },
+            "transitions": {
+                "name": "Transitions",
+                "description": "Reacts when one of these workflow transitions is applied. Empty: this trigger is not used.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "states": {
+                "name": "States",
+                "description": "Reacts when a document enters one of these states. Empty: this trigger is not used.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "recipientRoles": {
+                "name": "Recipient roles",
+                "description": "Notify only the project members and the users assigned to the task in these roles. Empty: all roles.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "notifyOnFailure": {
+                "default": false,
+                "name": "Notify on failure",
+                "description": "Notify about rejected or rolled back transitions.",
+                "type": "boolean"
+            },
+            "recipients": {
+                "name": "Recipients",
+                "description": "Static recipients: user codes, logins or e-mail addresses. The profile function of the document type may add, remove or replace them.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "name": {
+                "resolve": true,
+                "name": "Name",
+                "localized": true,
+                "description": "Display name of code table row",
+                "type": "string",
+                "required": true
+            },
+            "disabled": {
+                "default": false,
+                "name": "Disabled",
+                "description": "Switches the profile off: it never matches and never notifies",
+                "type": "boolean"
+            },
+            "_id": {
+                "internal": true,
+                "framework": true,
+                "name": "Internal generated id",
+                "skipHistory": true,
+                "description": "Internal id generated automatically by database.",
+                "type": "any"
+            },
+            "fields": {
+                "name": "Fields",
+                "description": "Reacts when one of these fields changes. Empty: this trigger is not used.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "global.common.notificationProfileTask",
+    "modules": [
+        "common"
+    ]
+}

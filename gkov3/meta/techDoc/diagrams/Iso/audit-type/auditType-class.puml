@@ -1,0 +1,9 @@
+@startuml
+hide circle
+auditType : _migrationFiltered : json
+auditType : //**code**// : String [512]
+auditType : _migration : json
+auditType : **name** : String [512]
+auditType : disabled : Boolean
+auditType : _migrationSla : json
+@enduml

@@ -1,0 +1,5 @@
+stateDiagram-v2
+[*] --> active: start
+active --> disabled: disable | Require No Open Tasks
+active --> active: update
+disabled --> active: activate

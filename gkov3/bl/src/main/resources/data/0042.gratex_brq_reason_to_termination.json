@@ -1,0 +1,48 @@
+{
+  "service": "reasonToTerminationService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "§59(3)ZP",
+      "name": "§ 59 (3) ZP Skončenie pracovného pomeru cudzinca alebo osoby bez štátnej príslušnosti / Termination of Employment: Foreigner or Stateless Person"
+    },
+    {
+      "code": "§59(4)ZP",
+      "name": "§59 (4) ZP Zánik pracovného pomeru smrťou zamestnanca / Termination of Employment: Death of Employee"
+    },
+    {
+      "code": "§60ZP",
+      "name": "§60 ZP Dohoda o skončení pracovného pomeru / Mutual Agreement"
+    },
+    {
+      "code": "§63ZP",
+      "name": "§63 ZP Výpoveď daná zamestnávateľom / Employer Notice"
+    },
+    {
+      "code": "§67ZP",
+      "name": "§67 ZP Výpoveď daná zamestnancom / Employee Notice"
+    },
+    {
+      "code": "§68ZP",
+      "name": "§68 ZP Okamžité skončenie pracovného pomeru zo strany zamestnávateľa / Immediate Termination by Employer"
+    },
+    {
+      "code": "§69ZP",
+      "name": "§69 ZP Okamžité skončenie pracovného pomeru zo strany zamestnanca / Immediate Termination by Employee"
+    },
+    {
+      "code": "§71(1)ZP",
+      "name": "§71 (1) ZP Skončenie pracovného pomeru uplynutím dohodnutej doby (PP na určitú dobu) / Expiry of Fixed-Term Contract"
+    },
+    {
+      "code": "§72ZP_EMPLOYEE",
+      "name": "§72 ZP Skončenie pracovného pomeru v skúšobnej dobe zo strany zamestnanca / Probationary Period Termination by Employee"
+    },
+    {
+      "code": "§72ZP_EMPLOYER",
+      "name": "§72 ZP Skončenie pracovného pomeru v skúšobnej dobe zo strany zamestnávateľa / Probationary Period Termination by Employer"
+    }
+  ]
+}

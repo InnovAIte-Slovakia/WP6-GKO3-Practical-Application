@@ -1,0 +1,27 @@
+@startuml
+hide circle
+nextStepDateConfig : Generate Id() : initRule 
+nextStepDateConfig : calculation : String [512]
+nextStepDateConfig : critical24x7 : Boolean
+nextStepDateConfig : hours : Int
+nextStepDateConfig : _migrationFiltered : json
+nextStepDateConfig : //**code**// : String [512]
+nextStepDateConfig : previous : Boolean
+nextStepDateConfig : businessHours : Boolean
+nextStepDateConfig : **project** : String<Ref<project>> [512]
+nextStepDateConfig::project --> project::code
+nextStepDateConfig : cumulatedHours : Int
+nextStepDateConfig : unset : Boolean
+nextStepDateConfig : _migrationSla : json
+nextStepDateConfig : priorities : Array<String<Ref<projectPriority>>>
+nextStepDateConfig::priorities --> projectPriority::code
+nextStepDateConfig : toStates : Array<string>
+nextStepDateConfig : fromStates : Array<string>
+nextStepDateConfig : _migration : json
+nextStepDateConfig : **name** : String [512]
+nextStepDateConfig : property : String [512]
+nextStepDateConfig : serviceTypes : Array<String<Ref<serviceType>>>
+nextStepDateConfig::serviceTypes --> serviceType::code
+nextStepDateConfig : disabled : Boolean
+nextStepDateConfig : actions : Array<string>
+@enduml

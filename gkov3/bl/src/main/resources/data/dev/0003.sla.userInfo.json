@@ -1,0 +1,33 @@
+{
+  "service": "slaUserInfoService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "customer1",
+      "login": "customer1",
+      "firstName": "Customer",
+      "lastName": "Custa",
+      "name": "Customer Custa",
+      "company": "CUSTA_SP"
+    },
+    {
+      "code": "customer2",
+      "login": "customer2",
+      "firstName": "Customer",
+      "lastName": "Custb",
+      "name": "Customer Custb",
+      "company": "CUSTB"
+    },
+    {
+      "code": "customer3",
+      "login": "customer3",
+      "firstName": "Customer",
+      "lastName": "Custc",
+      "name": "Customer Custc",
+      "company": "CUSTC"
+    }
+
+ ]
+}

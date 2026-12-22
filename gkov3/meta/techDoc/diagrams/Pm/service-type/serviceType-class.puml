@@ -1,0 +1,16 @@
+@startuml
+hide circle
+serviceType : Generate Id() : initRule 
+serviceType : _migrationFiltered : json
+serviceType : code : String [512]
+serviceType : **project** : String<Ref<project>> [512]
+serviceType::project --> project::code
+serviceType : _migrationSla : json
+serviceType : taskType : String<Ref<taskType>> [512]
+serviceType::taskType --> taskType::code
+serviceType : _migration : json
+serviceType : **name** : String [512]
+serviceType : disabled : Boolean
+serviceType : category : String<Ref<serviceCategory>> [512]
+serviceType::category --> serviceCategory::code
+@enduml

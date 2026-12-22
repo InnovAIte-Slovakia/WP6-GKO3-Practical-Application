@@ -1,0 +1,11 @@
+{{- if .Values.extraCaCerts }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "sla-svc.fullname" . }}-extra-ca-certs
+  labels:
+    {{- include "sla-svc.labels" . | nindent 4 }}
+data:
+  extra-ca-certs-bundle.pem: |-
+{{ .Values.extraCaCerts | indent 4 }}
+{{- end }}

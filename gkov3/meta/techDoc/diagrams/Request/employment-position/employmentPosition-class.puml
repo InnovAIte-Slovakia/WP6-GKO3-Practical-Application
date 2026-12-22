@@ -1,0 +1,9 @@
+@startuml
+hide circle
+employmentPosition : _migrationFiltered : json
+employmentPosition : //**code**// : String [512]
+employmentPosition : _migration : json
+employmentPosition : **name** : String [512]
+employmentPosition : disabled : Boolean
+employmentPosition : _migrationSla : json
+@enduml

@@ -1,0 +1,630 @@
+{
+  "service": "gkoUserInfoService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "admin",
+      "login": "admin",
+      "firstName": "Gko",
+      "lastName": "Manager",
+      "name": "admin",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "employee27",
+      "login": "employee27",
+      "firstName": "Whale",
+      "lastName": "Head",
+      "name": "Whale Head",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "employee28",
+      "login": "employee28",
+      "firstName": "F15",
+      "lastName": "Pilot",
+      "name": "F15 Pilot",
+      "division" : "FIN",
+      "department" : "FIN_FAG",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sadghead",
+      "login": "sd.sadghead",
+      "firstName": "SD",
+      "lastName": "sadghead",
+      "name": "sd sadghead",
+      "division" : "SD",
+      "department" : "SD_SADG",
+      "company": "GTI"
+    },
+    {
+      "code": "employee26",
+      "login": "employee26",
+      "firstName": "Quality",
+      "lastName": "Manager",
+      "name": "Quality Manager",
+      "division" : "SD",
+      "department" : "SD_SQAG",
+      "company": "GTI"
+    },
+    {
+      "code": "ss-pmo",
+      "login": "ss.pmo",
+      "firstName": "ss",
+      "lastName": "pmo",
+      "name": "ss.pmo",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "ss-pbomember",
+      "login": "ss.pbomember",
+      "firstName": "ss",
+      "lastName": "pbomember",
+      "name": "ss.pbomember",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "gtiusertest",
+      "login": "gtiusertest",
+      "firstName": "gti",
+      "lastName": "usertest",
+      "name": "gtiusertest",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "tester-unq_t",
+      "login": "tester.unq_t",
+      "firstName": "tester",
+      "lastName": "unq_t",
+      "name": "tester.unq_t",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "tester-gli_t",
+      "login": "tester.gli_t",
+      "firstName": "tester",
+      "lastName": "gli_t",
+      "name": "tester.gli_t",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "tester-gti_qa",
+      "login": "tester.gti_qa",
+      "firstName": "tester",
+      "lastName": "gti_qa",
+      "name": "tester.gti_qa",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "developer-gli_d",
+      "login": "developer.gli_d",
+      "firstName": "developer",
+      "lastName": "gli_d",
+      "name": "developer.gli_d",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "developer-unq_d",
+      "login": "developer.unq_d",
+      "firstName": "developer",
+      "lastName": "unq_d",
+      "name": "developer.unq_d",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "de-gli",
+      "login": "de.gli",
+      "firstName": "de",
+      "lastName": "gli",
+      "name": "de.gli",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "de-unq",
+      "login": "de.unq",
+      "firstName": "de",
+      "lastName": "unq",
+      "name": "de.unq",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "tester-gti_pmo",
+      "login": "tester.gti_pmo",
+      "firstName": "tester",
+      "lastName": "gti_pmo",
+      "name": "tester.gti_pmo",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "tester-gti_designer",
+      "login": "tester.gti_designer",
+      "firstName": "tester",
+      "lastName": "gti_designer",
+      "name": "tester.gti_designer",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-teamleader",
+      "login": "sd.teamleader",
+      "firstName": "sd",
+      "lastName": "teamleader",
+      "name": "sd.teamleader",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-head",
+      "login": "sd.head",
+      "firstName": "sd",
+      "lastName": "head",
+      "name": "sd.head",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-director",
+      "login": "sd.director",
+      "firstName": "sd",
+      "lastName": "director",
+      "name": "sd.director",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sadgmember",
+      "login": "sd.sadgmember",
+      "firstName": "sd",
+      "lastName": "sadgmember",
+      "name": "sd.sadgmember",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sdghead",
+      "login": "sd.sdghead",
+      "firstName": "sd",
+      "lastName": "sdghead",
+      "name": "sd.sdghead",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sdgmember",
+      "login": "sd.sdgmember",
+      "firstName": "sd",
+      "lastName": "sdgmember",
+      "name": "sd.sdgmember",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sdsmember",
+      "login": "sd.sdsmember",
+      "firstName": "sd",
+      "lastName": "sdsmember",
+      "name": "sd.sdsmember",
+      "division" : "SD",
+      "department" : "SD_SDS",
+      "company": "GTI"
+    },
+    {
+      "code": "sd-sqagmember",
+      "login": "sd.sqagmember",
+      "firstName": "sd",
+      "lastName": "sqagmember",
+      "name": "sd.sqagmember",
+      "division" : "SD",
+      "department" : "SD_SDG",
+      "company": "GTI"
+    },
+    {
+      "code": "bdm-head",
+      "login": "bdm.head",
+      "firstName": "bdm",
+      "lastName": "head",
+      "name": "bdm.head",
+      "division" : "SBD",
+      "department" : "SBD_BDG",
+      "company": "GTI"
+    },
+    {
+      "code": "bdm-bdghead",
+      "login": "bdm.bdghead",
+      "firstName": "bdm",
+      "lastName": "bdghead",
+      "name": "bdm.bdghead",
+      "division" : "SBD",
+      "department" : "SBD_BDG",
+      "company": "GTI"
+
+    },
+    {
+      "code": "bdm-bdgmember",
+      "login": "bdm.bdgmember",
+      "firstName": "bdm",
+      "lastName": "bdgmember",
+      "name": "bdm.bdgmember",
+      "division" : "SBD",
+      "department" : "SBD_BDG",
+      "company": "GTI"
+    },
+    {
+      "code": "bdm-mbighead",
+      "login": "bdm.mbighead",
+      "firstName": "bdm",
+      "lastName": "mbighead",
+      "name": "bdm.mbighead",
+      "division" : "SBD",
+      "department" : "SBD_MBG",
+      "company": "GTI"
+    },
+    {
+      "code": "bdm-mbigdirector",
+      "login": "bdm.mbigdirector",
+      "firstName": "bdm",
+      "lastName": "mbigdirector",
+      "name": "bdm.mbigdirector",
+      "division" : "SBD",
+      "department" : "SBD_MBG",
+      "company": "GTI"
+    },
+    {
+      "code": "bdm-mbigmember",
+      "login": "bdm.mbigmember",
+      "firstName": "bdm",
+      "lastName": "mbigmember",
+      "name": "bdm.mbigmember",
+      "division" : "SBD",
+      "department" : "SBD_MBG",
+      "company": "GTI"
+    },
+    {
+      "code": "is-head",
+      "login": "is.head",
+      "firstName": "is",
+      "lastName": "head",
+      "name": "is.head",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    },
+    {
+      "code": "is-director",
+      "login": "is.director",
+      "firstName": "is",
+      "lastName": "director",
+      "name": "is.director",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    },
+    {
+      "code": "is-slahead",
+      "login": "is.slahead",
+      "firstName": "is",
+      "lastName": "slahead",
+      "name": "is.slahead",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    },
+    {
+      "code": "is-sladirector",
+      "login": "is.sladirector",
+      "firstName": "is",
+      "lastName": "director",
+      "name": "is.sladirector",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    },
+    {
+      "code": "is-slamember",
+      "login": "is.slamember",
+      "firstName": "is",
+      "lastName": "slamember",
+      "name": "is.slamember",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    },
+    {
+      "code": "is-itsghead",
+      "login": "is.itsghead",
+      "firstName": "is",
+      "lastName": "itsghead",
+      "name": "is.itsghead",
+      "division" : "IS_ITSG",
+      "department" : "IS_ITSG",
+      "company": "GTI"
+    },
+    {
+      "code": "is-itsgdirector",
+      "login": "is.itsgdirector",
+      "firstName": "is",
+      "lastName": "itsgdirector",
+      "name": "is.itsgdirector",
+      "division" : "IS_ITSG",
+      "department" : "IS_ITSG",
+      "company": "GTI"
+    },
+    {
+      "code": "is-itsgmember",
+      "login": "is.itsgmember",
+      "firstName": "is",
+      "lastName": "itsgmember",
+      "name": "is.itsgmember",
+      "division" : "IS_ITSG",
+      "department" : "IS_ITSG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-head",
+      "login": "fin.head",
+      "firstName": "fin",
+      "lastName": "head",
+      "name": "fin.head",
+      "division" : "FIN",
+      "department" : "FIN_FAG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-director",
+      "login": "fin.director",
+      "firstName": "fin",
+      "lastName": "director",
+      "name": "fin.director",
+      "division" : "FIN",
+      "department" : "FIN_FAG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-hrmghead",
+      "login": "fin.hrmghead",
+      "firstName": "fin",
+      "lastName": "hrmghead",
+      "name": "fin.hrmghead",
+      "division" : "FIN",
+      "department" : "FIN_HRMG",
+      "company": "GTI"
+
+    },
+    {
+      "code": "fin-hrmgmember",
+      "login": "fin.hrmgmember",
+      "firstName": "fin",
+      "lastName": "hrmgmember",
+      "name": "fin.hrmgmember",
+      "division" : "FIN",
+      "department" : "FIN_HRMG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-ppghead",
+      "login": "fin.ppghead",
+      "firstName": "fin",
+      "lastName": "ppghead",
+      "name": "fin.ppghead",
+      "division" : "FIN",
+      "department" : "FIN_PPG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-ppgmember",
+      "login": "fin.ppgmember",
+      "firstName": "fin",
+      "lastName": "ppgmember",
+      "name": "fin.ppgmember",
+      "division" : "FIN",
+      "department" : "FIN_PPG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-faghead",
+      "login": "fin.faghead",
+      "firstName": "fin",
+      "lastName": "faghead",
+      "name": "fin.faghead",
+      "division" : "FIN",
+      "department" : "FIN_FAG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-fagmember",
+      "login": "fin.fagmember",
+      "firstName": "fin",
+      "lastName": "fagmember",
+      "name": "fin.fagmember",
+      "division" : "FIN",
+      "department" : "FIN_FAG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-ppcghead",
+      "login": "fin.ppcghead",
+      "firstName": "fin",
+      "lastName": "ppcghead",
+      "name": "fin.ppcghead",
+      "division" : "FIN",
+      "department" : "FIN_PPCG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-ppcgmember",
+      "login": "fin.ppcgmember",
+      "firstName": "fin",
+      "lastName": "ppcgmember",
+      "name": "fin.ppcgmember",
+      "division" : "FIN",
+      "department" : "FIN_PPCG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-pemghead",
+      "login": "fin.pemghead",
+      "firstName": "fin",
+      "lastName": "pemghead",
+      "name": "fin.pemghead",
+      "division" : "FIN",
+      "department" : "FIN_PEMG",
+      "company": "GTI"
+    },
+    {
+      "code": "fin-pemgmember",
+      "login": "fin.pemgmember",
+      "firstName": "fin",
+      "lastName": "pemgmember",
+      "name": "fin.pemgmember",
+      "division" : "FIN",
+      "department" : "FIN_PEMG",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-head",
+      "login": "sls.head",
+      "firstName": "sls",
+      "lastName": "head",
+      "name": "sls.head",
+      "division" : "SLS",
+      "department" : "SLS_ESC",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-director",
+      "login": "sls.director",
+      "firstName": "sls",
+      "lastName": "director",
+      "name": "sls.director",
+      "division" : "SLS",
+      "department" : "SLS_ESC",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-eschead",
+      "login": "sls.eschead",
+      "firstName": "sls",
+      "lastName": "eschead",
+      "name": "sls.eschead",
+      "division" : "SLS",
+      "department" : "SLS_ESC",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-escmember",
+      "login": "sls.escmember",
+      "firstName": "sls",
+      "lastName": "escmember",
+      "name": "sls.escmember",
+      "division" : "SLS",
+      "department" : "SLS_ESC",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-spsphead",
+      "login": "sls.spsphead",
+      "firstName": "sls",
+      "lastName": "spsphead",
+      "name": "sls.spsphead",
+      "division" : "SLS",
+      "department" : "SLS_SPSP",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-spspmember",
+      "login": "sls.spspmember",
+      "firstName": "sls",
+      "lastName": "spspmember",
+      "name": "sls.spspmember",
+      "division" : "SLS",
+      "department" : "SLS_SPSP",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-dohead",
+      "login": "sls.dohead",
+      "firstName": "sls",
+      "lastName": "dohead",
+      "name": "sls.dohead",
+      "division" : "SLS",
+      "department" : "SLS_DO",
+      "company": "GTI"
+    },
+    {
+      "code": "sls-domember",
+      "login": "sls.domember",
+      "firstName": "sls",
+      "lastName": "domember",
+      "name": "sls.domember",
+      "division" : "SLS",
+      "department" : "SLS_DO",
+      "company": "GTI"
+    },
+    {
+      "code": "ic-head",
+      "login": "ic.head",
+      "firstName": "ic",
+      "lastName": "head",
+      "name": "ic.head",
+      "division" : "IC",
+      "department" : "IC",
+      "company": "GTI"
+    },
+    {
+      "code": "ic-member",
+      "login": "ic.member",
+      "firstName": "ic",
+      "lastName": "member",
+      "name": "ic.member",
+      "division" : "IC",
+      "department" : "IC",
+      "company": "GTI"
+    },
+    {
+      "code": "esb-sla",
+      "login": "esb.sla",
+      "firstName": "esb",
+      "lastName": "sla",
+      "name": "esb.sla",
+      "division" : "IS_SLA",
+      "department" : "IS_SLA",
+      "company": "GTI"
+    }
+  ]
+}

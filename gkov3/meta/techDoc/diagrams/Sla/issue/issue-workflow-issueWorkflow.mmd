@@ -1,0 +1,27 @@
+stateDiagram-v2
+[*] --> initial: start | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+canceled --> canceled: update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+unfreezeRequested --> frozen: acceptUnfreeze | Restore Freeze Entry State
+unfreezeRequested --> frozen: rejectUnfreeze
+unfreezeRequested --> unfreezeRequested: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+initial --> initial: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+initial --> registered: register
+serviceAccepted --> serviceAccepted: update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+rejected --> registered: backToRegistered
+rejected --> rejected: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+serviceDelivered --> solutionInProgress: backToWork
+serviceDelivered --> serviceDelivered: update | write CUSTOMER,@projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+serviceDelivered --> serviceAccepted: accept
+registered --> rejected: reject
+registered --> registered: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+registered --> solutionInProgress: solutionToProgress
+frozen --> unfreezeRequested: requestUnfreeze
+frozen --> frozen: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solutionInProgress --> solutionInProgress: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD
+solutionInProgress --> serviceDelivered: deliver
+freezeRequested --> freezeRequested: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+freezeRequested --> frozen: acceptFreeze
+freezeRequested --> freezeRequested: rejectFreeze | Restore Freeze Entry State
+cancelRequested --> cancelRequested: update | write @projectAdmin,ESB_SLA,IS_SLADIRECTOR,IS_SLAMEMBER,IS_SLAHEAD,CUSTOMER
+cancelRequested --> cancelRequested: rejectCancel | Restore Cancel Entry State
+cancelRequested --> canceled: acceptCancel

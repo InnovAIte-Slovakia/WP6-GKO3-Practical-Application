@@ -1,0 +1,276 @@
+{
+    "controller": {
+        "baseUrl": "common/color-palette",
+        "permissions": {
+            "read": [
+                "enums#read"
+            ]
+        },
+        "roles": {
+            "read": [
+                "SS_PMO",
+                "ALL_MEMBER"
+            ]
+        }
+    },
+    "entityModel": {
+        "updateInfo": true,
+        "init": {
+            "rules": {
+                "generateId": {
+                    "name": "generateId",
+                    "implementedInClass": "com.gratex.bl.model.ColorPaletteModel"
+                }
+            }
+        },
+        "beanPath": "com.gratex.bl.model.ColorPaletteModel",
+        "name": "Color Palette",
+        "json": false,
+        "description": "Named set of color slots used to visually distinguish rows in GkoEnumEntity-based code tables. Each enum entry references a palette and selects one key from it.",
+        "index": [
+            {
+                "cache": true,
+                "unique": true,
+                "name": "colorPalette",
+                "fields": {
+                    "colorId": 1,
+                    "colorPalette": 1
+                }
+            }
+        ],
+        "type": "object",
+        "properties": {
+            "borderColor": {
+                "name": "Border Color",
+                "description": "Border or outline color for badge and chip components that render with this palette slot.",
+                "type": "string"
+            },
+            "backgroundColor": {
+                "name": "Background Color",
+                "description": "Subtle background tint color distinct from the primary foreground color, used for row highlights or card backgrounds.",
+                "type": "string"
+            },
+            "_warnings": {
+                "framework": true,
+                "name": "Optional warnings",
+                "skipHistory": true,
+                "description": "Optional warnings stored for entity",
+                "persistent": false,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.model.WarningModel",
+                    "type": "object",
+                    "properties": {
+                        "hints": {
+                            "name": "Warning free hints",
+                            "description": "Warning free hints",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "id": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Warning id",
+                            "description": "Warning id",
+                            "type": "objectId"
+                        },
+                        "message": {
+                            "name": "Warning message",
+                            "description": "Warning message",
+                            "type": "string",
+                            "required": true
+                        }
+                    }
+                }
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "code": {
+                "name": "Entity Id",
+                "description": "Unique entity identifier (primary key)",
+                "entityId": true,
+                "type": "string",
+                "calculated": true,
+                "required": true
+            },
+            "darkColor": {
+                "name": "Dark Color",
+                "description": "Variant of the primary color optimized for dark mode. When the UI operates in dark mode this value overrides color.",
+                "type": "string"
+            },
+            "color": {
+                "resolve": true,
+                "name": "Color",
+                "description": "Primary foreground color in hex format (e.g. #D32F2F) or a CSS custom property reference (e.g. var(--gko-priority-critical)).",
+                "type": "string",
+                "required": true
+            },
+            "colorId": {
+                "name": "Color Id",
+                "description": "Color logical id which is referenced in code tables",
+                "type": "string",
+                "required": true
+            },
+            "icon": {
+                "name": "Icon",
+                "description": "Optional icon key associated with this color slot (e.g. warning, check, error). Maps to the icon set used by the UI framework.",
+                "type": "string"
+            },
+            "_meta": {
+                "framework": true,
+                "name": "Free metadata",
+                "description": "System free meta data provided for client",
+                "additionalProperties": true,
+                "persistent": false,
+                "type": "object",
+                "calculated": true
+            },
+            "textColor": {
+                "name": "Text Color",
+                "description": "Foreground text color to use on top of the primary color background, pre-calculated for sufficient contrast ratio (WCAG AA).",
+                "type": "string"
+            },
+            "name": {
+                "resolve": true,
+                "name": "Name",
+                "localized": true,
+                "description": "Display name of code table row",
+                "type": "string",
+                "required": true
+            },
+            "_id": {
+                "internal": true,
+                "framework": true,
+                "name": "Internal generated id",
+                "skipHistory": true,
+                "description": "Internal id generated automatically by database.",
+                "type": "any"
+            },
+            "colorPalette": {
+                "name": "Color Palette",
+                "description": "Palette reference used in code tables. Colors can be organized optionally to groups named palettes.",
+                "type": "string"
+            },
+            "opacity": {
+                "name": "Opacity",
+                "description": "Opacity multiplier (0.0\u20131.0) applied to the color. Useful for disabled or de-emphasized states without needing a separate color value.",
+                "maximum": 1,
+                "type": "decimal",
+                "minimum": 0
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "global.common.color.palette",
+    "modules": [
+        "common"
+    ]
+}

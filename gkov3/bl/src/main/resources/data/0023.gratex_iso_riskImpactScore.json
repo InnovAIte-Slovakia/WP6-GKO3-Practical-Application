@@ -1,0 +1,33 @@
+{
+  "service": "riskImpactScoreService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "negligible",
+      "name": "Negligible (20)",
+      "value": "20"
+    },
+    {
+      "code": "minor",
+      "name": "Minor (40)",
+      "value": "40"
+    },
+    {
+      "code": "medium",
+      "name": "Medium (60)",
+      "value": "60"
+    },
+    {
+      "code": "major",
+      "name": "Major (80)",
+      "value": "80"
+    },
+    {
+      "code": "catastrophic",
+      "name": "Catastrophic (100)",
+      "value": "100"
+    }
+  ]
+}

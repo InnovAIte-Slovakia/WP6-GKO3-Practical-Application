@@ -1,0 +1,136 @@
+# Generated/modified by AI Kilo Code, used model gti-litellm/google/gemini-4-argon
+{{/*
+PostgreSQL — CloudNativePG (CNPG) Cluster
+=============================================================================
+Deploys PostgreSQL via the CloudNativePG operator (Cluster CRD).
+
+Architecture:
+  - CNPG Cluster: manages the Postgres instance, storage, WAL.
+  - superuserSecret (gko3-svc-pg-superuser): postgres superuser credentials.
+  - bootstrap.initdb.secret (gko3-svc-db): username/password of the gko3
+    application user, created as owner of the application database.
+  - The gko application auto-creates its schema on first boot against the
+    empty database; postInitApplicationSQL enables pg_trgm for GIN trigram indexes.
+  - Pooler (optional): PgBouncer connection pooling.
+  - NodePort (optional): external access for psql / admin tools.
+
+Prerequisites:
+  - The CloudNativePG operator must be installed on the target cluster.
+
+The app connects to the -rw service exposed by the Cluster
+(gko3-svc-postgres-rw.gko3.svc.cluster.local:5432, see the
+"gko-svc.postgresServiceName" helper); the JDBC URL is provided via the
+GKOV3_DB_URL key of the gko3-svc-secrets Secret.
+*/}}
+---
+{{- if .Values.postgres.cluster.enabled }}
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: {{ include "gko-svc.postgresClusterName" . }}
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "gko-svc.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+  {{- with .Values.postgres.cluster.annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+spec:
+  instances: {{ .Values.postgres.cluster.instances }}
+  {{- if .Values.postgres.cluster.imageName }}
+  imageName: {{ .Values.postgres.cluster.imageName | quote }}
+  {{- end }}
+  enableSuperuserAccess: true
+  superuserSecret:
+    name: {{ include "gko-svc.pgSuperuserSecretName" . }}
+  storage:
+    size: {{ .Values.postgres.cluster.storage.size | default "10Gi" }}
+    {{- if .Values.postgres.cluster.storage.storageClass }}
+    storageClass: {{ .Values.postgres.cluster.storage.storageClass }}
+    {{- end }}
+  bootstrap:
+    initdb:
+      database: {{ .Values.postgres.auth.database | quote }}
+      owner: {{ .Values.postgres.auth.username | quote }}
+      secret:
+        name: {{ include "gko-svc.dbSecretName" . }}
+      postInitApplicationSQL:
+        - CREATE EXTENSION IF NOT EXISTS pg_trgm;
+  {{- with .Values.postgres.cluster.postgresql }}
+  postgresql:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+  resources:
+    {{- toYaml .Values.postgres.cluster.resources | nindent 4 }}
+  {{- if or .Values.postgres.cluster.nodeSelector .Values.postgres.cluster.tolerations }}
+  affinity:
+    {{- with .Values.postgres.cluster.nodeSelector }}
+    nodeSelector:
+      {{- toYaml . | nindent 6 }}
+    {{- end }}
+    {{- with .Values.postgres.cluster.tolerations }}
+    tolerations:
+      {{- toYaml . | nindent 6 }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+
+---
+{{- if and .Values.postgres.cluster.enabled .Values.postgres.pooler.enabled }}
+# PgBouncer Pooler (optional) — connection pooling in front of the Cluster.
+# Creates a pooler-rw service that applications can connect to instead of
+# the direct -rw service. Uses session mode (safe for XA prepared
+# transactions, which the gko app uses via akka).
+apiVersion: postgresql.cnpg.io/v1
+kind: Pooler
+metadata:
+  name: {{ include "gko-svc.postgresClusterName" . }}-pooler-rw
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "gko-svc.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+spec:
+  cluster:
+    name: {{ include "gko-svc.postgresClusterName" . }}
+  instances: {{ .Values.postgres.pooler.instances | default 1 }}
+  type: rw
+  template:
+    metadata:
+      labels:
+        {{- include "gko-svc.labels" . | nindent 8 }}
+        app.kubernetes.io/component: postgres
+  pgbouncer:
+    poolMode: session
+    parameters:
+      max_client_conn: "1000"
+      default_pool_size: "50"
+      max_db_connections: "100"
+{{- end }}
+
+---
+{{- if and .Values.postgres.cluster.enabled .Values.postgres.nodeport.enabled }}
+# NodePort Service (optional) — external access for psql / admin tools.
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "gko-svc.postgresClusterName" . }}-external
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "gko-svc.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+spec:
+  type: NodePort
+  ports:
+    - name: postgres-external
+      port: 5432
+      targetPort: 5432
+      nodePort: {{ .Values.postgres.nodeport.nodePort }}
+  selector:
+    cnpg.io/cluster: {{ include "gko-svc.postgresClusterName" . }}
+    {{- if .Values.postgres.pooler.enabled }}
+    cnpg.io/poolerName: {{ include "gko-svc.postgresClusterName" . }}-pooler-rw
+    {{- else }}
+    cnpg.io/instanceRole: primary
+    {{- end }}
+{{- end }}

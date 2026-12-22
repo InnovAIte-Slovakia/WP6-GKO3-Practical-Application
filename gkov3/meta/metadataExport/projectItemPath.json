@@ -1,0 +1,63 @@
+{
+    "entityModel": {
+        "beanPath": "com.gratex.bl.gko.ProjectItemPathModel",
+        "name": "Project Item Path",
+        "json": false,
+        "description": "Represents a single ancestor entry in the hierarchical path from the root project down to a project item",
+        "index": [
+            {
+                "name": "idx_path_code",
+                "fields": {
+                    "code": 1
+                }
+            },
+            {
+                "name": "idx_path_parent_code",
+                "fields": {
+                    "code": 1,
+                    "parentId": 1,
+                    "directParent": 1
+                }
+            }
+        ],
+        "type": "object",
+        "properties": {
+            "code": {
+                "name": "Code",
+                "description": "Code of the project item at this hierarchy level",
+                "type": "string"
+            },
+            "level": {
+                "type": "int"
+            },
+            "pathId": {
+                "name": "Path Id",
+                "description": "System-generated unique identifier for this path entry",
+                "entityId": true,
+                "type": "int"
+            },
+            "classType": {
+                "name": "Class Type",
+                "description": "Class type of the ancestor project item (e.g. PRJ, TSK, MIL, BUG)",
+                "type": "string"
+            },
+            "parentId": {
+                "name": "Parent Id",
+                "description": "Entity code of the ancestor project item at this path level",
+                "type": "string"
+            },
+            "directParent": {
+                "name": "Direct Parent",
+                "description": "Indicates whether this entry is the immediate parent of the current item",
+                "type": "boolean"
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "project.item.path",
+    "modules": [
+        "pm"
+    ]
+}

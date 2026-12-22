@@ -1,0 +1,26 @@
+@startuml
+hide circle
+notificationOutbox : generateId() : initRule 
+notificationOutbox : //**code**// : String [512]
+notificationOutbox : subject : String [1000]
+notificationOutbox : errorCode : String [512]
+notificationOutbox : payload : Object
+notificationOutbox : targetState : String [512]
+notificationOutbox : action : String [512]
+notificationOutbox : text : String [20000]
+notificationOutbox : outcome : String [512]
+notificationOutbox : created : String [512]
+notificationOutbox : profile : String [512]
+notificationOutbox : errorMessage : String [4000]
+notificationOutbox : entityId : String [512]
+notificationOutbox : attemptCount : Int
+notificationOutbox : grouping : String [512]
+notificationOutbox : sent : String [512]
+notificationOutbox : transactionId : String [512]
+notificationOutbox : users : Array<string>
+notificationOutbox : deliveryError : String [4000]
+notificationOutbox : recipients : Array<string>
+notificationOutbox : sourceState : String [512]
+notificationOutbox : workflowId : String [512]
+notificationOutbox : **status** : String [512]
+@enduml

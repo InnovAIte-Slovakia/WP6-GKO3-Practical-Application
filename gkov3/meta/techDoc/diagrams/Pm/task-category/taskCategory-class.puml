@@ -1,0 +1,9 @@
+@startuml
+hide circle
+taskCategory : _migrationFiltered : json
+taskCategory : //**code**// : String [512]
+taskCategory : _migration : json
+taskCategory : **name** : String [512]
+taskCategory : disabled : Boolean
+taskCategory : _migrationSla : json
+@enduml

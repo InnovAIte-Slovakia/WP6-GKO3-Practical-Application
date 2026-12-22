@@ -1,0 +1,9 @@
+@startuml
+hide circle
+riskMeasure : _migrationFiltered : json
+riskMeasure : //**code**// : String [512]
+riskMeasure : _migration : json
+riskMeasure : **name** : String [512]
+riskMeasure : disabled : Boolean
+riskMeasure : _migrationSla : json
+@enduml

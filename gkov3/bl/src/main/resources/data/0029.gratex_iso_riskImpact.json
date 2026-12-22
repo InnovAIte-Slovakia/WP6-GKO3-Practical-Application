@@ -1,0 +1,112 @@
+{
+  "service": "riskImpactService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "IMP001",
+      "name": "Porušenie legislatívnych a regulačných požiadaviek"
+    },
+    {
+      "code": "IMP002",
+      "name": "Narušenie kontinuity prevádzky"
+    },
+    {
+      "code": "IMP003",
+      "name": "Nedostupnosť alebo degradácia služieb, porušenie SLA s meranými metrikami"
+    },
+    {
+      "code": "IMP004",
+      "name": "Zníženie kvality produktov alebo služieb"
+    },
+    {
+      "code": "IMP005",
+      "name": "Finančná strata"
+    },
+    {
+      "code": "IMP006",
+      "name": "Poškodenie reputácie organizácie"
+    },
+    {
+      "code": "IMP007",
+      "name": "Narušenie dôvernosti informácií"
+    },
+    {
+      "code": "IMP008",
+      "name": "Narušenie integrity informácií"
+    },
+    {
+      "code": "IMP009",
+      "name": "Narušenie dostupnosti informácií alebo systémov"
+    },
+    {
+      "code": "IMP010",
+      "name": "Únik alebo zneužitie osobných údajov"
+    },
+    {
+      "code": "IMP011",
+      "name": "Environmentálne poškodenie"
+    },
+    {
+      "code": "IMP012",
+      "name": "Nesprávne nakladanie s odpadmi"
+    },
+    {
+      "code": "IMP013",
+      "name": "Ohrozenie zdravia alebo života zamestnancov"
+    },
+    {
+      "code": "IMP014",
+      "name": "Zníženie dostupnosti alebo spôsobilosti personálu"
+    },
+    {
+      "code": "IMP015",
+      "name": "Porušenie zmluvných záväzkov"
+    },
+    {
+      "code": "IMP016",
+      "name": "Zlyhanie dodávateľského reťazca"
+    },
+    {
+      "code": "IMP017",
+      "name": "Podvodné alebo korupčné konanie"
+    },
+    {
+      "code": "IMP018",
+      "name": "Konflikt záujmov"
+    },
+    {
+      "code": "IMP019",
+      "name": "Zneužitie práv alebo oprávnení"
+    },
+    {
+      "code": "IMP020",
+      "name": "Strata alebo poškodenie majetku"
+    },
+    {
+      "code": "IMP021",
+      "name": "Nesprávne rozhodovanie na základe chybných údajov"
+    },
+    {
+      "code": "IMP022",
+      "name": "Narušenie údržby a správy systémov"
+    },
+    {
+      "code": "IMP023",
+      "name": "Zneužitie duševného vlastníctva"
+    },
+    {
+      "code": "IMP024",
+      "name": "Neefektívne využívanie zdrojov"
+    },
+    {
+      "code": "IMP025",
+      "name": "Regulačné pokuty (FCPA, UK Bribery Act, zákon č. 91/2016), blacklisting od verejných obstarávateľov"
+    },
+    {
+      "code": "IMP026",
+      "name": "Geopolitické prerušenie dodávok, single-source závislosti, ESG zlyhanie subdodávateľa"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+stateDiagram-v2
+[*] --> initial: start
+canceled --> canceled: update
+approved --> canceled: cancel
+approved --> approved: update
+approved --> closed: close | Require Inactive Findings
+initial --> canceled: cancel
+initial --> approved: approve
+initial --> initial: update
+closed --> closed: update

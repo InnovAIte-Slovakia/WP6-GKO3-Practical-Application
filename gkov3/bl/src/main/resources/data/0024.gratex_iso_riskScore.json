@@ -1,0 +1,187 @@
+{
+  "service": "riskScoreService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "RS001",
+      "name": "20 Medium",
+      "riskProbability": "veryHigh",
+      "riskImpact": "negligible",
+      "value": "20"
+    },
+    {
+      "code": "RS002",
+      "name": "40 Medium",
+      "riskProbability": "veryHigh",
+      "riskImpact": "minor",
+      "value": "40"
+    },
+    {
+      "code": "RS003",
+      "name": "60 High",
+      "riskProbability": "veryHigh",
+      "riskImpact": "medium",
+      "value": "60"
+    },
+    {
+      "code": "RS004",
+      "name": "80 Very high",
+      "riskProbability": "veryHigh",
+      "riskImpact": "major",
+      "value": "80"
+    },
+    {
+      "code": "RS005",
+      "name": "100 Very high",
+      "riskProbability": "veryHigh",
+      "riskImpact": "catastrophic",
+      "value": "100"
+    },
+
+    {
+      "code": "RS006",
+      "name": "16 Low",
+      "riskProbability": "high",
+      "riskImpact": "negligible",
+      "value": "16"
+    },
+    {
+      "code": "RS007",
+      "name": "32 Medium",
+      "riskProbability": "high",
+      "riskImpact": "minor",
+      "value": "32"
+    },
+    {
+      "code": "RS008",
+      "name": "48 High",
+      "riskProbability": "high",
+      "riskImpact": "medium",
+      "value": "48"
+    },
+    {
+      "code": "RS009",
+      "name": "64 High",
+      "riskProbability": "high",
+      "riskImpact": "major",
+      "value": "64"
+    },
+    {
+      "code": "RS010",
+      "name": "80 Very high",
+      "riskProbability": "high",
+      "riskImpact": "catastrophic",
+      "value": "80"
+    },
+
+    {
+      "code": "RS011",
+      "name": "12 Low",
+      "riskProbability": "medium",
+      "riskImpact": "negligible",
+      "value": "12"
+    },
+    {
+      "code": "RS012",
+      "name": "24 Medium",
+      "riskProbability": "medium",
+      "riskImpact": "minor",
+      "value": "24"
+    },
+    {
+      "code": "RS013",
+      "name": "36 Medium",
+      "riskProbability": "medium",
+      "riskImpact": "medium",
+      "value": "36"
+    },
+    {
+      "code": "RS014",
+      "name": "48 High",
+      "riskProbability": "medium",
+      "riskImpact": "major",
+      "value": "48"
+    },
+    {
+      "code": "RS015",
+      "name": "60 High",
+      "riskProbability": "medium",
+      "riskImpact": "catastrophic",
+      "value": "60"
+    },
+
+    {
+      "code": "RS016",
+      "name": "8 Very low",
+      "riskProbability": "low",
+      "riskImpact": "negligible",
+      "value": "8"
+    },
+    {
+      "code": "RS017",
+      "name": "16 Low",
+      "riskProbability": "low",
+      "riskImpact": "minor",
+      "value": "16"
+    },
+    {
+      "code": "RS018",
+      "name": "24 Medium",
+      "riskProbability": "low",
+      "riskImpact": "medium",
+      "value": "24"
+    },
+    {
+      "code": "RS019",
+      "name": "32 Medium",
+      "riskProbability": "low",
+      "riskImpact": "major",
+      "value": "32"
+    },
+    {
+      "code": "RS020",
+      "name": "40 Medium",
+      "riskProbability": "low",
+      "riskImpact": "catastrophic",
+      "value": "40"
+    },
+
+    {
+      "code": "RS021",
+      "name": "4 Very low",
+      "riskProbability": "veryLow",
+      "riskImpact": "negligible",
+      "value": "4"
+    },
+    {
+      "code": "RS022",
+      "name": "8 Very low",
+      "riskProbability": "veryLow",
+      "riskImpact": "minor",
+      "value": "8"
+    },
+    {
+      "code": "RS023",
+      "name": "12 Low",
+      "riskProbability": "veryLow",
+      "riskImpact": "medium",
+      "value": "12"
+    },
+    {
+      "code": "RS024",
+      "name": "16 Low",
+      "riskProbability": "veryLow",
+      "riskImpact": "major",
+      "value": "16"
+    },
+    {
+      "code": "RS025",
+      "name": "20 Medium",
+      "riskProbability": "veryLow",
+      "riskImpact": "catastrophic",
+      "value": "20"
+    }
+  ]
+}

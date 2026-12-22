@@ -1,0 +1,26 @@
+{
+  "service": "taskPriorityService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "critical",
+      "name": "Critical",
+      "colorId" : "red-400",
+      "colorPalette" : "priority"
+    },
+    {
+      "code": "high",
+      "name": "High",
+      "colorId" : "orange-700",
+      "colorPalette" : "priority"
+    },
+    {
+      "code": "low",
+      "name": "Low",
+      "colorId" : "light-blue-400",
+      "colorPalette" : "priority"
+    }
+  ]
+}

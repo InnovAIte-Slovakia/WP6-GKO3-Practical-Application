@@ -1,0 +1,7 @@
+stateDiagram-v2
+[*] --> initial: start
+inactive --> inactive: update
+initial --> active: activate
+initial --> initial: update
+active --> active: update
+active --> inactive: deactivate | Require Closed Resulting Actions

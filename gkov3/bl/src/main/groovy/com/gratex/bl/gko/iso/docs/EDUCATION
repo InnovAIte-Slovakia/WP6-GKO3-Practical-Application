@@ -1,0 +1,4 @@
+EDUCATION
+tu kopirujeme GKO2, pri vzniku vyplnim povinne polia a prilozim certifikat, EDU je v stave INITIAL. ked certifikat prestane byt aktualny, alebo uplynie validTo uzivatel ho posunie do stavu CLOSED. 
+
+keby vedelo nove GKO posielat notifikaciu v den, ked konci validTo, bolo by to super.

@@ -1,0 +1,19 @@
+@startuml
+hide circle
+projectRole : Generate Id() : initRule 
+projectRole : _migrationFiltered : json
+projectRole : //**code**// : String [512]
+projectRole : level : String<Ref<expertLevel>> [512]
+projectRole::level --> expertLevel::code
+projectRole : **project** : String<Ref<project>> [512]
+projectRole::project --> project::code
+projectRole : _migrationSla : json
+projectRole : price : Decimal
+projectRole : _migration : json
+projectRole : **name** : String [512]
+projectRole : disabled : Boolean
+projectRole : currency : String<Ref<currencyEnum>> [512]
+projectRole::currency --> currencyEnum::code
+projectRole : category : String<Ref<expertCategory>> [512]
+projectRole::category --> expertCategory::code
+@enduml

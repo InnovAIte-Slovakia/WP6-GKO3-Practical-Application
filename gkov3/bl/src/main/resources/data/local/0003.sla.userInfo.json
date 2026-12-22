@@ -1,0 +1,65 @@
+{
+  "service": "slaUserInfoService",
+  "flags": {
+    "force": false
+  },
+
+  "data": [
+    {
+      "code": "customer1",
+      "login": "customer1",
+      "firstName": "Customer",
+      "lastName": "Custa",
+      "name": "Customer Custa",
+      "company": "CUSTA_SP"
+    },
+    {
+      "code": "customer2",
+      "login": "customer2",
+      "firstName": "Customer",
+      "lastName": "Custb",
+      "name": "Customer Custb",
+      "company": "CUSTB"
+    },
+    {
+      "code": "customer3",
+      "login": "customer3",
+      "firstName": "Customer",
+      "lastName": "Custc",
+      "name": "Customer Custc",
+      "company": "CUSTC"
+    },
+    {
+      "code": "gtislatest",
+      "login": "gtislatest",
+      "firstName": "Gtislatest",
+      "lastName": "Custa",
+      "name": "Gtislatest Custa",
+      "company": "CUSTA_SP"
+    },
+    {
+      "code": "unspecified",
+      "login": "unspecified",
+      "firstName": "Unspecified",
+      "lastName": "Custa",
+      "name": "Unspecified Custa",
+      "company": "CUSTA_SP"
+    },
+    {
+      "code": "CUSTD_support",
+      "login": "CUSTD_support",
+      "firstName": "Custd",
+      "lastName": "Support",
+      "name": "Custd Support",
+      "company": "CUSTD"
+    },
+    {
+      "code": "svc-sla-esb-custb",
+      "login": "svc-sla-esb-custb",
+      "firstName": "Esb",
+      "lastName": "Custb",
+      "name": "Esb Custb",
+      "company": "CUSTB"
+    }
+ ]
+}

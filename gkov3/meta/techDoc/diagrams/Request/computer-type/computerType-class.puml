@@ -1,0 +1,9 @@
+@startuml
+hide circle
+computerType : _migrationFiltered : json
+computerType : //**code**// : String [512]
+computerType : _migration : json
+computerType : **name** : String [512]
+computerType : disabled : Boolean
+computerType : _migrationSla : json
+@enduml

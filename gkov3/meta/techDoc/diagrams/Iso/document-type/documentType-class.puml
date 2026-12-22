@@ -1,0 +1,9 @@
+@startuml
+hide circle
+documentType : _migrationFiltered : json
+documentType : //**code**// : String [512]
+documentType : _migration : json
+documentType : **name** : String [512]
+documentType : disabled : Boolean
+documentType : _migrationSla : json
+@enduml

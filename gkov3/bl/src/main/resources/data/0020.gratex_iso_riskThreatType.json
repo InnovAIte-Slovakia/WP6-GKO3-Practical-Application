@@ -1,0 +1,64 @@
+{
+  "service": "riskThreatTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "Economic",
+      "name": "Ekonomická"
+    },
+    {
+      "code": "EthicalCorruption",
+      "name": "Etická / Korupcia"
+    },
+    {
+      "code": "PhysicalEnvironmental",
+      "name": "Fyzická / Environmentálna"
+    },
+    {
+      "code": "PhysicalPersonnel",
+      "name": "Fyzická / Personálna"
+    },
+    {
+      "code": "ITIS",
+      "name": "IT / IS"
+    },
+    {
+      "code": "Personnel",
+      "name": "Personálna"
+    },
+    {
+      "code": "PersonnelEnvironmental",
+      "name": "Personálna / Environmentálna"
+    },
+    {
+      "code": "PersonnelProcess",
+      "name": "Personálna / Procesná"
+    },
+    {
+      "code": "PersonnelReputational",
+      "name": "Personálna / Reputačná"
+    },
+    {
+      "code": "PoliticalPhysical",
+      "name": "Politická / Fyzická"
+    },
+    {
+      "code": "PoliticalRegulatory",
+      "name": "Politická / Regulačná"
+    },
+    {
+      "code": "ProcessOrganizational",
+      "name": "Procesná / Organizačná"
+    },
+    {
+      "code": "ProcessPersonnel",
+      "name": "Procesná / Personálna"
+    },
+    {
+      "code": "Reputational",
+      "name": "Reputačná"
+    }
+  ]
+}

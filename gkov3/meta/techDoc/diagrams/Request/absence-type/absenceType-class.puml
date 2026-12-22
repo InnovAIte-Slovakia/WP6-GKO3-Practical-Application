@@ -1,0 +1,9 @@
+@startuml
+hide circle
+absenceType : _migrationFiltered : json
+absenceType : //**code**// : String [512]
+absenceType : _migration : json
+absenceType : **name** : String [512]
+absenceType : disabled : Boolean
+absenceType : _migrationSla : json
+@enduml

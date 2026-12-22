@@ -1,0 +1,17 @@
+stateDiagram-v2
+[*] --> initial: start
+canceled --> canceled: update
+approved --> canceled: cancel
+approved --> inProgress: setToProgess
+approved --> approved: update
+inProgress --> canceled: cancel
+inProgress --> effectivenessReview: reviewTheEffectiveness
+inProgress --> inProgress: update
+initial --> canceled: cancel
+initial --> approved: approve
+initial --> initial: update
+closed --> closed: update
+effectivenessReview --> canceled: cancel
+effectivenessReview --> inProgress: reprocess
+effectivenessReview --> effectivenessReview: update
+effectivenessReview --> closed: close

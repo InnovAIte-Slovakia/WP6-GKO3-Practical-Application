@@ -1,0 +1,23 @@
+@startuml
+hide circle
+projectMember : Generate Id() : initRule 
+projectMember : releaseUserProjectCache() : saveRule 
+projectMember : **approver** : Boolean
+projectMember : _migrationFiltered : json
+projectMember : //**code**// : String [512]
+projectMember : role : String<Ref<projectRole>> [512]
+projectMember::role --> projectRole::code
+projectMember : **tester** : Boolean
+projectMember : **project** : String<Ref<project>> [512]
+projectMember::project --> project::code
+projectMember : **admin** : Boolean
+projectMember : _migrationSla : json
+projectMember : **salesUser** : Boolean
+projectMember : _migration : json
+projectMember : **analyst** : Boolean
+projectMember : disabled : Boolean
+projectMember : **user** : String<Ref<allUserInfo>> [512]
+projectMember::user --> allUserInfo::code
+projectMember : **supervisor** : Boolean
+projectMember : **solver** : Boolean
+@enduml

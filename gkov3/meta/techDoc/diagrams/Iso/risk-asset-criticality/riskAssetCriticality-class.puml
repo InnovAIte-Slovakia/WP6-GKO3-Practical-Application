@@ -1,0 +1,9 @@
+@startuml
+hide circle
+riskAssetCriticality : _migrationFiltered : json
+riskAssetCriticality : //**code**// : String [512]
+riskAssetCriticality : _migration : json
+riskAssetCriticality : **name** : String [512]
+riskAssetCriticality : disabled : Boolean
+riskAssetCriticality : _migrationSla : json
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+hide circle
+milestoneTaskCount : **code** : String [512]
+milestoneTaskCount : parentProject : String<Ref<project>> [512]
+milestoneTaskCount::parentProject --> project::code
+milestoneTaskCount : inProgress : Long
+milestoneTaskCount : waiting : Long
+milestoneTaskCount : initial : Long
+milestoneTaskCount : dueDate : Date
+milestoneTaskCount : testing : Long
+milestoneTaskCount : completed : Long
+milestoneTaskCount : canceled : Long
+milestoneTaskCount : approved : Long
+milestoneTaskCount : total : Long
+milestoneTaskCount : name : String [512]
+milestoneTaskCount : state : String<Ref<milestoneState>> [512]
+milestoneTaskCount::state --> milestoneState::code
+milestoneTaskCount : parentMilestone : String<Ref<milestone>> [512]
+milestoneTaskCount::parentMilestone --> milestone::code
+@enduml

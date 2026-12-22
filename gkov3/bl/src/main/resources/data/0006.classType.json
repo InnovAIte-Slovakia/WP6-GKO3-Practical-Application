@@ -1,0 +1,273 @@
+{
+  "service": "classTypeService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "ABS",
+      "name": "Absence",
+      "module" : "brq"
+    },
+    {
+      "code": "BTR",
+      "name": "Business Trip",
+      "module" : "brq"
+    },
+    {
+      "code": "BTRC",
+      "name": "Business Trip Car",
+      "module" : "brq"
+    },
+    {
+      "code": "DAR",
+      "name": "Data Access",
+      "module" : "brq"
+    },
+    {
+      "code": "EMP",
+      "name": "Employment",
+      "module" : "brq"
+    },
+    {
+      "code": "EMPC",
+      "name": "Employment Change",
+      "module" : "brq"
+    },
+    {
+      "code": "ETR",
+      "name": "Employment Termination",
+      "module" : "brq"
+    },
+    {
+      "code": "LE",
+      "name": "Leave",
+      "module" : "brq"
+    },
+    {
+      "code": "PUR",
+      "name": "Purchase",
+      "module" : "brq"
+    },
+    {
+      "code": "UR",
+      "name": "User Rights",
+      "module" : "brq"
+    },
+    {
+      "code": "CUR",
+      "name": "Currency Enum",
+      "module" : "common"
+    },
+    {
+      "code": "NOTP",
+      "name": "Note Type",
+      "module" : "common"
+    },
+    {
+      "code": "CMT",
+      "name": "Comment",
+      "module" : "doc"
+    },
+    {
+      "code": "DEP",
+      "name": "Department",
+      "module" : "doc"
+    },
+    {
+      "code": "DIV",
+      "name": "Division",
+      "module" : "doc"
+    },
+    {
+      "code": "ADT",
+      "name": "Audit",
+      "module" : "iso"
+    },
+    {
+      "code": "AS",
+      "name": "Audited Standards",
+      "module" : "iso"
+    },
+    {
+      "code": "AT",
+      "name": "Audit Type",
+      "module" : "iso"
+    },
+    {
+      "code": "DOCT",
+      "name": "Document Type",
+      "module" : "iso"
+    },
+    {
+      "code": "EDU",
+      "name": "Education",
+      "module" : "iso"
+    },
+    {
+      "code": "EFI",
+      "name": "Efficiency Inspection",
+      "module" : "iso"
+    },
+    {
+      "code": "EP",
+      "name": "Education Program",
+      "module" : "iso"
+    },
+    {
+      "code": "EP",
+      "name": "Importance",
+      "module" : "iso"
+    },
+    {
+      "code": "EP",
+      "name": "Incident Category",
+      "module" : "iso"
+    },
+    {
+      "code": "FIND",
+      "name": "Finding",
+      "module" : "iso"
+    },
+    {
+      "code": "INC",
+      "name": "Incident",
+      "module" : "iso"
+    },
+    {
+      "code": "ISMDOC",
+      "name": "Ism Document",
+      "module" : "iso"
+    },
+    {
+      "code": "OANA",
+      "name": "Opportunity Analysis",
+      "module" : "iso"
+    },
+    {
+      "code": "PN",
+      "name": "Program Name",
+      "module" : "iso"
+    },
+    {
+      "code": "PRO",
+      "name": "Process",
+      "module" : "iso"
+    },
+    {
+      "code": "RACT",
+      "name": "Resulting Action",
+      "module" : "iso"
+    },
+    {
+      "code": "RANA",
+      "name": "Risk Analysis",
+      "module" : "iso"
+    },
+    {
+      "code": "RMP",
+      "name": "Opportunity Management Plan",
+      "module" : "iso"
+    },
+    {
+      "code": "RMP",
+      "name": "Risk Management Plan",
+      "module" : "iso"
+    },
+    {
+      "code": "SINC",
+      "name": "Suspected Incident",
+      "module" : "iso"
+    },
+    {
+      "code": "TOI",
+      "name": "Type Of Incident",
+      "module" : "iso"
+    },
+    {
+      "code": "COM",
+      "name": "Company",
+      "module" : "pm"
+    },
+    {
+      "code": "INVA",
+      "name": "Investment Action",
+      "module" : "pm"
+    },
+    {
+      "code": "ISU",
+      "name": "Issue",
+      "module" : "pm"
+    },
+    {
+      "code": "MIL",
+      "name": "Milestone",
+      "module" : "pm"
+    },
+    {
+      "code": "PRJ",
+      "name": "Project",
+      "module" : "pm"
+    },
+    {
+      "code": "PRJPART",
+      "name": "Project Parts",
+      "module" : "pm"
+    },
+    {
+      "code": "PRJR",
+      "name": "Project Priority",
+      "module" : "pm"
+    },
+    {
+      "code": "SBUG",
+      "name": "Sla Bug",
+      "module" : "pm"
+    },
+    {
+      "code": "SCHR",
+      "name": "Sla Chr",
+      "module" : "pm"
+    },
+    {
+      "code": "SERT",
+      "name": "Service Type",
+      "module" : "pm"
+    },
+    {
+      "code": "SSUP",
+      "name": "Sla Support",
+      "module" : "pm"
+    },
+    {
+      "code": "TSK",
+      "name": "Task",
+      "module" : "pm"
+    },
+    {
+      "code": "WIT",
+      "name": "Work Item",
+      "module" : "pm"
+    },
+    {
+      "code": "CMT",
+      "name": "Communication",
+      "module" : "sla"
+    },
+    {
+      "code": "CONTRACT",
+      "name": "Contract",
+      "module" : "sla"
+    },
+    {
+      "code": "LIMI",
+      "name": "Limit",
+      "module" : "sla"
+    },
+    {
+      "code": "UPD",
+      "name": "Update",
+      "module" : "sla"
+    }
+  ]
+}

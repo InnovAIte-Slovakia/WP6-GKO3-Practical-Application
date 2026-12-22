@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: "gko"
+  cloud:
+    kubernetes:
+      config:
+        enabled: false
+      enabled: false

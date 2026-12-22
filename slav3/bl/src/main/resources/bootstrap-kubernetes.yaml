@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: "sla3"
+  cloud:
+    kubernetes:
+      enabled: true
+      secrets:
+        enabled: true
+      config:
+        enabled: true

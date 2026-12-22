@@ -1,0 +1,7 @@
+@startuml
+hide circle
+notificationFields : //**code**// : String [512]
+notificationFields : field : String [512]
+notificationFields : **name** : String [512]
+notificationFields : classType : String [512]
+@enduml

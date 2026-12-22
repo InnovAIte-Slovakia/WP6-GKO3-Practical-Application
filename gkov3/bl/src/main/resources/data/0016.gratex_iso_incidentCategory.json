@@ -1,0 +1,48 @@
+{
+  "service": "incidentCategoryService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "PHY",
+      "name": "Physical security"
+    },
+    {
+      "code": "PER",
+      "name": "Personal security"
+    },
+    {
+      "code": "TEC",
+      "name": "Technological security"
+    },
+    {
+      "code": "ENV",
+      "name": "Environmental security"
+    },
+    {
+      "code": "INF",
+      "name": "Information security"
+    },
+    {
+      "code": "ORG",
+      "name": "Organizational security"
+    },
+    {
+      "code": "HSE",
+      "name": "Health and Safety"
+    },
+    {
+      "code": "COM",
+      "name": "Compliance / Legal"
+    },
+    {
+      "code": "BUS",
+      "name": "Business continuity"
+    },
+    {
+      "code": "OTH",
+      "name": "Other"
+    }
+  ]
+}

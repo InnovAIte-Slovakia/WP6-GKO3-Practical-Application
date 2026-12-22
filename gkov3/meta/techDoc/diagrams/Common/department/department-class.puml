@@ -1,0 +1,13 @@
+@startuml
+hide circle
+department : division : String<Ref<division>> [512]
+department::division --> division::code
+department : _migrationFiltered : json
+department : **code** : String [512]
+department : _migration : json
+department : **name** : String [512]
+department : approvers : Array<String<Ref<gkoUserInfo>>>
+department::approvers --> gkoUserInfo::code
+department : disabled : Boolean
+department : _migrationSla : json
+@enduml

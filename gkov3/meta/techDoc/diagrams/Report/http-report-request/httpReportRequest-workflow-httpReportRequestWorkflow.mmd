@@ -1,0 +1,14 @@
+stateDiagram-v2
+state gateway_start <<choice>>
+[*] --> gateway_start: start
+gateway_start --> queued: followUpSent | followUpSent | validateParams | immediateRun | copyFollowUp
+gateway_start --> queued: followUpNotSent
+state gateway_inProgress_process <<choice>>
+inProgress --> gateway_inProgress_process: process
+gateway_inProgress_process --> processed: altSuccess | processReport
+gateway_inProgress_process --> failed: altFailure
+state gateway_queued_process <<choice>>
+queued --> gateway_queued_process: process
+gateway_queued_process --> processed: altSuccess | processReport
+gateway_queued_process --> failed: altFailure
+queued --> inProgress: toInProgress

@@ -1,0 +1,24 @@
+{
+  "service": "resultingActionTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "corrective",
+      "name": "Corrective"
+    },
+    {
+      "code": "incidentResponse",
+      "name": "Incident response"
+    },
+    {
+      "code": "innovative",
+      "name": "Innovative"
+    },
+    {
+      "code": "preventive",
+      "name": "Preventive"
+    }
+  ]
+}

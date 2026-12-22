@@ -1,0 +1,14 @@
+@startuml
+hide circle
+currencyEnum : _migrationFiltered : json
+currencyEnum : //**code**// : String [512]
+currencyEnum : decimalPoint : String [512]
+currencyEnum : sign : String [512]
+currencyEnum : scale : Int
+currencyEnum : _migrationSla : json
+currencyEnum : isDefault : Boolean
+currencyEnum : _migration : json
+currencyEnum : **name** : String [512]
+currencyEnum : disabled : Boolean
+currencyEnum : signPosition : String [512]
+@enduml

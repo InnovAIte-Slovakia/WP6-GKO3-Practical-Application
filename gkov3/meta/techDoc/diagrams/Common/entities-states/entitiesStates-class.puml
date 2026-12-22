@@ -1,0 +1,6 @@
+@startuml
+hide circle
+entitiesStates : //**code**// : String [512]
+entitiesStates : entities : Array<string>
+entitiesStates : **name** : String [512]
+@enduml

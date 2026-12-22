@@ -1,0 +1,9 @@
+@startuml
+hide circle
+opportunityStrategy : _migrationFiltered : json
+opportunityStrategy : //**code**// : String [512]
+opportunityStrategy : _migration : json
+opportunityStrategy : **name** : String [512]
+opportunityStrategy : disabled : Boolean
+opportunityStrategy : _migrationSla : json
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+hide circle
+expertCategory : _migrationFiltered : json
+expertCategory : //**code**// : String [512]
+expertCategory : _migration : json
+expertCategory : **name** : String [512]
+expertCategory : disabled : Boolean
+expertCategory : _migrationSla : json
+@enduml

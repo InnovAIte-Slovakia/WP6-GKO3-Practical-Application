@@ -1,0 +1,1 @@
+SELECT public.delete_from_all_public_tables(ARRAY['security.user']);

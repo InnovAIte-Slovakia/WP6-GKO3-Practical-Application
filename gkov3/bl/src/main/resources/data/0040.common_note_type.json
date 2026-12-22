@@ -1,0 +1,410 @@
+{
+  "service": "noteTypeService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "commit",
+      "name": "Git commit",
+      "colorId": "brown",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "acceptationProtocol",
+      "name": "Acceptation Protocol",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "acceptationProtocolRejection",
+      "name": "Acceptation Protocol Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "additionalInfo",
+      "name": "Additional Info",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "appraisal",
+      "name": "Appraisal",
+      "colorId": "violet",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "appraisalDraft",
+      "name": "Appraisal Draft",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "appraisalReturn",
+      "name": "Appraisal Return",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "assignerChange",
+      "name": "Assigner change",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "cancelAcceptation",
+      "name": "Cancel Acceptation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "cancelRejection",
+      "name": "Cancel Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "cancelRequest",
+      "name": "Cancel Request",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "certificate",
+      "name": "Certificate",
+      "colorId": "brown",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "comment",
+      "name": "Comment",
+      "colorId": "cyan",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "cooperation",
+      "name": "Cooperation",
+      "colorId": "green",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "customerCommunication",
+      "name": "Customer Communication",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "description",
+      "name": "Description",
+      "colorId": "blue",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "descriptionHistory",
+      "name": "Description history",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "freezeAcceptation",
+      "name": "Freeze Acceptation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "freezeRejection",
+      "name": "Freeze Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "freezeRequest",
+      "name": "Freeze Request",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "impactOfNonImplementation",
+      "name": "Impact Of Non-implementation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "invoice",
+      "name": "Invoice",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "migration",
+      "name": "Migration",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "pboNote",
+      "name": "PBO note",
+      "colorId": "green",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "privateAttachments",
+      "name": "Private Attachments",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "projectSpecification",
+      "name": "Project Specification",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposal",
+      "name": "Proposal",
+      "colorId": "magenta",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposalAcceptation",
+      "name": "Proposal Acceptation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposalAcceptationBySupervisor",
+      "name": "Proposal Acceptation By Supervisor",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposalDraft",
+      "name": "Proposal Draft",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposalRejection",
+      "name": "Proposal Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "proposalReturn",
+      "name": "Proposal Return",
+      "colorId": "crimson",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "publicAttachments",
+      "name": "Public Attachments",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "reasonToCancel",
+      "name": "Reason To Cancel",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "reasonToReturn",
+      "name": "Reason to return back",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "reasonToWait",
+      "name": "Reason to wait",
+      "colorId": "orange",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "rejection",
+      "name": "Rejection",
+      "colorId": "red",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "report",
+      "name": "Report",
+      "colorId": "violet",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "requestForCooperation",
+      "name": "Request For Cooperation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "requestForSupplementation",
+      "name": "Request For Supplementation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "reviewedAppraisal",
+      "name": "Reviewed Appraisal",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "reviewedProposal",
+      "name": "Reviewed Proposal",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "schedule",
+      "name": "Schedule",
+      "colorId": "teal",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "sentRecAttachments",
+      "name": "Sent/Received Attachments",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "serviceAcceptation",
+      "name": "Service Acceptation",
+      "colorId": "teal",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "serviceRejection",
+      "name": "Service Rejection",
+      "colorId": "orange",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "shortDescription",
+      "name": "Short Description",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "solution",
+      "name": "Solution",
+      "colorId": "magenta",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "solutionHistory",
+      "name": "SolutionHistory",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "stepsToReproduce",
+      "name": "Steps To Reproduce",
+      "colorId": "brown",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "supplementation",
+      "name": "Supplementation",
+      "colorId": "gold",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "teamLeaderNote",
+      "name": "Team Leader note",
+      "colorId": "violet",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "testCase",
+      "name": "Test Case",
+      "colorId": "indigo",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "testCaseHistory",
+      "name": "Test Case History",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "unfreezeAcceptation",
+      "name": "Unfreeze Acceptation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "unfreezeRejection",
+      "name": "Unfreeze Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "unfreezeRequest",
+      "name": "Unfreeze Request",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "update",
+      "name": "Update",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "updateAcceptation",
+      "name": "Update Acceptation",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "updateRejection",
+      "name": "Update Rejection",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "userNote",
+      "name": "User note",
+      "colorId": "cyan",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "workTime",
+      "name": "Work Time",
+      "colorId": "green",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "changes",
+      "name": "Changes",
+      "colorId": "brown",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "revisedDescription",
+      "name": "Revised Description",
+      "colorId": "indigo",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "revisedDescriptionHistory",
+      "name": "Revised Description History",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "stepsToReproduceHistory",
+      "name": "Steps To Reproduce History",
+      "colorId": "gray",
+      "colorPalette": "noteType"
+    },
+    {
+      "code": "salesReturn",
+      "name": "Sales Returned",
+      "colorId": "brown",
+      "colorPalette": "noteType"
+    }
+  ]
+}

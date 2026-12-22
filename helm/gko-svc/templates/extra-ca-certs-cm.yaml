@@ -1,0 +1,11 @@
+{{- if .Values.extraCaCerts }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: extra-ca-certs-bundle
+  labels:
+    {{- include "gko-svc.labels" . | nindent 4 }}
+data:
+  extra-ca-certs-bundle.pem: |-
+{{ .Values.extraCaCerts | indent 4 }}
+{{- end }}

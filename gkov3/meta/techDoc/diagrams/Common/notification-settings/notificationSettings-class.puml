@@ -1,0 +1,6 @@
+@startuml
+hide circle
+notificationSettings : fixedCode() : initRule 
+notificationSettings : //**code**// : String [512]
+notificationSettings : **deliveryMode** : String [512]
+@enduml

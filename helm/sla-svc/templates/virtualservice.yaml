@@ -1,0 +1,32 @@
+{{- if .Values.istio.enabled -}}
+{{- $fullname := include "sla-svc.fullname" . -}}
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: {{ $fullname }}
+  namespace: {{ $.Values.namespace | default $.Release.Namespace }}
+  labels:
+    {{- include "sla-svc.labels" . | nindent 4 }}
+spec:
+  hosts:
+    - {{ $.Values.istio.hostname }}
+  gateways:
+    - {{ $.Values.istio.gateway }}
+  http:
+    {{- range .Values.istio.extraRoutes }}
+    # {{ .name }} — path route served on the same hostname before the catch-all
+    - match:
+        - uri:
+            prefix: {{ .uriPrefix }}
+      route:
+        - destination:
+            host: {{ .host }}
+            port:
+              number: {{ .port }}
+    {{- end }}
+    - route:
+      - destination:
+          host: {{ $fullname }}
+          port:
+            number: {{ .Values.service.port }}
+{{- end }}

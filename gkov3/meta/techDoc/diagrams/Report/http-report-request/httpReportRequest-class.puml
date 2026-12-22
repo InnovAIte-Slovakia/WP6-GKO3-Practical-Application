@@ -1,0 +1,58 @@
+@startuml
+hide circle
+httpReportRequest : initEntity() : initRule 
+httpReportRequest : reportProgress() : readRule 
+httpReportRequest : cleanupFiles() : deleteRule 
+httpReportRequest : server : String [512]
+httpReportRequest : //**code**// : String [512]
+httpReportRequest : //workflow// : workflow
+httpReportRequest "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+httpReportRequest : **categorization** : categorization
+httpReportRequest "0" *-- "1" categorization
+hide circle
+categorization : **report** : String<Ref<>> [512]
+categorization::report --> ::code
+categorization : categories : Array<String<Ref<httpReportCategory>>>
+categorization::categories --> httpReportCategory::code
+httpReportRequest : reportRequestParameters : Object
+httpReportRequest : displayRequestParameters : Object
+httpReportRequest : reportOutput : reportOutput
+httpReportRequest "0" *-- "1" reportOutput
+hide circle
+reportOutput : **fileName** : String [512]
+reportOutput : **dms** : dms
+reportOutput "0" *-- "1" dms
+hide circle
+dms : **dmsId** : String [512]
+dms : //**fileName**// : String [100]
+dms : renameFileName : String [100]
+dms : //fileSize// : Long
+dms : //created// : created
+dms "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+dms : //thumbnailContentType// : String [512]
+dms : //**contentType**// : String [512]
+dms : //**dmsUrl**// : String [512]
+httpReportRequest : dates : dates
+httpReportRequest "0" *-- "1" dates
+hide circle
+dates : processingStart : Datetime
+dates : processedOn : Datetime
+dates : processingFinish : Datetime
+dates : processingDuration : Duration
+httpReportRequest : requestName : String [512]
+httpReportRequest : followUp : followUp
+httpReportRequest "0" *-- "1" followUp
+hide circle
+followUp : reportRequestParameters : Object
+followUp : displayRequestParameters : Object
+httpReportRequest : //progress// : Long
+@enduml

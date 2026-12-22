@@ -1,0 +1,12 @@
+@startuml
+hide circle
+projectTag : Generate Id() : initRule 
+projectTag : _migrationFiltered : json
+projectTag : //**code**// : String [512]
+projectTag : _migration : json
+projectTag : **name** : String [512]
+projectTag : **project** : String<Ref<project>> [512]
+projectTag::project --> project::code
+projectTag : disabled : Boolean
+projectTag : _migrationSla : json
+@enduml

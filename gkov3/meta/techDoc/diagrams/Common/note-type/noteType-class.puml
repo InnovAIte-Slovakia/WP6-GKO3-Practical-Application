@@ -1,0 +1,16 @@
+@startuml
+hide circle
+noteType : lookupColorCode() : readRule 
+noteType : internal : Boolean
+noteType : //**code**// : String [512]
+noteType : _migrationFiltered : json
+noteType : colorId : String [512]
+noteType : _migrationSla : json
+noteType : restricted : Boolean
+noteType : **name** : String [512]
+noteType : _migration : json
+noteType : colorCode : String<Ref<colorPalette>> [512]
+noteType::colorCode --> colorPalette::code
+noteType : disabled : Boolean
+noteType : colorPalette : String [512]
+@enduml

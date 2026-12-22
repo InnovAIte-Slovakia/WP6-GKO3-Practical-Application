@@ -1,0 +1,17 @@
+@startuml
+hide circle
+riskAsset : owner : String<Ref<gkoUserInfo>> [512]
+riskAsset::owner --> gkoUserInfo::code
+riskAsset : _migrationFiltered : json
+riskAsset : //**code**// : String [512]
+riskAsset : criticality : String<Ref<riskAssetCriticality>> [512]
+riskAsset::criticality --> riskAssetCriticality::code
+riskAsset : description : String [512]
+riskAsset : _migrationSla : json
+riskAsset : _migration : json
+riskAsset : **name** : String [512]
+riskAsset : disabled : Boolean
+riskAsset : asset : Array<string>
+riskAsset : category : String<Ref<riskAssetCategory>> [512]
+riskAsset::category --> riskAssetCategory::code
+@enduml

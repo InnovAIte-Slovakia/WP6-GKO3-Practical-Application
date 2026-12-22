@@ -1,0 +1,9 @@
+@startuml
+hide circle
+controllingCategory : _migrationFiltered : json
+controllingCategory : //**code**// : String [512]
+controllingCategory : _migration : json
+controllingCategory : **name** : String [512]
+controllingCategory : disabled : Boolean
+controllingCategory : _migrationSla : json
+@enduml

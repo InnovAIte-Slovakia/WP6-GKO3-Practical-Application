@@ -1,0 +1,14 @@
+@startuml
+hide circle
+opportunityScore : riskProbability : String<Ref<riskProbabilityScore>> [512]
+opportunityScore::riskProbability --> riskProbabilityScore::code
+opportunityScore : _migrationFiltered : json
+opportunityScore : //**code**// : String [512]
+opportunityScore : opportunityImpact : String<Ref<opportunityImpactScore>> [512]
+opportunityScore::opportunityImpact --> opportunityImpactScore::code
+opportunityScore : _migrationSla : json
+opportunityScore : _migration : json
+opportunityScore : **name** : String [512]
+opportunityScore : disabled : Boolean
+opportunityScore : value : Int
+@enduml

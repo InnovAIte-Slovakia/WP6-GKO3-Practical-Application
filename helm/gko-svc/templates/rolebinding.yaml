@@ -1,0 +1,13 @@
+kind: RoleBinding
+apiVersion: rbac.authorization.k8s.io/v1
+metadata:
+  name: {{ include "gko-svc.fullname" . }}
+  labels:
+      {{- include "gko-svc.labels" . | nindent 4 }}
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "gko-svc.serviceAccountName" . }}
+roleRef:
+  kind: Role
+  name: {{ include "gko-svc.fullname" . }}
+  apiGroup: "rbac.authorization.k8s.io"

@@ -1,0 +1,68 @@
+{
+  "service": "divisionService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "SS",
+      "name": "System Services",
+      "disabled": true
+    },
+    {
+      "code": "FIN",
+      "name": "Finance",
+      "disabled": false
+    },
+    {
+      "code": "SBD",
+      "name": "Business Development",
+      "disabled": false
+    },
+    {
+      "code": "AU_DIVISION",
+      "name": "AU DIVISION",
+      "disabled": true
+    },
+    {
+      "code": "SLS",
+      "name": "Sales",
+      "disabled": false
+    },
+    {
+      "code": "IS_ITSG",
+      "name": "Infrastructure Services ITSG",
+      "disabled": false
+    },
+    {
+      "code": "IC",
+      "name": "Insurance & Consulting",
+      "disabled": false
+    },
+    {
+      "code": "IS_SLA",
+      "name": "Infrastructure Services SLA",
+      "disabled": false
+    },
+    {
+      "code": "SOFTWARE",
+      "name": "Software Support",
+      "disabled": true
+    },
+    {
+      "code": "INFRA",
+      "name": "Infrastructure Support",
+      "disabled": true
+    },
+    {
+      "code": "SD",
+      "name": "Sofware Development",
+      "disabled": false
+    },
+    {
+      "code": "IS",
+      "name": "Infrastructure Services",
+      "disabled": true
+    }
+  ]
+}

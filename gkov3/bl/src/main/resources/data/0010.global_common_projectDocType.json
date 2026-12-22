@@ -1,0 +1,28 @@
+{
+  "service": "projectDocTypeService",
+  "flags": {
+    "force": false
+  },
+  "data":   [
+    {
+      "code" : "task",
+      "name" : "Task description"
+    },
+    {
+      "code" : "sdp",
+      "name" : "SDP Proposal"
+    },
+    {
+      "code" : "screenshot",
+      "name" : "Screenshot"
+    },
+    {
+      "code" : "errorReport",
+      "name" : "Error Report"
+    },
+    {
+      "code" : "stackTrace",
+      "name" : "Stack Trace"
+    }
+  ]
+}

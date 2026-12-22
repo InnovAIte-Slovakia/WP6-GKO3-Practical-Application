@@ -1,0 +1,187 @@
+{
+  "service": "opportunityScoreService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "OS001",
+      "name": "20 Medium",
+      "riskProbability": "veryHigh",
+      "opportunityImpact": "negligible",
+      "value": "20"
+    },
+    {
+      "code": "OS002",
+      "name": "40 Medium",
+      "riskProbability": "veryHigh",
+      "opportunityImpact": "minor",
+      "value": "40"
+    },
+    {
+      "code": "OS003",
+      "name": "60 High",
+      "riskProbability": "veryHigh",
+      "opportunityImpact": "medium",
+      "value": "60"
+    },
+    {
+      "code": "OS004",
+      "name": "80 Very high",
+      "riskProbability": "veryHigh",
+      "opportunityImpact": "major",
+      "value": "80"
+    },
+    {
+      "code": "OS005",
+      "name": "100 Very high",
+      "riskProbability": "veryHigh",
+      "opportunityImpact": "exceptional",
+      "value": "100"
+    },
+
+    {
+      "code": "OS006",
+      "name": "16 Low",
+      "riskProbability": "high",
+      "opportunityImpact": "negligible",
+      "value": "16"
+    },
+    {
+      "code": "OS007",
+      "name": "32 Medium",
+      "riskProbability": "high",
+      "opportunityImpact": "minor",
+      "value": "32"
+    },
+    {
+      "code": "OS008",
+      "name": "48 High",
+      "riskProbability": "high",
+      "opportunityImpact": "medium",
+      "value": "48"
+    },
+    {
+      "code": "OS009",
+      "name": "64 High",
+      "riskProbability": "high",
+      "opportunityImpact": "major",
+      "value": "64"
+    },
+    {
+      "code": "OS010",
+      "name": "80 Very high",
+      "riskProbability": "high",
+      "opportunityImpact": "exceptional",
+      "value": "80"
+    },
+
+    {
+      "code": "OS011",
+      "name": "12 Low",
+      "riskProbability": "medium",
+      "opportunityImpact": "negligible",
+      "value": "12"
+    },
+    {
+      "code": "OS012",
+      "name": "24 Medium",
+      "riskProbability": "medium",
+      "opportunityImpact": "minor",
+      "value": "24"
+    },
+    {
+      "code": "OS013",
+      "name": "36 Medium",
+      "riskProbability": "medium",
+      "opportunityImpact": "medium",
+      "value": "36"
+    },
+    {
+      "code": "OS014",
+      "name": "48 High",
+      "riskProbability": "medium",
+      "opportunityImpact": "major",
+      "value": "48"
+    },
+    {
+      "code": "OS015",
+      "name": "60 High",
+      "riskProbability": "medium",
+      "opportunityImpact": "exceptional",
+      "value": "60"
+    },
+
+    {
+      "code": "OS016",
+      "name": "8 Very low",
+      "riskProbability": "low",
+      "opportunityImpact": "negligible",
+      "value": "8"
+    },
+    {
+      "code": "OS017",
+      "name": "16 Low",
+      "riskProbability": "low",
+      "opportunityImpact": "minor",
+      "value": "16"
+    },
+    {
+      "code": "OS018",
+      "name": "24 Medium",
+      "riskProbability": "low",
+      "opportunityImpact": "medium",
+      "value": "24"
+    },
+    {
+      "code": "OS019",
+      "name": "32 Medium",
+      "riskProbability": "low",
+      "opportunityImpact": "major",
+      "value": "32"
+    },
+    {
+      "code": "OS020",
+      "name": "40 Medium",
+      "riskProbability": "low",
+      "opportunityImpact": "exceptional",
+      "value": "40"
+    },
+
+    {
+      "code": "OS021",
+      "name": "4 Very low",
+      "riskProbability": "veryLow",
+      "opportunityImpact": "negligible",
+      "value": "4"
+    },
+    {
+      "code": "OS022",
+      "name": "8 Very low",
+      "riskProbability": "veryLow",
+      "opportunityImpact": "minor",
+      "value": "8"
+    },
+    {
+      "code": "OS023",
+      "name": "12 Low",
+      "riskProbability": "veryLow",
+      "opportunityImpact": "medium",
+      "value": "12"
+    },
+    {
+      "code": "OS024",
+      "name": "16 Low",
+      "riskProbability": "veryLow",
+      "opportunityImpact": "major",
+      "value": "16"
+    },
+    {
+      "code": "OS025",
+      "name": "20 Medium",
+      "riskProbability": "veryLow",
+      "opportunityImpact": "exceptional",
+      "value": "20"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+@startuml
+hide circle
+projectPriority : Generate Id() : initRule 
+projectPriority : _migrationFiltered : json
+projectPriority : //**code**// : String [512]
+projectPriority : **taskPriority** : String<Ref<taskPriority>> [512]
+projectPriority::taskPriority --> taskPriority::code
+projectPriority : **project** : String<Ref<project>> [512]
+projectPriority::project --> project::code
+projectPriority : _migrationSla : json
+projectPriority : **customerPriority** : String [512]
+projectPriority : sortValue : String [512]
+projectPriority : isDefault : Boolean
+projectPriority : _migration : json
+projectPriority : **name** : String [512]
+projectPriority : disabled : Boolean
+@enduml

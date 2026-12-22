@@ -1,0 +1,9 @@
+@startuml
+hide circle
+incidentCategory : _migrationFiltered : json
+incidentCategory : //**code**// : String [512]
+incidentCategory : _migration : json
+incidentCategory : **name** : String [512]
+incidentCategory : disabled : Boolean
+incidentCategory : _migrationSla : json
+@enduml

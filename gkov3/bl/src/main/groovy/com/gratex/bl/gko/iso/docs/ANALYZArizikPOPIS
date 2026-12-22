@@ -1,0 +1,5 @@
+RANA - Analyza rizik
+po kliknuti na tlacidlo NEW RISK ANALYSIS sa mi zobrazi grid s katalogom rizik obsahujuci udaje a previazania z RiskModel.groovy. Uvidim rizika a k nim prisluchajucich ownerov, threats, assets, vulnerabilities, impacts a measures. Kliknutím na kod tychto atributov sa mi zobrazi ich detail.
+Vyplnim PROBABILITY (0,2, 0,4, 0,6, 0,8 a 1) a IMPACT SCORE (20, 40, 60, 80, 100), vynasobenim tychto dvoch hodnot sa mi vypocita RISK SCORE. NA zaklade vysky risk score vyberiem  STRATEGY.
+
+po kliknuti na tlacidlo CREATE sa vyplnena Analyza rizik ulozi a zaroven vznikne RMP/REP Risk managemnet plan, ktory bude obsahovat vsetky risky s RISK SCORE 20 a viac.

@@ -1,0 +1,173 @@
+{
+    "entityModel": {
+        "javaRootClass": "com.gratex.bl.events.entity.EventEntity",
+        "generateJavaClass": false,
+        "beanPath": "com.gratex.bl.events.model.EventModel",
+        "json": false,
+        "type": "object",
+        "properties": {
+            "runAs": {
+                "name": "Run as user",
+                "description": "Run in context of specific user",
+                "type": "string"
+            },
+            "eventId": {
+                "itemId": true,
+                "generated": true,
+                "name": "Event generated id",
+                "description": "Event id generated automatically by framework.",
+                "entityId": true,
+                "type": "objectId",
+                "required": true
+            },
+            "server": {
+                "name": "Server",
+                "description": "Specific identification of server that will process event, used for debugging events",
+                "type": "string"
+            },
+            "lastErrorStack": {
+                "internal": true,
+                "name": "Last error stack trace",
+                "description": "Error stack trace from the last retry",
+                "type": "string",
+                "maxLength": 32768
+            },
+            "retryCount": {
+                "name": "Retry count",
+                "description": "Count how many times event was already executed with error",
+                "type": "int",
+                "required": true
+            },
+            "entityId": {
+                "internal": true,
+                "name": "Parent entity id",
+                "description": "Parent entity id - foreign key.",
+                "index": [
+                    {
+                        "name": "entityId"
+                    }
+                ],
+                "type": "string",
+                "calculated": true,
+                "parentId": true
+            },
+            "maxRetryCount": {
+                "name": "Max retry count",
+                "description": "Max number of event execution retries before event is blocked",
+                "type": "int",
+                "required": true
+            },
+            "priority": {
+                "name": "Event priority",
+                "description": "Event priority, highest priority is processed as the first",
+                "type": "int",
+                "required": true
+            },
+            "repository": {
+                "name": "Repository",
+                "description": "Identification of repository bean",
+                "type": "string"
+            },
+            "nextRetryTime": {
+                "name": "Next planned retry time, initial value is executionTime",
+                "type": "datetime",
+                "required": true
+            },
+            "transactionId": {
+                "internal": true,
+                "name": "Transaction id",
+                "description": "Transaction id of the last retry",
+                "type": "objectId",
+                "required": true
+            },
+            "nextRetryDelay": {
+                "name": "Delay time when next retry will be planner. This time is increased with number of retries",
+                "type": "duration",
+                "required": true
+            },
+            "executionTime": {
+                "name": "Execution time",
+                "description": "The original time when event is to be executed",
+                "type": "datetime",
+                "required": true
+            },
+            "blocked": {
+                "name": "Blocked",
+                "description": "Event is blocked when set to true",
+                "type": "boolean"
+            },
+            "spanContext": {
+                "name": "Span context",
+                "description": "Observability span context containing free attributes",
+                "additionalProperties": true,
+                "type": "object"
+            },
+            "disabled": {
+                "name": "Disabled",
+                "description": "Event is disabled when set to true",
+                "type": "boolean"
+            },
+            "beanName": {
+                "name": "Bean name/id",
+                "description": "Identification of handler bean",
+                "type": "string",
+                "required": true
+            },
+            "parameters": {
+                "name": "Parameters",
+                "description": "Free event parameters, can contain complex json structures",
+                "additionalProperties": true,
+                "type": "object"
+            },
+            "errors": {
+                "internal": true,
+                "name": "Entity events",
+                "description": "Events registered on entity.",
+                "type": "array",
+                "items": {
+                    "name": "Event errors",
+                    "description": "Array of errors from last (max 10) retries",
+                    "type": "object",
+                    "properties": {
+                        "traceId": {
+                            "type": "string"
+                        },
+                        "spanId": {
+                            "type": "string"
+                        },
+                        "payload": {
+                            "name": "Error payload",
+                            "description": "Error payload",
+                            "type": "string"
+                        },
+                        "created": {
+                            "name": "Error entry date created",
+                            "description": "Date time when error was created",
+                            "type": "datetime",
+                            "required": true
+                        },
+                        "message": {
+                            "name": "Error message",
+                            "description": "Error message",
+                            "type": "string",
+                            "required": true
+                        },
+                        "transactionId": {
+                            "itemId": true,
+                            "name": "Transaction id",
+                            "description": "Transaction id where error was created",
+                            "type": "objectId",
+                            "required": true
+                        }
+                    }
+                }
+            }
+        },
+        "subCollection": {
+            "name": "sql.event",
+            "global": true,
+            "lazyLoad": true
+        }
+    },
+    "collection": "sql.event"
+}

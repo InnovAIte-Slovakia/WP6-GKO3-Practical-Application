@@ -1,0 +1,38 @@
+# Generated/modified by AI opencode, used model google/gemini-4-neon
+#
+# The image only needs the prebuilt bootJar
+# (gkov3/bl/build/libs/gko-0.0.1-SNAPSHOT.jar or slav3/bl/build/libs/sla-0.0.1-SNAPSHOT.jar),
+# so keep the build context small.
+# NOTE: do not exclude gkov3/bl/build/libs or slav3/bl/build/libs (the jars live there).
+
+.git
+.gitignore
+.gitlab-ci.yml
+.gradle
+.sonar
+.kilo
+.idea
+.vscode
+docs
+plans
+site
+node_modules
+shared
+slav3/meta
+slav3/test
+slav3/bl/build/classes
+slav3/bl/build/generated
+slav3/bl/build/resources
+slav3/bl/build/tmp
+slav3/bl/build/reports
+slav3/bl/build/test-results
+slav3/bl/build/distributions
+gkov3/meta
+gkov3/bl/build/classes
+gkov3/bl/build/generated
+gkov3/bl/build/resources
+gkov3/bl/build/tmp
+gkov3/bl/build/reports
+gkov3/bl/build/test-results
+gkov3/bl/build/distributions
+*.log

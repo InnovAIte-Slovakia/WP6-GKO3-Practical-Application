@@ -1,0 +1,12 @@
+@startuml
+hide circle
+holidayCalendar : generateId() : initRule 
+holidayCalendar : **default** : Boolean
+holidayCalendar : _migrationFiltered : json
+holidayCalendar : //**code**// : String [512]
+holidayCalendar : **googleCalendarCodes** : Array<string>
+holidayCalendar : _migration : json
+holidayCalendar : **name** : String [512]
+holidayCalendar : disabled : Boolean
+holidayCalendar : _migrationSla : json
+@enduml

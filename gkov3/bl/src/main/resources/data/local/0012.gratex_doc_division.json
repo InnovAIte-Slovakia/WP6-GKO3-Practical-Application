@@ -1,0 +1,75 @@
+{
+  "service": "divisionService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "SS",
+      "name": "System Services",
+      "disabled": true
+    },
+    {
+      "code": "FIN",
+      "name": "Finance",
+      "disabled": false,
+      "approvers": ["fin-head", "fin-director", "fin-ppcghead"]
+    },
+    {
+      "code": "SBD",
+      "name": "Business Development",
+      "disabled": false,
+      "approvers": ["bdm-head", "sls-escmember"]
+    },
+    {
+      "code": "AU_DIVISION",
+      "name": "AU DIVISION",
+      "disabled": true
+    },
+    {
+      "code": "SLS",
+      "name": "Sales",
+      "disabled": false,
+      "approvers": ["sls-head", "sls-director"]
+    },
+    {
+      "code": "IS_ITSG",
+      "name": "Infrastructure Services ITSG",
+      "disabled": false,
+      "approvers": ["is-itsghead", "is-itsgdirector"]
+    },
+    {
+      "code": "IC",
+      "name": "Insurance & Consulting",
+      "disabled": false,
+      "approvers": ["ic-head"]
+    },
+    {
+      "code": "IS_SLA",
+      "name": "Infrastructure Services SLA",
+      "disabled": false,
+      "approvers": ["is-slahead", "is-sladirector"]
+    },
+    {
+      "code": "SOFTWARE",
+      "name": "Software Support",
+      "disabled": true
+    },
+    {
+      "code": "INFRA",
+      "name": "Infrastructure Support",
+      "disabled": true
+    },
+    {
+      "code": "SD",
+      "name": "Sofware Development",
+      "disabled": false,
+      "approvers": ["sd-head", "sd-director", "sd-sdghead"]
+    },
+    {
+      "code": "IS",
+      "name": "Infrastructure Services",
+      "disabled": true
+    }
+  ]
+}

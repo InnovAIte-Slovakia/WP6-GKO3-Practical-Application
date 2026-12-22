@@ -1,0 +1,15 @@
+@startuml
+hide circle
+taskPriority : lookupColorCode() : readRule 
+taskPriority : //**code**// : String [512]
+taskPriority : _migrationFiltered : json
+taskPriority : colorId : String [512]
+taskPriority : _migrationSla : json
+taskPriority : sortValue : String [512]
+taskPriority : **name** : String [512]
+taskPriority : _migration : json
+taskPriority : colorCode : String<Ref<colorPalette>> [512]
+taskPriority::colorCode --> colorPalette::code
+taskPriority : disabled : Boolean
+taskPriority : colorPalette : String [512]
+@enduml

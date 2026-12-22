@@ -1,0 +1,25 @@
+@startuml
+hide circle
+requestItem : requester : String<Ref<gkoUserInfo>> [512]
+requestItem::requester --> gkoUserInfo::code
+requestItem : //**code**// : String [512]
+requestItem : timeTo : Datetime
+requestItem : workflow : workflow
+requestItem "0" *-- "1" workflow
+hide circle
+workflow : **context** : String<Ref<allEntitiesStates>> [512]
+workflow::context --> allEntitiesStates::code
+workflow : **state** : String [512]
+workflow : **workflowId** : String [512]
+requestItem : dueDate : Date
+requestItem : approvers : Array<String<Ref<gkoUserInfo>>>
+requestItem::approvers --> gkoUserInfo::code
+requestItem : timeFrom : Datetime
+requestItem : //division// : String<Ref<division>> [512]
+requestItem::division --> division::code
+requestItem : name : String [512]
+requestItem : //department// : String<Ref<department>> [512]
+requestItem::department --> department::code
+requestItem : **classType** : String [512]
+requestItem : startDate : Date
+@enduml

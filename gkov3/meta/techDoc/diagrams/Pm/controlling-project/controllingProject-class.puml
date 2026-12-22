@@ -1,0 +1,19 @@
+@startuml
+hide circle
+controllingProject : Generate Id() : initRule 
+controllingProject : _migrationFiltered : json
+controllingProject : //**code**// : String [512]
+controllingProject : projects : Array<String<Ref<project>>>
+controllingProject::projects --> project::code
+controllingProject : projectParts : Array<projectPart>
+controllingProject "0" *-- "n" projectPart
+hide circle
+projectPart : part : String<Ref<projectParts>> [512]
+projectPart::part --> projectParts::code
+projectPart : project : String<Ref<project>> [512]
+projectPart::project --> project::code
+controllingProject : _migration : json
+controllingProject : **name** : String [512]
+controllingProject : disabled : Boolean
+controllingProject : _migrationSla : json
+@enduml

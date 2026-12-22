@@ -1,0 +1,9 @@
+@startuml
+hide circle
+opportunityImpactType : _migrationFiltered : json
+opportunityImpactType : //**code**// : String [512]
+opportunityImpactType : _migration : json
+opportunityImpactType : **name** : String [512]
+opportunityImpactType : disabled : Boolean
+opportunityImpactType : _migrationSla : json
+@enduml

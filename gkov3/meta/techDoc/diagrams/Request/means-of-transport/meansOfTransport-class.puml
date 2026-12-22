@@ -1,0 +1,9 @@
+@startuml
+hide circle
+meansOfTransport : _migrationFiltered : json
+meansOfTransport : //**code**// : String [512]
+meansOfTransport : _migration : json
+meansOfTransport : **name** : String [512]
+meansOfTransport : disabled : Boolean
+meansOfTransport : _migrationSla : json
+@enduml

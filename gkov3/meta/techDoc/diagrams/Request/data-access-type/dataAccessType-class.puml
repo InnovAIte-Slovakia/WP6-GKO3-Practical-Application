@@ -1,0 +1,9 @@
+@startuml
+hide circle
+dataAccessType : _migrationFiltered : json
+dataAccessType : //**code**// : String [512]
+dataAccessType : _migration : json
+dataAccessType : **name** : String [512]
+dataAccessType : disabled : Boolean
+dataAccessType : _migrationSla : json
+@enduml

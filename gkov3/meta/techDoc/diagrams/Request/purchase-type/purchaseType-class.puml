@@ -1,0 +1,9 @@
+@startuml
+hide circle
+purchaseType : _migrationFiltered : json
+purchaseType : //**code**// : String [512]
+purchaseType : _migration : json
+purchaseType : **name** : String [512]
+purchaseType : disabled : Boolean
+purchaseType : _migrationSla : json
+@enduml

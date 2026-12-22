@@ -1,0 +1,9 @@
+@startuml
+hide circle
+reasonToTermination : _migrationFiltered : json
+reasonToTermination : //**code**// : String [512]
+reasonToTermination : _migration : json
+reasonToTermination : **name** : String [512]
+reasonToTermination : disabled : Boolean
+reasonToTermination : _migrationSla : json
+@enduml

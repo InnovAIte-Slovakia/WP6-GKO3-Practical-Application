@@ -1,0 +1,12 @@
+{
+  "service": "absenceTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "CourseAttendance",
+      "name": "Course Attendance"
+    }
+  ]
+}

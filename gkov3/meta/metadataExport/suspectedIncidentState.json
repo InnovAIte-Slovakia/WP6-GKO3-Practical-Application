@@ -1,0 +1,1274 @@
+{
+    "controller": {
+        "baseUrl": "enum/suspected-incident-state",
+        "permissions": {
+            "read": [
+                "iso#read"
+            ]
+        },
+        "roles": {
+            "read": [
+                "ISO_TEAM"
+            ]
+        }
+    },
+    "entityModel": {
+        "updateInfo": true,
+        "init": {
+            "rules": {
+                "generateId": {
+                    "name": "generateId",
+                    "implementedInClass": "com.gratex.bl.gko.iso.SuspectedIncidentModel"
+                }
+            }
+        },
+        "read": {
+            "rules": {
+                "resolveFields": {
+                    "name": "resolveFields",
+                    "implementedInClass": "com.gratex.bl.gko.iso.IsoDocumentInterface"
+                }
+            }
+        },
+        "beanPath": "com.gratex.bl.gko.iso.SuspectedIncidentModel",
+        "name": "Migration",
+        "json": false,
+        "description": "Interface providing migration-related metadata fields for tracking data imported from legacy systems",
+        "type": "object",
+        "properties": {
+            "_warnings": {
+                "framework": true,
+                "name": "Optional warnings",
+                "skipHistory": true,
+                "description": "Optional warnings stored for entity",
+                "persistent": false,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.model.WarningModel",
+                    "type": "object",
+                    "properties": {
+                        "hints": {
+                            "name": "Warning free hints",
+                            "description": "Warning free hints",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "id": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Warning id",
+                            "description": "Warning id",
+                            "type": "objectId"
+                        },
+                        "message": {
+                            "name": "Warning message",
+                            "description": "Warning message",
+                            "type": "string",
+                            "required": true
+                        }
+                    }
+                }
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "code": {
+                "name": "Entity Id",
+                "description": "Unique entity identifier (primary key)",
+                "entityId": true,
+                "type": "string",
+                "calculated": true,
+                "required": true
+            },
+            "_migrationFiltered": {
+                "internal": true,
+                "name": "Migration Filtered",
+                "description": "Filtered subset of the migration payload after processing, retaining only fields relevant to the target entity structure",
+                "type": "json"
+            },
+            "workflow": {
+                "updateInfo": true,
+                "javaRootClass": "com.gratex.bl.workflow.entity.WorkflowEntity",
+                "beanPath": "com.gratex.bl.workflow.model.WorkflowModel",
+                "name": "Workflow",
+                "description": "Workflow data",
+                "type": "object",
+                "calculated": true,
+                "properties": {
+                    "action": {
+                        "internal": true,
+                        "ref": {
+                            "data": [
+                                {
+                                    "code": "update",
+                                    "name": {
+                                        "name": {
+                                            "text": "update",
+                                            "localized": null,
+                                            "value": "update"
+                                        }
+                                    }
+                                },
+                                {
+                                    "code": "approve",
+                                    "name": {
+                                        "name": {
+                                            "text": "approve",
+                                            "localized": null,
+                                            "value": "approve"
+                                        }
+                                    }
+                                },
+                                {
+                                    "code": "reject",
+                                    "name": {
+                                        "name": {
+                                            "text": "reject",
+                                            "localized": null,
+                                            "value": "reject"
+                                        }
+                                    }
+                                }
+                            ],
+                            "checkConstraintDiff": true,
+                            "constData": true,
+                            "checkConstraint": true
+                        },
+                        "name": "Workflow action",
+                        "description": "Workflow action resolving",
+                        "persistent": false,
+                        "type": "string"
+                    },
+                    "state": {
+                        "ref": {
+                            "data": [
+                                {
+                                    "code": "initial",
+                                    "colorId": "yellow-700",
+                                    "name": {
+                                        "text": "Initial",
+                                        "localized": null,
+                                        "value": "Initial"
+                                    },
+                                    "colorCode": "CLP-000026",
+                                    "colorPalette": "state"
+                                },
+                                {
+                                    "code": "approved",
+                                    "colorId": "green-600",
+                                    "name": {
+                                        "text": "Approved",
+                                        "localized": null,
+                                        "value": "Approved"
+                                    },
+                                    "colorCode": "CLP-000002",
+                                    "colorPalette": "state"
+                                },
+                                {
+                                    "code": "rejected",
+                                    "colorId": "red-400",
+                                    "name": {
+                                        "text": "Rejected",
+                                        "localized": null,
+                                        "value": "Rejected"
+                                    },
+                                    "colorCode": "CLP-000004",
+                                    "colorPalette": "state"
+                                }
+                            ],
+                            "checkConstraintDiff": true,
+                            "constData": true,
+                            "model": {
+                                "updateInfo": true,
+                                "read": {
+                                    "rules": {
+                                        "lookupColorCode": {
+                                            "name": "lookupColorCode",
+                                            "implementedInClass": "com.gratex.bl.model.ColorEnumEntity"
+                                        }
+                                    }
+                                },
+                                "beanPath": "com.gratex.bl.model.ColorEnumEntity",
+                                "type": "object",
+                                "properties": {
+                                    "_warnings": {
+                                        "framework": true,
+                                        "name": "Optional warnings",
+                                        "skipHistory": true,
+                                        "description": "Optional warnings stored for entity",
+                                        "persistent": false,
+                                        "type": "array",
+                                        "calculated": true,
+                                        "items": {
+                                            "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                                            "generateJavaClass": false,
+                                            "beanPath": "com.gratex.bl.model.WarningModel",
+                                            "type": "object",
+                                            "properties": {
+                                                "hints": {
+                                                    "name": "Warning free hints",
+                                                    "description": "Warning free hints",
+                                                    "additionalProperties": true,
+                                                    "type": "object"
+                                                },
+                                                "id": {
+                                                    "itemId": true,
+                                                    "generated": true,
+                                                    "name": "Warning id",
+                                                    "description": "Warning id",
+                                                    "type": "objectId"
+                                                },
+                                                "message": {
+                                                    "name": "Warning message",
+                                                    "description": "Warning message",
+                                                    "type": "string",
+                                                    "required": true
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "_revision": {
+                                        "revisionId": true,
+                                        "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                                        "framework": true,
+                                        "generateJavaClass": false,
+                                        "beanPath": "com.gratex.bl.model.RevisionModel",
+                                        "name": "Revision data",
+                                        "skipHistory": true,
+                                        "description": "System data about current record version",
+                                        "type": "object",
+                                        "required": true,
+                                        "properties": {
+                                            "revisionId": {
+                                                "revisionId": true,
+                                                "framework": true,
+                                                "name": "Revision generated id",
+                                                "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                                                "type": "objectId",
+                                                "required": true
+                                            },
+                                            "valid": {
+                                                "framework": true,
+                                                "name": "Record valid",
+                                                "description": "Flag whether record is valid",
+                                                "type": "boolean",
+                                                "calculated": true,
+                                                "required": true
+                                            },
+                                            "caller": {
+                                                "framework": true,
+                                                "name": "Caller identification",
+                                                "description": "Caller identification, helps to find out source of change",
+                                                "type": "string",
+                                                "calculated": true,
+                                                "maxLength": 2048
+                                            },
+                                            "created": {
+                                                "name": "Created",
+                                                "description": "Revision created data",
+                                                "className": "Created",
+                                                "type": "object",
+                                                "calculated": true,
+                                                "required": true,
+                                                "properties": {
+                                                    "date": {
+                                                        "name": "Date created",
+                                                        "description": "Date time of the record creation",
+                                                        "type": "datetime",
+                                                        "required": true
+                                                    },
+                                                    "user": {
+                                                        "ref": {
+                                                            "checkConstraintDiff": true,
+                                                            "repository": "gkoUserInfoRepository",
+                                                            "entity": "gkoUserInfo"
+                                                        },
+                                                        "name": "User created",
+                                                        "description": "User code who created the record",
+                                                        "type": "string"
+                                                    }
+                                                }
+                                            },
+                                            "modified": {
+                                                "name": "Modified",
+                                                "description": "Revision modified data",
+                                                "className": "Modified",
+                                                "type": "object",
+                                                "calculated": true,
+                                                "required": true,
+                                                "properties": {
+                                                    "date": {
+                                                        "name": "Date modified",
+                                                        "description": "Date time of the last update",
+                                                        "type": "datetime",
+                                                        "required": true
+                                                    },
+                                                    "user": {
+                                                        "ref": {
+                                                            "checkConstraintDiff": true,
+                                                            "repository": "gkoUserInfoRepository",
+                                                            "entity": "gkoUserInfo"
+                                                        },
+                                                        "name": "User modified",
+                                                        "description": "User code who lastly updated the record",
+                                                        "type": "string"
+                                                    }
+                                                }
+                                            },
+                                            "wsRevisionId": {
+                                                "revisionId": true,
+                                                "framework": true,
+                                                "name": "Revision generated id by WS call",
+                                                "description": "Revision ID that identifies latest version changed by WS client",
+                                                "type": "objectId"
+                                            },
+                                            "transactionId": {
+                                                "framework": true,
+                                                "name": "Transaction generated id",
+                                                "description": "Transaction ID that lately modified record",
+                                                "type": "objectId",
+                                                "calculated": true,
+                                                "required": true
+                                            }
+                                        }
+                                    },
+                                    "code": {
+                                        "name": "Entity Id",
+                                        "description": "Unique entity identifier (primary key)",
+                                        "index": [
+                                            {
+                                                "unique": true,
+                                                "name": "code"
+                                            }
+                                        ],
+                                        "entityId": true,
+                                        "type": "string",
+                                        "calculated": true,
+                                        "required": true
+                                    },
+                                    "colorId": {
+                                        "resolve": true,
+                                        "name": "Color Id",
+                                        "description": "Color logical id which is referenced in code tables",
+                                        "type": "string"
+                                    },
+                                    "name": {
+                                        "resolve": true,
+                                        "name": "Name",
+                                        "localized": true,
+                                        "description": "Display name of code table row",
+                                        "type": "string",
+                                        "required": true
+                                    },
+                                    "_meta": {
+                                        "framework": true,
+                                        "name": "Free metadata",
+                                        "description": "System free meta data provided for client",
+                                        "additionalProperties": true,
+                                        "persistent": false,
+                                        "type": "object",
+                                        "calculated": true
+                                    },
+                                    "colorCode": {
+                                        "ref": {
+                                            "checkConstraintDiff": true,
+                                            "repository": "colorPaletteRepository",
+                                            "checkConstraint": true,
+                                            "entity": "colorPalette"
+                                        },
+                                        "resolve": true,
+                                        "persistent": false,
+                                        "type": "string"
+                                    },
+                                    "_id": {
+                                        "internal": true,
+                                        "framework": true,
+                                        "name": "Internal generated id",
+                                        "skipHistory": true,
+                                        "description": "Internal id generated automatically by database.",
+                                        "type": "any"
+                                    },
+                                    "colorPalette": {
+                                        "resolve": true,
+                                        "name": "Color Palette",
+                                        "description": "Palette reference used in code tables. Colors can be organized optionally to groups named palettes.",
+                                        "type": "string"
+                                    }
+                                }
+                            },
+                            "checkConstraint": true
+                        },
+                        "resolve": true,
+                        "name": "Workflow state",
+                        "description": "Current workflow state",
+                        "index": [
+                            {
+                                "name": "state"
+                            }
+                        ],
+                        "type": "string",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "workflowId": {
+                        "framework": true,
+                        "type": "string",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "_meta": {
+                "framework": true,
+                "name": "Free metadata",
+                "description": "System free meta data provided for client",
+                "additionalProperties": true,
+                "persistent": false,
+                "type": "object",
+                "calculated": true
+            },
+            "when": {
+                "type": "datetime"
+            },
+            "descriptionNote": {
+                "input": {
+                    "rules": {
+                        "saveHistoryComment": {
+                            "name": "saveHistoryComment",
+                            "implementedInClass": "com.gratex.bl.gko.CommentField"
+                        }
+                    }
+                },
+                "beanPath": "com.gratex.bl.gko.NoteInterface",
+                "name": "Description",
+                "description": "Free-text note attached to this project entity, previous values are archived as history",
+                "persistent": false,
+                "type": "object",
+                "properties": {
+                    "attachments": {
+                        "type": "array",
+                        "items": {
+                            "input": {
+                                "rules": {
+                                    "extendFileInfo": {
+                                        "name": "extendFileInfo",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "read": {
+                                "rules": {
+                                    "dmsUrl": {
+                                        "name": "dmsUrl",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "beanPath": "com.gratex.bl.gko.DocFile",
+                            "name": "Dms file",
+                            "save": {
+                                "rules": {
+                                    "extendFileInfo": {
+                                        "name": "extendFileInfo",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "json": false,
+                            "description": "Dms file data",
+                            "type": "object",
+                            "properties": {
+                                "fileName": {
+                                    "name": "File name",
+                                    "description": "File name",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true,
+                                    "maxLength": 100
+                                },
+                                "created": {
+                                    "name": "Dms file created",
+                                    "description": "Dms file creation data",
+                                    "type": "object",
+                                    "calculated": true,
+                                    "properties": {
+                                        "date": {
+                                            "name": "Date created",
+                                            "description": "Date time of the record creation",
+                                            "type": "datetime",
+                                            "required": true
+                                        },
+                                        "user": {
+                                            "name": "User Id",
+                                            "description": "User code who created the record",
+                                            "type": "string"
+                                        }
+                                    }
+                                },
+                                "docType": {
+                                    "ref": {
+                                        "checkConstraintDiff": true,
+                                        "repository": "projectDocTypeRepository",
+                                        "checkConstraint": true,
+                                        "entity": "projectDocType"
+                                    },
+                                    "name": "Doc Type",
+                                    "description": "Classification of this document file defining its purpose within the project or SLA entity",
+                                    "type": "string"
+                                },
+                                "entityId": {
+                                    "parentIdName": "code",
+                                    "internal": true,
+                                    "name": "Entity Id",
+                                    "description": "Identifier of the parent entity (by code) to which this file attachment belongs",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "noteId": {
+                                    "internal": true,
+                                    "name": "Note Id",
+                                    "description": "Reference to the parent note this file is attached to, when the attachment originates from a note",
+                                    "type": "objectId",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "dmsId": {
+                                    "dmsId": true,
+                                    "framework": true,
+                                    "name": "Dms Id",
+                                    "description": "Reference to DMS file storage",
+                                    "type": "string",
+                                    "required": true
+                                },
+                                "renameFileName": {
+                                    "name": "Rename file name",
+                                    "description": "Rename file name",
+                                    "persistent": false,
+                                    "type": "string",
+                                    "maxLength": 100
+                                },
+                                "fileSize": {
+                                    "name": "File size",
+                                    "description": "File size",
+                                    "type": "long",
+                                    "calculated": true
+                                },
+                                "commentId": {
+                                    "internal": true,
+                                    "name": "Comment Id",
+                                    "description": "Reference to the parent comment this file is attached to, when the attachment originates from a comment",
+                                    "type": "objectId",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "thumbnailContentType": {
+                                    "framework": true,
+                                    "name": "Thumbnail content type",
+                                    "description": "Thumbnail content type if thumbnail exists",
+                                    "type": "string",
+                                    "calculated": true
+                                },
+                                "docFileId": {
+                                    "itemId": true,
+                                    "generated": true,
+                                    "name": "Doc File Id",
+                                    "description": "System-generated unique identifier for this document file attachment",
+                                    "type": "objectId",
+                                    "required": true
+                                },
+                                "contentType": {
+                                    "framework": true,
+                                    "name": "Content type",
+                                    "description": "File content type",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true
+                                },
+                                "dmsUrl": {
+                                    "framework": true,
+                                    "name": "Dms url",
+                                    "description": "Url where this dms file is accessible",
+                                    "persistent": false,
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true
+                                }
+                            },
+                            "subCollection": {
+                                "name": "global.doc.file",
+                                "global": true
+                            }
+                        }
+                    },
+                    "text": {
+                        "name": "Text",
+                        "description": "Rich-text content of this note stored as a structured object (list of content blocks)",
+                        "type": "json"
+                    },
+                    "type": {
+                        "default": "description",
+                        "ref": {
+                            "checkConstraintDiff": true,
+                            "repository": "noteTypeRepository",
+                            "checkConstraint": true,
+                            "entity": "noteType"
+                        },
+                        "name": "Type",
+                        "description": "Classification of this note (e.g. description, comment, solution) defining its purpose and visibility",
+                        "type": "string",
+                        "calculated": true
+                    },
+                    "parentId": {
+                        "name": "Parent Comment Id",
+                        "description": "Reference to the parent comment when this entry is a reply in a threaded discussion",
+                        "type": "objectId"
+                    }
+                }
+            },
+            "_events": {
+                "maxItems": 32768,
+                "internal": true,
+                "framework": true,
+                "skipHistory": true,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.events.model.EventModel",
+                    "json": false,
+                    "index": [
+                        {
+                            "name": "nextRetryTime",
+                            "fields": {
+                                "blocked": 1,
+                                "disabled": 1,
+                                "repository": 1,
+                                "nextRetryTime": 1
+                            }
+                        }
+                    ],
+                    "type": "object",
+                    "properties": {
+                        "runAs": {
+                            "name": "Run as user",
+                            "description": "Run in context of specific user",
+                            "type": "string"
+                        },
+                        "eventId": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Event generated id",
+                            "description": "Event id generated automatically by framework.",
+                            "entityId": true,
+                            "type": "objectId",
+                            "required": true
+                        },
+                        "server": {
+                            "name": "Server",
+                            "description": "Specific identification of server that will process event, used for debugging events",
+                            "type": "string"
+                        },
+                        "lastErrorStack": {
+                            "internal": true,
+                            "name": "Last error stack trace",
+                            "description": "Error stack trace from the last retry",
+                            "type": "string",
+                            "maxLength": 32768
+                        },
+                        "retryCount": {
+                            "name": "Retry count",
+                            "description": "Count how many times event was already executed with error",
+                            "type": "int",
+                            "required": true
+                        },
+                        "entityId": {
+                            "internal": true,
+                            "name": "Parent entity id",
+                            "description": "Parent entity id - foreign key.",
+                            "index": [
+                                {
+                                    "name": "entityId"
+                                }
+                            ],
+                            "type": "string",
+                            "calculated": true,
+                            "parentId": true
+                        },
+                        "maxRetryCount": {
+                            "name": "Max retry count",
+                            "description": "Max number of event execution retries before event is blocked",
+                            "type": "int",
+                            "required": true
+                        },
+                        "priority": {
+                            "name": "Event priority",
+                            "description": "Event priority, highest priority is processed as the first",
+                            "type": "int",
+                            "required": true
+                        },
+                        "repository": {
+                            "name": "Repository",
+                            "description": "Identification of repository bean",
+                            "type": "string"
+                        },
+                        "nextRetryTime": {
+                            "name": "Next planned retry time, initial value is executionTime",
+                            "type": "datetime",
+                            "required": true
+                        },
+                        "transactionId": {
+                            "internal": true,
+                            "name": "Transaction id",
+                            "description": "Transaction id of the last retry",
+                            "type": "objectId",
+                            "required": true
+                        },
+                        "nextRetryDelay": {
+                            "name": "Delay time when next retry will be planner. This time is increased with number of retries",
+                            "type": "duration",
+                            "required": true
+                        },
+                        "executionTime": {
+                            "name": "Execution time",
+                            "description": "The original time when event is to be executed",
+                            "type": "datetime",
+                            "required": true
+                        },
+                        "blocked": {
+                            "name": "Blocked",
+                            "description": "Event is blocked when set to true",
+                            "type": "boolean"
+                        },
+                        "spanContext": {
+                            "name": "Span context",
+                            "description": "Observability span context containing free attributes",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "disabled": {
+                            "name": "Disabled",
+                            "description": "Event is disabled when set to true",
+                            "type": "boolean"
+                        },
+                        "beanName": {
+                            "name": "Bean name/id",
+                            "description": "Identification of handler bean",
+                            "type": "string",
+                            "required": true
+                        },
+                        "parameters": {
+                            "name": "Parameters",
+                            "description": "Free event parameters, can contain complex json structures",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "errors": {
+                            "internal": true,
+                            "name": "Entity events",
+                            "description": "Events registered on entity.",
+                            "type": "array",
+                            "items": {
+                                "name": "Event errors",
+                                "description": "Array of errors from last (max 10) retries",
+                                "type": "object",
+                                "properties": {
+                                    "traceId": {
+                                        "type": "string"
+                                    },
+                                    "spanId": {
+                                        "type": "string"
+                                    },
+                                    "payload": {
+                                        "name": "Error payload",
+                                        "description": "Error payload",
+                                        "type": "string"
+                                    },
+                                    "created": {
+                                        "name": "Error entry date created",
+                                        "description": "Date time when error was created",
+                                        "type": "datetime",
+                                        "required": true
+                                    },
+                                    "message": {
+                                        "name": "Error message",
+                                        "description": "Error message",
+                                        "type": "string",
+                                        "required": true
+                                    },
+                                    "transactionId": {
+                                        "itemId": true,
+                                        "name": "Transaction id",
+                                        "description": "Transaction id where error was created",
+                                        "type": "objectId",
+                                        "required": true
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "subCollection": {
+                        "name": "sql.event",
+                        "global": true,
+                        "lazyLoad": true
+                    }
+                }
+            },
+            "commentNote": {
+                "input": {
+                    "rules": {
+                        "saveComment": {
+                            "name": "saveComment",
+                            "implementedInClass": "com.gratex.bl.gko.CommentField"
+                        }
+                    }
+                },
+                "beanPath": "com.gratex.bl.gko.NoteInterface",
+                "name": "Comment",
+                "description": "Free-text note attached to this project entity",
+                "persistent": false,
+                "type": "object",
+                "properties": {
+                    "attachments": {
+                        "type": "array",
+                        "items": {
+                            "input": {
+                                "rules": {
+                                    "extendFileInfo": {
+                                        "name": "extendFileInfo",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "read": {
+                                "rules": {
+                                    "dmsUrl": {
+                                        "name": "dmsUrl",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "beanPath": "com.gratex.bl.gko.DocFile",
+                            "name": "Dms file",
+                            "save": {
+                                "rules": {
+                                    "extendFileInfo": {
+                                        "name": "extendFileInfo",
+                                        "implementedInClass": "com.gratex.bl.model.DmsFile"
+                                    }
+                                }
+                            },
+                            "json": false,
+                            "description": "Dms file data",
+                            "type": "object",
+                            "properties": {
+                                "fileName": {
+                                    "name": "File name",
+                                    "description": "File name",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true,
+                                    "maxLength": 100
+                                },
+                                "created": {
+                                    "name": "Dms file created",
+                                    "description": "Dms file creation data",
+                                    "type": "object",
+                                    "calculated": true,
+                                    "properties": {
+                                        "date": {
+                                            "name": "Date created",
+                                            "description": "Date time of the record creation",
+                                            "type": "datetime",
+                                            "required": true
+                                        },
+                                        "user": {
+                                            "name": "User Id",
+                                            "description": "User code who created the record",
+                                            "type": "string"
+                                        }
+                                    }
+                                },
+                                "docType": {
+                                    "ref": {
+                                        "checkConstraintDiff": true,
+                                        "repository": "projectDocTypeRepository",
+                                        "checkConstraint": true,
+                                        "entity": "projectDocType"
+                                    },
+                                    "name": "Doc Type",
+                                    "description": "Classification of this document file defining its purpose within the project or SLA entity",
+                                    "type": "string"
+                                },
+                                "entityId": {
+                                    "parentIdName": "code",
+                                    "internal": true,
+                                    "name": "Entity Id",
+                                    "description": "Identifier of the parent entity (by code) to which this file attachment belongs",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "noteId": {
+                                    "internal": true,
+                                    "name": "Note Id",
+                                    "description": "Reference to the parent note this file is attached to, when the attachment originates from a note",
+                                    "type": "objectId",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "dmsId": {
+                                    "dmsId": true,
+                                    "framework": true,
+                                    "name": "Dms Id",
+                                    "description": "Reference to DMS file storage",
+                                    "type": "string",
+                                    "required": true
+                                },
+                                "renameFileName": {
+                                    "name": "Rename file name",
+                                    "description": "Rename file name",
+                                    "persistent": false,
+                                    "type": "string",
+                                    "maxLength": 100
+                                },
+                                "fileSize": {
+                                    "name": "File size",
+                                    "description": "File size",
+                                    "type": "long",
+                                    "calculated": true
+                                },
+                                "commentId": {
+                                    "internal": true,
+                                    "name": "Comment Id",
+                                    "description": "Reference to the parent comment this file is attached to, when the attachment originates from a comment",
+                                    "type": "objectId",
+                                    "calculated": true,
+                                    "parentId": true
+                                },
+                                "thumbnailContentType": {
+                                    "framework": true,
+                                    "name": "Thumbnail content type",
+                                    "description": "Thumbnail content type if thumbnail exists",
+                                    "type": "string",
+                                    "calculated": true
+                                },
+                                "docFileId": {
+                                    "itemId": true,
+                                    "generated": true,
+                                    "name": "Doc File Id",
+                                    "description": "System-generated unique identifier for this document file attachment",
+                                    "type": "objectId",
+                                    "required": true
+                                },
+                                "contentType": {
+                                    "framework": true,
+                                    "name": "Content type",
+                                    "description": "File content type",
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true
+                                },
+                                "dmsUrl": {
+                                    "framework": true,
+                                    "name": "Dms url",
+                                    "description": "Url where this dms file is accessible",
+                                    "persistent": false,
+                                    "type": "string",
+                                    "calculated": true,
+                                    "required": true
+                                }
+                            },
+                            "subCollection": {
+                                "name": "global.doc.file",
+                                "global": true
+                            }
+                        }
+                    },
+                    "text": {
+                        "name": "Text",
+                        "description": "Rich-text content of this note stored as a structured object (list of content blocks)",
+                        "type": "json"
+                    },
+                    "type": {
+                        "default": "comment",
+                        "ref": {
+                            "checkConstraintDiff": true,
+                            "repository": "noteTypeRepository",
+                            "checkConstraint": true,
+                            "entity": "noteType"
+                        },
+                        "name": "Type",
+                        "description": "Classification of this note (e.g. description, comment, solution) defining its purpose and visibility",
+                        "type": "string",
+                        "calculated": true
+                    },
+                    "parentId": {
+                        "name": "Parent Comment Id",
+                        "description": "Reference to the parent comment when this entry is a reply in a threaded discussion",
+                        "type": "objectId"
+                    }
+                }
+            },
+            "_eventsBlocked": {
+                "framework": true,
+                "type": "boolean",
+                "calculated": true
+            },
+            "_migration": {
+                "internal": true,
+                "name": "Migration",
+                "description": "Raw JSON payload from the legacy system import, stored internally and not exposed through the public API",
+                "type": "json"
+            },
+            "name": {
+                "resolve": true,
+                "type": "string"
+            },
+            "_history": {
+                "projectionExclude": true,
+                "internal": true,
+                "framework": true,
+                "skipHistory": true,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "revisionId": true,
+                    "name": "Version history record",
+                    "json": false,
+                    "description": "System data about version history record",
+                    "type": "object",
+                    "properties": {
+                        "revisionId": {
+                            "itemId": true,
+                            "name": "Revision Id",
+                            "description": "Revision ID that identifies historical version",
+                            "type": "objectId",
+                            "required": true
+                        },
+                        "eventId": {
+                            "name": "Event Id",
+                            "description": "Event ID that causes historical version if created by event processing. Used internally for de-duplication of event processing",
+                            "type": "objectId"
+                        },
+                        "caller": {
+                            "name": "Caller Id",
+                            "description": "Caller identification ",
+                            "type": "string"
+                        },
+                        "deleted": {
+                            "name": "Deleted",
+                            "description": "Record was deleted",
+                            "type": "boolean",
+                            "required": true
+                        },
+                        "dateTo": {
+                            "name": "Date to",
+                            "description": "Date time when version was replaced with other version",
+                            "index": [
+                                {
+                                    "name": "dateTo"
+                                }
+                            ],
+                            "type": "datetime",
+                            "required": true
+                        },
+                        "entityId": {
+                            "internal": true,
+                            "name": "Entity Id",
+                            "description": "Entity ID",
+                            "index": [
+                                {
+                                    "name": "entityId"
+                                }
+                            ],
+                            "type": "string",
+                            "calculated": true,
+                            "required": true,
+                            "parentId": true
+                        },
+                        "diff": {
+                            "name": "Json diff",
+                            "description": "Version difference from next version stored as json",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "clientCallId": {
+                            "name": "Client call Id",
+                            "description": "Client call id of request",
+                            "type": "objectId"
+                        },
+                        "state": {
+                            "ref": {
+                                "checkConstraintDiff": true,
+                                "repository": "entitiesStatesRepository",
+                                "entity": "entitiesStates"
+                            },
+                            "type": "string"
+                        },
+                        "dateFrom": {
+                            "name": "Date from",
+                            "description": "Date time of the version creation",
+                            "index": [
+                                {
+                                    "name": "dateFrom"
+                                }
+                            ],
+                            "type": "datetime",
+                            "required": true
+                        },
+                        "user": {
+                            "ref": {
+                                "checkConstraintDiff": true,
+                                "repository": "gkoUserInfoRepository",
+                                "entity": "gkoUserInfo"
+                            },
+                            "name": "User Id",
+                            "description": "User Id who created the record",
+                            "index": [
+                                {
+                                    "name": "user"
+                                }
+                            ],
+                            "type": "string"
+                        },
+                        "transactionId": {
+                            "name": "Transaction Id",
+                            "description": "Transaction ID that lately modified record",
+                            "type": "objectId",
+                            "required": true
+                        }
+                    },
+                    "subCollection": {
+                        "name": "gratex.iso.suspectedIncident.history",
+                        "global": true,
+                        "lazyLoad": true
+                    }
+                }
+            },
+            "_id": {
+                "internal": true,
+                "framework": true,
+                "name": "Internal generated id",
+                "skipHistory": true,
+                "description": "Internal id generated automatically by database.",
+                "type": "any"
+            },
+            "place": {
+                "type": "string"
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "suspectedIncidentStateRepository",
+    "modules": [
+        "iso"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+  "service": "meansOfTransportService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "CAR",
+      "name": "Company car"
+    },
+    {
+      "code": "PLN",
+      "name": "Plane"
+    },
+    {
+      "code": "BUS",
+      "name": "Bus"
+    },
+    {
+      "code": "TRN",
+      "name": "Train"
+    }
+  ]
+}

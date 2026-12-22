@@ -1,0 +1,15 @@
+@startuml
+hide circle
+businessPriority : Generate Id() : initRule 
+businessPriority : _migrationFiltered : json
+businessPriority : //**code**// : String [512]
+businessPriority : **project** : String<Ref<project>> [512]
+businessPriority::project --> project::code
+businessPriority : _migrationSla : json
+businessPriority : **customerPriority** : String [512]
+businessPriority : sortValue : String [512]
+businessPriority : isDefault : Boolean
+businessPriority : _migration : json
+businessPriority : **name** : String [512]
+businessPriority : disabled : Boolean
+@enduml

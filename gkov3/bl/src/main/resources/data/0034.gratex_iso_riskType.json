@@ -1,0 +1,40 @@
+{
+  "service": "riskTypeService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "Strategic",
+      "name": "Strategic"
+    },
+    {
+      "code": "Operative",
+      "name": "Operative"
+    },
+    {
+      "code": "ITCyberSecurity",
+      "name": "IT&Cyber Security"
+    },
+    {
+      "code": "HumanResources",
+      "name": "Human Resources"
+    },
+    {
+      "code": "ComplianceLegal",
+      "name": "Compliance&Legal"
+    },
+    {
+      "code": "Environmental",
+      "name": "Environmental"
+    },
+    {
+      "code": "Financial",
+      "name": "Financial"
+    },
+    {
+      "code": "AISystems",
+      "name": "AI Systems"
+    }
+  ]
+}

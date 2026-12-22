@@ -1,0 +1,160 @@
+{
+  "service": "meansOfTransportService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "Create",
+      "name": "Create New Store",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "Domain",
+      "name": "Domain",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "GIT",
+      "name": "GIT",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "OraDb",
+      "name": "Oracle DataBase",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "TFS",
+      "name": "Team Foundation Server",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "FileShare",
+      "name": "File Share",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "SSNavision",
+      "name": "SourceSafe Navision",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "SSCommon",
+      "name": "SourceSafe Common",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "SourceSafeCUSTB",
+      "name": "SourceSafe CUSTB ",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "LDAP_GKO",
+      "name": "LDAP-GKO",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "SourceSafeInsys",
+      "name": "SourceSafe Src INSYS",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "realshop",
+      "name": "www.realshop.sk",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "SecureShare",
+      "name": "NEPOUZIVAT",
+      "disabled": true,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "Project",
+      "name": "Project",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "GKO_SLA",
+      "name": "SLA",
+      "disabled": false,
+      "projectRequired": null,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "AU_ENVIRO_ACCESS",
+      "name": "AU Environment Access",
+      "disabled": true,
+      "projectRequired": true,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "EXTERNAL_ENVIRONMENT",
+      "name": "External Environment",
+      "disabled": true,
+      "projectRequired": true,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "DOMENA_REALSHOP",
+      "name": "Domain REALSHOP",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [],
+      "approvers": []
+    },
+    {
+      "code": "Jenkins",
+      "name": "Jenkins",
+      "disabled": true,
+      "projectRequired": false,
+      "administrators": [],
+      "approvers": []
+    }
+  ]
+}

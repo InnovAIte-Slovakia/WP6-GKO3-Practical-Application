@@ -1,0 +1,10 @@
+@startuml
+hide circle
+riskProbabilityScore : _migrationFiltered : json
+riskProbabilityScore : //**code**// : String [512]
+riskProbabilityScore : _migration : json
+riskProbabilityScore : **name** : String [512]
+riskProbabilityScore : disabled : Boolean
+riskProbabilityScore : value : Decimal
+riskProbabilityScore : _migrationSla : json
+@enduml

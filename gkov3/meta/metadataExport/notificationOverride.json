@@ -1,0 +1,497 @@
+{
+    "controller": {
+        "baseUrl": "common/notification-override",
+        "permissions": {
+            "read": [
+                "allowAll"
+            ],
+            "write": [
+                "allowAll"
+            ]
+        },
+        "roles": {
+            "read": [
+                "FIN_DIRECTOR",
+                "SLS_SPSPDIRECTOR",
+                "IS_MEMBER",
+                "SD_HEAD",
+                "FIN_PRJCONTROLLING",
+                "ALL_MEMBER",
+                "SD_MEMBER",
+                "SLS_DOMEMBER",
+                "SLS_SPSPHEAD",
+                "FIN_PPGMEMBER",
+                "SLS_DIRECTOR",
+                "IS_ITSG_HEAD",
+                "SBD_BOARD",
+                "FIN_MEMBER",
+                "SLS_SPSPMEMBER",
+                "SBD_MBGMEMBER",
+                "CUSTOMER",
+                "ADMIN",
+                "FIN_HEAD",
+                "FIN_PEMGDIRECTOR",
+                "IS_ITSGMEMBER",
+                "SLS_ESCHEAD",
+                "IS_ITSGDIRECTOR",
+                "SLS_DOHEAD",
+                "FIN_PPCGHEAD",
+                "FIN_PPCGMEMBER",
+                "SBD_BDGDIRECTOR",
+                "FIN_FAGDIRECTOR",
+                "FIN_PEMGMEMBER",
+                "IS_SLAMEMBER",
+                "GTI_GKO_ADMIN",
+                "FIN_PPGDIRECTOR",
+                "SLS_ESCDIRECTOR",
+                "IC_DIRECTOR",
+                "FIN_FAGHEAD",
+                "GTI_GKO_BATCH",
+                "IS_SLADIRECTOR",
+                "FIN_PPGHEAD",
+                "SLS_MEMBER",
+                "SLS_HEAD",
+                "IC_HEAD",
+                "PROJECT_SALES_ADMIN",
+                "FIN_HRMGDIRECTOR",
+                "MONITOR",
+                "SBD_HEAD",
+                "FIN_HRMGHEAD",
+                "GITLAB_ADMINS",
+                "FIN_FAGMEMBER",
+                "SBD_MEMBER",
+                "DIRECTOR_BOARD",
+                "IS_BOARD",
+                "SD_TEAMLEADER",
+                "GTI_TEAMLEADER",
+                "SD_ORADBA",
+                "SD_BOARD",
+                "SBD_BDGMEMBER",
+                "SD_SDSMEMBER",
+                "UR_ADMIN",
+                "EXT_MEMBER",
+                "CASH_CLERK",
+                "FIN_PPCGDIRECTOR",
+                "ESB_SLA",
+                "SLS_ESCMEMBER",
+                "SBD_SECRETARY",
+                "PROJECT_SALES_READER",
+                "SD_DIRECTOR",
+                "FIN_PEMGHEAD",
+                "IC_MEMBER",
+                "SLS_DODIRECTOR",
+                "AU_MEMBER",
+                "FIN_HRMGMEMBER",
+                "IS_SLAHEAD",
+                "SBD_DIRECTOR",
+                "SLS_BOARD",
+                "GTI_MEMBER",
+                "SS_PMO",
+                "SBD_MBGHEAD",
+                "SBD_BDGHEAD",
+                "SBD_MBGDIRECTOR",
+                "ISO_TEAM"
+            ],
+            "write": [
+                "FIN_DIRECTOR",
+                "SLS_SPSPDIRECTOR",
+                "IS_MEMBER",
+                "SD_HEAD",
+                "FIN_PRJCONTROLLING",
+                "ALL_MEMBER",
+                "SD_MEMBER",
+                "SLS_DOMEMBER",
+                "SLS_SPSPHEAD",
+                "FIN_PPGMEMBER",
+                "SLS_DIRECTOR",
+                "IS_ITSG_HEAD",
+                "SBD_BOARD",
+                "FIN_MEMBER",
+                "SLS_SPSPMEMBER",
+                "SBD_MBGMEMBER",
+                "CUSTOMER",
+                "ADMIN",
+                "FIN_HEAD",
+                "FIN_PEMGDIRECTOR",
+                "IS_ITSGMEMBER",
+                "SLS_ESCHEAD",
+                "IS_ITSGDIRECTOR",
+                "SLS_DOHEAD",
+                "FIN_PPCGHEAD",
+                "FIN_PPCGMEMBER",
+                "SBD_BDGDIRECTOR",
+                "FIN_FAGDIRECTOR",
+                "FIN_PEMGMEMBER",
+                "IS_SLAMEMBER",
+                "GTI_GKO_ADMIN",
+                "FIN_PPGDIRECTOR",
+                "SLS_ESCDIRECTOR",
+                "IC_DIRECTOR",
+                "FIN_FAGHEAD",
+                "GTI_GKO_BATCH",
+                "IS_SLADIRECTOR",
+                "FIN_PPGHEAD",
+                "SLS_MEMBER",
+                "SLS_HEAD",
+                "IC_HEAD",
+                "PROJECT_SALES_ADMIN",
+                "FIN_HRMGDIRECTOR",
+                "MONITOR",
+                "SBD_HEAD",
+                "FIN_HRMGHEAD",
+                "GITLAB_ADMINS",
+                "FIN_FAGMEMBER",
+                "SBD_MEMBER",
+                "DIRECTOR_BOARD",
+                "IS_BOARD",
+                "SD_TEAMLEADER",
+                "GTI_TEAMLEADER",
+                "SD_ORADBA",
+                "SD_BOARD",
+                "SBD_BDGMEMBER",
+                "SD_SDSMEMBER",
+                "UR_ADMIN",
+                "EXT_MEMBER",
+                "CASH_CLERK",
+                "FIN_PPCGDIRECTOR",
+                "ESB_SLA",
+                "SLS_ESCMEMBER",
+                "SBD_SECRETARY",
+                "PROJECT_SALES_READER",
+                "SD_DIRECTOR",
+                "FIN_PEMGHEAD",
+                "IC_MEMBER",
+                "SLS_DODIRECTOR",
+                "AU_MEMBER",
+                "FIN_HRMGMEMBER",
+                "IS_SLAHEAD",
+                "SBD_DIRECTOR",
+                "SLS_BOARD",
+                "GTI_MEMBER",
+                "SS_PMO",
+                "SBD_MBGHEAD",
+                "SBD_BDGHEAD",
+                "SBD_MBGDIRECTOR",
+                "ISO_TEAM"
+            ]
+        }
+    },
+    "entityModel": {
+        "updateInfo": true,
+        "init": {
+            "rules": {
+                "setSubject": {
+                    "name": "setSubject",
+                    "implementedInClass": "com.gratex.bl.gko.notification.NotificationOverrideModel"
+                },
+                "generateId": {
+                    "name": "generateId",
+                    "implementedInClass": "com.gratex.bl.gko.notification.NotificationOverrideModel"
+                }
+            }
+        },
+        "input": {
+            "validations": {
+                "checkOverride": {
+                    "name": "checkOverride",
+                    "implementedInClass": "com.gratex.bl.gko.notification.NotificationOverrideModel"
+                }
+            }
+        },
+        "beanPath": "com.gratex.bl.gko.notification.NotificationOverrideModel",
+        "name": "Notification Override",
+        "save": {
+            "rules": {
+                "enforceSubject": {
+                    "name": "enforceSubject",
+                    "implementedInClass": "com.gratex.bl.gko.notification.NotificationOverrideModel"
+                },
+                "releaseNotificationOverrides": {
+                    "name": "releaseNotificationOverrides",
+                    "implementedInClass": "com.gratex.bl.gko.notification.NotificationOverrideModel"
+                }
+            }
+        },
+        "json": false,
+        "description": "A user narrows what they receive from a notification profile",
+        "type": "object",
+        "properties": {
+            "delivery": {
+                "default": "INHERIT",
+                "name": "Delivery",
+                "description": "Immediately, once a day, or as the profile says.",
+                "type": "string",
+                "enum": [
+                    "INHERIT",
+                    "IMMEDIATE",
+                    "DAILY_DIGEST"
+                ]
+            },
+            "excludeAuthor": {
+                "name": "Exclude author",
+                "description": "Overrides the profile: do not notify me about my own changes. Empty: follow the profile.",
+                "type": "boolean"
+            },
+            "_warnings": {
+                "framework": true,
+                "name": "Optional warnings",
+                "skipHistory": true,
+                "description": "Optional warnings stored for entity",
+                "persistent": false,
+                "type": "array",
+                "calculated": true,
+                "items": {
+                    "javaRootClass": "com.gratex.bl.entity.WarningEntity",
+                    "generateJavaClass": false,
+                    "beanPath": "com.gratex.bl.model.WarningModel",
+                    "type": "object",
+                    "properties": {
+                        "hints": {
+                            "name": "Warning free hints",
+                            "description": "Warning free hints",
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "id": {
+                            "itemId": true,
+                            "generated": true,
+                            "name": "Warning id",
+                            "description": "Warning id",
+                            "type": "objectId"
+                        },
+                        "message": {
+                            "name": "Warning message",
+                            "description": "Warning message",
+                            "type": "string",
+                            "required": true
+                        }
+                    }
+                }
+            },
+            "_revision": {
+                "revisionId": true,
+                "javaRootClass": "com.gratex.bl.entity.RevisionEntity",
+                "framework": true,
+                "generateJavaClass": false,
+                "beanPath": "com.gratex.bl.model.RevisionModel",
+                "name": "Revision data",
+                "skipHistory": true,
+                "description": "System data about current record version",
+                "type": "object",
+                "required": true,
+                "properties": {
+                    "revisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id",
+                        "description": "Revision ID that identifies latest version either changed by batch or WS client",
+                        "type": "objectId",
+                        "required": true
+                    },
+                    "valid": {
+                        "framework": true,
+                        "name": "Record valid",
+                        "description": "Flag whether record is valid",
+                        "type": "boolean",
+                        "calculated": true,
+                        "required": true
+                    },
+                    "caller": {
+                        "framework": true,
+                        "name": "Caller identification",
+                        "description": "Caller identification, helps to find out source of change",
+                        "type": "string",
+                        "calculated": true,
+                        "maxLength": 2048
+                    },
+                    "created": {
+                        "name": "Created",
+                        "description": "Revision created data",
+                        "className": "Created",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date created",
+                                "description": "Date time of the record creation",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User created",
+                                "description": "User code who created the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "modified": {
+                        "name": "Modified",
+                        "description": "Revision modified data",
+                        "className": "Modified",
+                        "type": "object",
+                        "calculated": true,
+                        "required": true,
+                        "properties": {
+                            "date": {
+                                "name": "Date modified",
+                                "description": "Date time of the last update",
+                                "type": "datetime",
+                                "required": true
+                            },
+                            "user": {
+                                "ref": {
+                                    "checkConstraintDiff": true,
+                                    "repository": "gkoUserInfoRepository",
+                                    "entity": "gkoUserInfo"
+                                },
+                                "name": "User modified",
+                                "description": "User code who lastly updated the record",
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "wsRevisionId": {
+                        "revisionId": true,
+                        "framework": true,
+                        "name": "Revision generated id by WS call",
+                        "description": "Revision ID that identifies latest version changed by WS client",
+                        "type": "objectId"
+                    },
+                    "transactionId": {
+                        "framework": true,
+                        "name": "Transaction generated id",
+                        "description": "Transaction ID that lately modified record",
+                        "type": "objectId",
+                        "calculated": true,
+                        "required": true
+                    }
+                }
+            },
+            "code": {
+                "name": "Entity Id",
+                "description": "Unique entity identifier (primary key)",
+                "entityId": true,
+                "type": "string",
+                "calculated": true,
+                "required": true
+            },
+            "removeTransitions": {
+                "name": "Removed transitions",
+                "description": "Transitions the user does not want to be notified about.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "subject": {
+                "ref": {
+                    "checkConstraintDiff": true,
+                    "repository": "gkoUserInfoRepository",
+                    "checkConstraint": true,
+                    "entity": "gkoUserInfo"
+                },
+                "name": "Subject",
+                "description": "The user the override belongs to. Set by the server to the logged in user.",
+                "type": "string",
+                "calculated": true
+            },
+            "profile": {
+                "name": "Profile",
+                "description": "Code of one profile. Empty: the override applies to every profile of the type.",
+                "type": "string"
+            },
+            "_meta": {
+                "framework": true,
+                "name": "Free metadata",
+                "description": "System free meta data provided for client",
+                "additionalProperties": true,
+                "persistent": false,
+                "type": "object",
+                "calculated": true
+            },
+            "project": {
+                "name": "Project",
+                "description": "Restricts the notification to documents of this project. Empty: every project.",
+                "type": "string"
+            },
+            "removeFields": {
+                "name": "Removed fields",
+                "description": "Fields whose change the user does not want to be notified about.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "subjectType": {
+                "default": "USER",
+                "name": "Subject type",
+                "description": "Whom the override belongs to. Only USER is supported.",
+                "type": "string",
+                "required": true,
+                "enum": [
+                    "USER"
+                ]
+            },
+            "profileType": {
+                "name": "Profile type",
+                "description": "Profile repository key of the profile type the override is for, e.g. notificationProfileTask.",
+                "type": "string",
+                "required": true
+            },
+            "name": {
+                "resolve": true,
+                "name": "Name",
+                "localized": true,
+                "description": "Display name of code table row",
+                "type": "string",
+                "required": true
+            },
+            "includeSubProjects": {
+                "default": false,
+                "name": "Include sub projects",
+                "description": "Also documents of the projects below the chosen one.",
+                "type": "boolean"
+            },
+            "_id": {
+                "internal": true,
+                "framework": true,
+                "name": "Internal generated id",
+                "skipHistory": true,
+                "description": "Internal id generated automatically by database.",
+                "type": "any"
+            },
+            "profileMajor": {
+                "name": "Profile major version",
+                "description": "Major version of the profile the override was made for. Set by the server.",
+                "type": "int"
+            },
+            "removeStates": {
+                "name": "Removed states",
+                "description": "States the user does not want to be notified about.",
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "muted": {
+                "default": false,
+                "name": "Muted",
+                "description": "Receive nothing from this profile or profile type.",
+                "type": "boolean"
+            }
+        },
+        "subCollection": {
+            "global": true
+        }
+    },
+    "collection": "global.common.notificationOverride",
+    "modules": [
+        "common"
+    ]
+}

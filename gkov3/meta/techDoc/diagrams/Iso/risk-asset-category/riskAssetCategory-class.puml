@@ -1,0 +1,9 @@
+@startuml
+hide circle
+riskAssetCategory : _migrationFiltered : json
+riskAssetCategory : //**code**// : String [512]
+riskAssetCategory : _migration : json
+riskAssetCategory : **name** : String [512]
+riskAssetCategory : disabled : Boolean
+riskAssetCategory : _migrationSla : json
+@enduml

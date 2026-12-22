@@ -1,0 +1,66 @@
+@startuml
+hide circle
+leaveState : Calculate Defaults() : initRule 
+leaveState : Generate Id() : initRule 
+leaveState : Copy Request Item() : saveRule 
+leaveState : requester : String<Ref<gkoUserInfo>> [512]
+leaveState::requester --> gkoUserInfo::code
+leaveState : //**code**// : String [512]
+leaveState : _migrationFiltered : json
+leaveState : //workflow// : workflow
+leaveState "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+leaveState : //workingDays// : Decimal
+leaveState : //isExternalRequester// : Boolean
+leaveState : //approvedBy// : Array<String<Ref<gkoUserInfo>>>
+leaveState::approvedBy --> gkoUserInfo::code
+leaveState : approvers : Array<String<Ref<gkoUserInfo>>>
+leaveState::approvers --> gkoUserInfo::code
+leaveState : **dateFrom** : Date
+leaveState : firstHalfDay : Boolean
+leaveState : lastHalfDay : Boolean
+leaveState : commentNote : commentNote
+leaveState "0" *-- "1" commentNote
+hide circle
+commentNote : attachments : Array<attachment>
+commentNote "0" *-- "n" DocFile
+hide circle
+DocFile : extendFileInfo() : inputRule 
+DocFile : extendFileInfo() : saveRule 
+DocFile : dmsUrl() : readRule 
+DocFile : //**fileName**// : String [100]
+DocFile : //created// : created
+DocFile "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+DocFile : docType : String<Ref<projectDocType>> [512]
+DocFile::docType --> projectDocType::code
+DocFile : //entityId// : String [512]
+DocFile : //noteId// : objectId
+DocFile : **dmsId** : String [512]
+DocFile : renameFileName : String [100]
+DocFile : //fileSize// : Long
+DocFile : //commentId// : objectId
+DocFile : //thumbnailContentType// : String [512]
+DocFile : **docFileId** : objectId
+DocFile : //**contentType**// : String [512]
+DocFile : //**dmsUrl**// : String [512]
+commentNote : text : json
+commentNote : //type// : String<Ref<noteType>> [512]
+commentNote::type --> noteType::code
+commentNote : parentId : objectId
+leaveState : //division// : String<Ref<division>> [512]
+leaveState::division --> division::code
+leaveState : _migration : json
+leaveState : **dateTo** : Date
+leaveState : deputies : Array<String<Ref<gkoUserInfo>>>
+leaveState::deputies --> gkoUserInfo::code
+leaveState : //department// : String<Ref<department>> [512]
+leaveState::department --> department::code
+@enduml

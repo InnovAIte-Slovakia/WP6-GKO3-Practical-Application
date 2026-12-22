@@ -1,0 +1,21 @@
+# Generated/modified by AI opencode, used model google/gemini-4-neon
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "sla-svc.fullname" . }}
+  labels:
+    {{- include "sla-svc.labels" . | nindent 4 }}
+data:
+  DATASOURCE_APPLICATION_MAXIMUM_POOL_SIZE: {{ .Values.config.datasourceMaximumPoolSize | default "10" | quote }}
+  OTEL_SERVICE_NAME: {{ .Values.otel.serviceName | quote }}
+  OTEL_EXPORTER_OTLP_ENDPOINT: {{ .Values.otel.exporterOtlpEndpoint | quote }}
+  OTEL_EXPORTER_OTLP_PROTOCOL: {{ .Values.otel.exporterOtlpProtocol | quote }}
+  OTEL_EXPORTER_OTLP_INSECURE: {{ .Values.otel.exporterOtlpInsecure | quote }}
+  OTEL_TRACES_EXPORTER: "otlp"
+  OTEL_TRACES_SAMPLER: {{ .Values.otel.tracesSampler | quote }}
+  OTEL_TRACES_SAMPLER_ARG: {{ .Values.otel.tracesSamplerArg | quote }}
+  OTEL_METRICS_EXPORTER: {{ .Values.otel.metricsExporter | quote }}
+  OTEL_LOGS_EXPORTER: {{ .Values.otel.logsExporter | default "none" | quote }}
+  OTEL_RESOURCE_ATTRIBUTES: {{ .Values.otel.resourceAttributes | quote }}
+  OTEL_JAVAAGENT_EXTENSIONS: {{ .Values.otel.javaagentExtensions | quote }}
+  OTEL_INSTRUMENTATION_HTTP_SERVER_ROUTE_BASED_NAMING: {{ .Values.otel.httpServerRouteBasedNaming | quote }}

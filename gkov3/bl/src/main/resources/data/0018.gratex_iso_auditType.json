@@ -1,0 +1,28 @@
+{
+  "service": "auditTypeService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "CERT",
+      "name": "Certification"
+    },
+    {
+      "code": "RECERT",
+      "name": "Re-certification"
+    },
+    {
+      "code": "SURV",
+      "name": "Surveillance"
+    },
+    {
+      "code": "INT",
+      "name": "Internal"
+    },
+    {
+      "code": "EXTRA",
+      "name": "Extraordinary"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+@startuml
+hide circle
+process : _migrationFiltered : json
+process : //**code**// : String [512]
+process : _migration : json
+process : **name** : String [512]
+process : disabled : Boolean
+process : _migrationSla : json
+@enduml

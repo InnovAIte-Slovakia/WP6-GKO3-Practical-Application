@@ -1,0 +1,20 @@
+AUDIT
+Pri vytvoreni do stavu INITIAL vyplním:
+- name
+- leader
+- team
+- process owners
+- audited standards
+- auditors
+- audit type
+- planned start
+- planned end
+- schedule (+príloha)
+
+Ďalším stavom je APPROVED (action APPROVE)
+- tu potrebujem v historii vidiet, kym to bolo kedy schvalene
+- report (+príloha)
+- certificate (+priloha)
+zároveň v stave Approved vytvaram z Auditu dokumenty triedy FINDing, ktore musia byt s tymto auditom previazane a ich zoznam musi byť pre kazdy audit viditelny (tak ako v GKO2)
+
+Keď sú všetky FINDingy prisluchajuce k auditu v stave CLOSED, mozeme posunut do stavu CLOSED i samotny audit.

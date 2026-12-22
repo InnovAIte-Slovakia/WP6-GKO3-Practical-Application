@@ -1,0 +1,9 @@
+@startuml
+hide circle
+expertLevel : _migrationFiltered : json
+expertLevel : //**code**// : String [512]
+expertLevel : _migration : json
+expertLevel : **name** : String [512]
+expertLevel : disabled : Boolean
+expertLevel : _migrationSla : json
+@enduml

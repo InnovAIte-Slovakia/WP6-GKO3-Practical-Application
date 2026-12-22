@@ -1,0 +1,10 @@
+@startuml
+hide circle
+classType : _migrationFiltered : json
+classType : //**code**// : String [512]
+classType : **module** : String [512]
+classType : _migration : json
+classType : **name** : String [512]
+classType : disabled : Boolean
+classType : _migrationSla : json
+@enduml

@@ -1,0 +1,32 @@
+{
+  "service": "waitReasonTypeService",
+  "flags": {
+    "force": true
+  },
+  "data": [
+    {
+      "code": "CANCEL",
+      "name": "Request for Cancellation in SLA2"
+    },
+    {
+      "code": "CUST",
+      "name": "Customer"
+    },
+    {
+      "code": "SPEC",
+      "name": "Internal Specification"
+    },
+    {
+      "code": "TASK",
+      "name": "Other Task on Project"
+    },
+    {
+      "code": "TEST",
+      "name": "For Testing"
+    },
+    {
+      "code": "TIME",
+      "name": "Time Resource"
+    }
+  ]
+}

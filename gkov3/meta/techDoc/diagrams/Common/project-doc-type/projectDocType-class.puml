@@ -1,0 +1,9 @@
+@startuml
+hide circle
+projectDocType : _migrationFiltered : json
+projectDocType : //**code**// : String [512]
+projectDocType : _migration : json
+projectDocType : **name** : String [512]
+projectDocType : disabled : Boolean
+projectDocType : _migrationSla : json
+@enduml

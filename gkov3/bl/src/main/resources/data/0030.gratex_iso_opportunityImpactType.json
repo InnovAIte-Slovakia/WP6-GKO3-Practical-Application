@@ -1,0 +1,64 @@
+{
+  "service": "opportunityImpactTypeService",
+  "flags": {
+    "force": false
+  },
+  "data":[
+    {
+      "code": "strategic",
+      "name": "Strategic"
+    },
+    {
+      "code": "business",
+      "name": "Business"
+    },
+    {
+      "code": "quality",
+      "name": "Quality"
+    },
+    {
+      "code": "operational",
+      "name": "Operational"
+    },
+    {
+      "code": "hr",
+      "name": "HR"
+    },
+    {
+      "code": "governance",
+      "name": "Governance"
+    },
+    {
+      "code": "management",
+      "name": "Management"
+    },
+    {
+      "code": "reputational",
+      "name": "Reputational"
+    },
+    {
+      "code": "financial",
+      "name": "Financial"
+    },
+    {
+      "code": "technological",
+      "name": "Technological"
+    },
+    {
+      "code": "informationSecurity",
+      "name": "Information security"
+    },
+    {
+      "code": "contractual",
+      "name": "Contractual"
+    },
+    {
+      "code": "compliance",
+      "name": "Compliance"
+    },
+    {
+      "code": "legal",
+      "name": "Legal"
+    }
+  ]
+}

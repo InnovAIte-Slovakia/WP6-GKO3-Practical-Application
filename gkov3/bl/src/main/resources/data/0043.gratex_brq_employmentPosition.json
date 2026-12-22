@@ -1,0 +1,391 @@
+{
+  "service": "employmentPositionService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "accountant",
+      "name": "Accountant"
+    },
+    {
+      "code": "accountDirector",
+      "name": "Account Director"
+    },
+    {
+      "code": "ACCOUNT_MANAGER",
+      "name": "Account Manager"
+    },
+    {
+      "code": "actuary",
+      "name": "Actuary"
+    },
+    {
+      "code": "AI_Analyst",
+      "name": "AI Analyst"
+    },
+    {
+      "code": "AI_Content_Creator",
+      "name": "AI Content Creator"
+    },
+    {
+      "code": "applicationDeveloperPl1Db2",
+      "name": "Application Developer PL1/DB2"
+    },
+    {
+      "code": "asistant",
+      "name": "Asistant"
+    },
+    {
+      "code": "asistantPublicProcurement",
+      "name": "Asistant for Public Procurement"
+    },
+    {
+      "code": "businessAnalystSolutionDesigner",
+      "name": "Business Analyst/Solution Designer"
+    },
+    {
+      "code": "cashier",
+      "name": "Cashier",
+      "disabled" : true
+    },
+    {
+      "code": "consultant",
+      "name": "Consultant"
+    },
+    {
+      "code": "consultantAnalyst",
+      "name": "Consultant/Analyst"
+    },
+    {
+      "code": "consultantSalSup",
+      "name": "Consultant for Sales Support"
+    },
+    {
+      "code": "Data_Analyst",
+      "name": "Data Analyst"
+    },
+    {
+      "code": "dbProgrammer",
+      "name": "DB Programmer"
+    },
+    {
+      "code": "DevOps_Engineer",
+      "name": "DevOps Engineer"
+    },
+    {
+      "code": "directorStrategyDevelopment",
+      "name": "Director of Strategy Development"
+    },
+    {
+      "code": "dNetprogrammer",
+      "name": ".NET Programmer",
+      "disabled" : true
+    },
+    {
+      "code": "documentarist",
+      "name": "Documentarist"
+    },
+    {
+      "code": "documentaristAnalyst",
+      "name": "Documentarist/Analyst"
+    },
+    {
+      "code": "driver",
+      "name": "Driver"
+    },
+    {
+      "code": "expertOfficer",
+      "name": "Expert Officer",
+      "disabled" : true
+    },
+    {
+      "code": "frontEndDeveloper",
+      "name": "Front End Developer"
+    },
+    {
+      "code": "graphicDesigner",
+      "name": "Graphic Designer"
+    },
+    {
+      "code": "Head_of_Sales",
+      "name": "Head of Sales"
+    },
+    {
+      "code": "headOfSla",
+      "name": "Head of SLA"
+    },
+    {
+      "code": "headSecurityService",
+      "name": "Head of Security Service"
+    },
+    {
+      "code": "HRConsultant",
+      "name": "HR Consultant"
+    },
+    {
+      "code": "HRGeneralist",
+      "name": "HR Generalist"
+    },
+    {
+      "code": "HRManager",
+      "name": "HR Manager"
+    },
+    {
+      "code": "HR_SpecPlanControl",
+      "name": "HR Specialist for planning and controlling",
+      "disabled" : true
+    },
+    {
+      "code": "itAnalyst",
+      "name": "IT Analyst"
+    },
+    {
+      "code": "itAnalystInsuranceArea",
+      "name": "IT Analyst for insurance area",
+      "disabled" : true
+    },
+    {
+      "code": "itBusinessSpecialist",
+      "name": "IT Business Specialist",
+      "disabled" : true
+    },
+    {
+      "code": "javaJ2ee Programmer",
+      "name": "Java/J2EE Programmer",
+      "disabled" : true
+    },
+    {
+      "code": "javaProgrammer",
+      "name": "Java Programmer"
+    },
+    {
+      "code": "javaProgrammerforJ2ee",
+      "name": "Java Programmer for J2EE",
+      "disabled" : true
+    },
+    {
+      "code": "javaScriptProgrammer",
+      "name": "Java Script Programmer"
+    },
+    {
+      "code": "javaWebProgrammer",
+      "name": "Java/WEB Programmer",
+      "disabled" : true
+    },
+    {
+      "code": "javProgrammerIntPlatform",
+      "name": "Java programmer with the focus on the integration platform",
+      "disabled" : true
+    },
+    {
+      "code": "JunBusinessAnalyst",
+      "name": "Junior Business Analyst"
+    },
+    {
+      "code": "JUNIOR_ADMINISTRATOR",
+      "name": "Junior Administrator"
+    },
+    {
+      "code": "Junior_AI_Analyst",
+      "name": "Junior AI Analyst"
+    },
+    {
+      "code": "JUNIOR_PROGRAMMER",
+      "name": "Junior Programmer"
+    },
+    {
+      "code": "juniorprojectmanager",
+      "name": "Junior Project Manager"
+    },
+    {
+      "code": "juniorSalesRep",
+      "name": "Junior Sales Representative"
+    },
+    {
+      "code": "KEY_ACCOUNT_MANAGER",
+      "name": "Key Account Manager"
+    },
+    {
+      "code": "LINUXAdministrator",
+      "name": "LINUX Administrator"
+    },
+    {
+      "code": "marketigSpecialist",
+      "name": "Marketig Specialist"
+    },
+    {
+      "code": "marketingCoordinator",
+      "name": "Marketing Coordinator",
+      "disabled" : true
+    },
+    {
+      "code": "marketingManager",
+      "name": "Marketing Manager"
+    },
+    {
+      "code": "microsoftEnviroAdmin",
+      "name": "Microsoft Enviroment Administrator"
+    },
+    {
+      "code": "mobileApplicationDeveloper",
+      "name": "Mobile application Developer",
+      "disabled" : true
+    },
+    {
+      "code": "msDynamicsNAVSalesRep",
+      "name": "Microsoft Dynamics NAV Sales Representative",
+      "disabled" : true
+    },
+    {
+      "code": "navisionProgrammer",
+      "name": "Navision Programmer",
+      "disabled" : true
+    },
+    {
+      "code": "navisionSupport",
+      "name": "Navision Support",
+      "disabled" : true
+    },
+    {
+      "code": "Network_Security_Administrator",
+      "name": "Network Security Administrator"
+    },
+    {
+      "code": "oracleProgrammer",
+      "name": "Oracle Programmer",
+      "disabled" : true
+    },
+    {
+      "code": "PBODirector",
+      "name": "PBO Director",
+      "disabled" : true
+    },
+    {
+      "code": "personalist",
+      "name": "Personalist"
+    },
+    {
+      "code": "plSqlProgrammer",
+      "name": "PL/SQL Programmer"
+    },
+    {
+      "code": "professionalEconomist",
+      "name": "Professional Economist",
+      "disabled" : true
+    },
+    {
+      "code": "programmer",
+      "name": "Programmer"
+    },
+    {
+      "code": "programmerAnalyst",
+      "name": "Programmer/Analyst"
+    },
+    {
+      "code": "projectManager",
+      "name": "Project Manager"
+    },
+    {
+      "code": "QA_Manager",
+      "name": "QA Manager"
+    },
+    {
+      "code": "realshopSalesRep",
+      "name": "Realshop Sales Representative",
+      "disabled" : true
+    },
+    {
+      "code": "salesAdministrationOperation",
+      "name": "Sales Administration Operation"
+    },
+    {
+      "code": "salesDirector",
+      "name": "Sales Director"
+    },
+    {
+      "code": "salesmanager",
+      "name": "Sales Manager"
+    },
+    {
+      "code": "salesmanPublicProcurement",
+      "name": "Salesman for Public Procurement",
+      "disabled" : true
+    },
+    {
+      "code": "SALES_REPRESENTATIVE",
+      "name": "Sales Representative"
+    },
+    {
+      "code": "securityServiceStaffer",
+      "name": "Security Service Staffer"
+    },
+    {
+      "code": "SenBusinessAnalyst",
+      "name": "Senior Business Analyst"
+    },
+    {
+      "code": "seniorAdvisorCEO",
+      "name": "Senior Advisor of CEO"
+    },
+    {
+      "code": "seniorSalesRep",
+      "name": "Senior Sales Representative"
+    },
+    {
+      "code": "serviceDeskOperator",
+      "name": "Service Desk Operator"
+    },
+    {
+      "code": "slaOperator",
+      "name": "SLA Operator",
+      "disabled" : true
+    },
+    {
+      "code": "SpecPubProcurement",
+      "name": "Specialist for Public Procurement"
+    },
+    {
+      "code": "supportDirector",
+      "name": "Support Director",
+      "disabled" : true
+    },
+    {
+      "code": "swArchitect",
+      "name": "SW Architect"
+    },
+    {
+      "code": "system_administrator",
+      "name": "System administrator"
+    },
+    {
+      "code": "tester",
+      "name": "Tester"
+    },
+    {
+      "code": "UIAnalystDeveloper",
+      "name": "User Interface Analyst/Developer"
+    },
+    {
+      "code": "Video_Editor",
+      "name": "Video Editor"
+    },
+    {
+      "code": "warehouseKeeper",
+      "name": "Warehouse Keeper"
+    },
+    {
+      "code": "warehouseManager",
+      "name": "Warehouse Manager"
+    },
+    {
+      "code": "webProgrammer",
+      "name": "WEB Programmer"
+    },
+    {
+      "code": "webProgrammerCss",
+      "name": "WEB Programmer (CSS, HTML)",
+      "disabled" : true
+    }
+  ]
+}

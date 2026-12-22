@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:log4j="http://jakarta.apache.org/log4j/" scan="true">
+
+  <property scope="context" name="appName" value="gko" />
+
+  <condition class="ch.qos.logback.core.boolex.IsPropertyDefinedCondition">
+    <key>log-core</key>
+  </condition>
+  <if>
+    <then>
+      <!-- other than classpath  -->
+      <include resource="logback-core.xml"/>
+    </then>
+    <else>
+      <condition class="ch.qos.logback.core.boolex.IsPropertyDefinedCondition">
+        <key>LOG_DEV</key>
+      </condition>
+      <if>
+        <then>
+          <!-- other than classpath  -->
+          <include resource="logback-dev.xml"/>
+        </then>
+        <else>
+          <!-- for DEV please edit this file  -->
+          <include resource="logback-json.xml"/>
+        </else>
+      </if>
+    </else>
+  </if>
+
+</configuration>

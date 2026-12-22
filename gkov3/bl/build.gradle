@@ -1,0 +1,141 @@
+// Modified by AI Kilo Code 7.8.27-gratex-028, used model gti-litellm/deepseek-v4.1-flash: upgrade Spring Boot plugin version
+buildscript {
+
+    repositories {
+        maven {
+            url('https://repo1.maven.org/maven2/')
+        }
+    }
+
+    dependencies {
+        classpath("org.springframework.boot:spring-boot-gradle-plugin:4.2.1")
+    }
+
+}
+
+apply plugin: 'java'
+apply plugin: 'maven-publish'
+apply plugin: 'groovy'
+
+
+repositories {
+    mavenLocal()
+    maven {
+        url = uri('https://repo.maven.apache.org/maven2/')
+    }
+
+}
+
+
+dependencies {
+
+    implementation('org.springframework.boot:spring-boot-starter-actuator:' + project.bootVersion)
+
+    implementation('org.springframework.boot:spring-boot-starter-jdbc:' + project.bootVersion)
+    implementation("org.postgresql:postgresql:42.7.4")
+    configurations.all {
+        exclude group: 'com.zaxxer', module: 'HikariCP-java7'
+        exclude group: 'com.mchange', module: 'mchange-commons-java'
+        exclude group: 'com.mchange', module: 'c3p0'
+    }
+
+
+
+    implementation project(":openid-security")
+
+
+    implementation project(":telemetry")
+    implementation project(":interfaces")
+    implementation project(":core")
+    implementation project(":core-utils")
+    implementation project(":core-batch")
+    implementation project(":cache")
+    implementation project(":events")
+    implementation project(":mongo-repository")
+    implementation project(":rql")
+    implementation project(":rql-db")
+    implementation project(":gratex-rql-mongo")
+    implementation project(":config")
+    implementation project(":sql-xlsx")
+    implementation project(":http-report")
+    implementation project(":generic-resolver")
+    implementation project(":gratex-rql-parser")
+    implementation project(":http-json")
+    implementation project(":http-json-mongo")
+    implementation project(":http-json-dms")
+    implementation project(":http-client5")
+    implementation project(":core-workflow")
+//    implementation project(":dms-info")
+    implementation project(":dms-fs")
+    implementation project(":mail")
+
+    implementation project(":xlsx-import")
+    implementation project(":core-report")
+    implementation project(':gko-common')
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test:' + project.bootVersion
+
+    implementation 'com.zaxxer:HikariCP:5.1.0'
+
+    implementation 'net.logstash.logback:logstash-logback-encoder:' + project.logstashLogbackEncoder
+
+    test {
+        systemProperty 'mongo.client.uri', System.getProperty('mongo.client.uri')
+        systemProperty 'import.root', System.getProperty('import.root')
+        systemProperty 'application.techdoc', System.getProperty('application.techdoc')
+        useJUnitPlatform()
+    }
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test:' + project.bootVersion
+    testImplementation project(":core-test")
+
+    testImplementation "com.approvaltests:approvaltests:26.1.0"
+
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.2'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.2'
+    testImplementation 'org.junit.platform:junit-platform-launcher:1.10.2'
+    testImplementation 'org.apache.ivy:ivy:2.5.1'
+}
+
+group = 'com.gratex'
+version = '0.0.1-SNAPSHOT'
+
+// java.sourceCompatibility = JavaVersion.VERSION_11
+
+def buildTag=null
+def buildRevision=null
+def buildNumber=1
+def organizationName=''
+def projectGroup=''
+
+apply plugin: 'org.springframework.boot'
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+// reproducible builds
+tasks.withType(AbstractArchiveTask) {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+jar {
+    enabled = false
+}
+
+
+/*
+ * for now, build number and revision are not used,
+ * it is causing problems with reproducible builds
+ */
+bootJar {
+    archiveFileName = 'gko-0.0.1-SNAPSHOT.jar'
+    manifest {
+        attributes(
+            'Project-Name': project.name,
+            'Implementation-Vendor': organizationName,
+            'Implementation-Title': projectGroup
+        )
+    }
+}

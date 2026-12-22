@@ -1,0 +1,23 @@
+@startuml
+hide circle
+notificationOverride : setSubject() : initRule 
+notificationOverride : generateId() : initRule 
+notificationOverride : enforceSubject() : saveRule 
+notificationOverride : releaseNotificationOverrides() : saveRule 
+notificationOverride : delivery : String [512]
+notificationOverride : excludeAuthor : Boolean
+notificationOverride : //**code**// : String [512]
+notificationOverride : removeTransitions : Array<string>
+notificationOverride : //subject// : String<Ref<gkoUserInfo>> [512]
+notificationOverride::subject --> gkoUserInfo::code
+notificationOverride : profile : String [512]
+notificationOverride : project : String [512]
+notificationOverride : removeFields : Array<string>
+notificationOverride : **subjectType** : String [512]
+notificationOverride : **profileType** : String [512]
+notificationOverride : **name** : String [512]
+notificationOverride : includeSubProjects : Boolean
+notificationOverride : profileMajor : Int
+notificationOverride : removeStates : Array<string>
+notificationOverride : muted : Boolean
+@enduml

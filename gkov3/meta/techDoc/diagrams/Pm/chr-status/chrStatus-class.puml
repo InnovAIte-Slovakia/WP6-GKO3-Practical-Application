@@ -1,0 +1,9 @@
+@startuml
+hide circle
+chrStatus : _migrationFiltered : json
+chrStatus : //**code**// : String [512]
+chrStatus : _migration : json
+chrStatus : **name** : String [512]
+chrStatus : disabled : Boolean
+chrStatus : _migrationSla : json
+@enduml

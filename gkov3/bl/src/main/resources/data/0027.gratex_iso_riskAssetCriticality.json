@@ -1,0 +1,24 @@
+{
+  "service": "riskAssetCriticalityService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "critical",
+      "name": "CRITICAL"
+    },
+    {
+      "code": "high",
+      "name": "HIGH"
+    },
+    {
+      "code": "medium",
+      "name": "MEDIUM"
+    },
+    {
+      "code": "low",
+      "name": "LOW"
+    }
+  ]
+}

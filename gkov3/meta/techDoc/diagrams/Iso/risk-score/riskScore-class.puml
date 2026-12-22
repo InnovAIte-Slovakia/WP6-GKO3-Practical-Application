@@ -1,0 +1,14 @@
+@startuml
+hide circle
+riskScore : riskProbability : String<Ref<riskProbabilityScore>> [512]
+riskScore::riskProbability --> riskProbabilityScore::code
+riskScore : _migrationFiltered : json
+riskScore : //**code**// : String [512]
+riskScore : _migrationSla : json
+riskScore : _migration : json
+riskScore : **name** : String [512]
+riskScore : riskImpact : String<Ref<riskImpactScore>> [512]
+riskScore::riskImpact --> riskImpactScore::code
+riskScore : disabled : Boolean
+riskScore : value : Int
+@enduml

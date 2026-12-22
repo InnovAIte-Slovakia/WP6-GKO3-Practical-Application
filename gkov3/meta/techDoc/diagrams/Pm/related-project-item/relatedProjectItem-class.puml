@@ -1,0 +1,9 @@
+@startuml
+hide circle
+relatedProjectItem : **relatedItemId** : Long
+relatedProjectItem : name : String [512]
+relatedProjectItem : **projectItem2** : String<Ref<projectItem>> [512]
+relatedProjectItem::projectItem2 --> projectItem::code
+relatedProjectItem : **projectItem1** : String<Ref<projectItem>> [512]
+relatedProjectItem::projectItem1 --> projectItem::code
+@enduml

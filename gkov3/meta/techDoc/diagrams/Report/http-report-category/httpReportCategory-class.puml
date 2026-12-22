@@ -1,0 +1,5 @@
+@startuml
+hide circle
+httpReportCategory : //**code**// : String [512]
+httpReportCategory : **name** : String [512]
+@enduml

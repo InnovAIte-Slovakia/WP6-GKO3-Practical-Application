@@ -1,0 +1,29 @@
+stateDiagram-v2
+[*] --> initial: start | write -deny
+canceled --> inProgress: restartWork
+canceled --> canceled: update | write @projectMember,SS_PMO,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+approved --> inProgress: restartWork
+approved --> approved: update | write @projectMember,SS_PMO,@projectAdmin,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+inProgress --> canceled: cancel
+inProgress --> waiting: wait
+inProgress --> testing: forTesting
+inProgress --> inProgress: update | write @projectAdmin,SS_PMO,@approver,@analyst,@projectApprover,@projectMember,@solver,@tester,@slaRequestTask,-deny,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+inProgress --> completed: complete | Set Completed
+inProgress --> initial: backToInitial
+waiting --> canceled: cancel
+waiting --> inProgress: backToWork | Set Default Solver | Clear Waiting For
+waiting --> waiting: update | write @projectAdmin,SS_PMO,@approver,@analyst,@projectApprover,@projectMember,@solver,@tester,@slaRequestTask,-deny,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+initial --> canceled: cancel
+initial --> waiting: wait
+initial --> inProgress: startWork | Set Default Solver
+initial --> initial: update | write @projectAdmin,SS_PMO,@approver,@analyst,@projectApprover,@projectMember,@solver,@tester,@slaRequestTask,-deny,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+initial --> completed: complete | Set Completed
+testing --> canceled: cancel
+testing --> inProgress: backToWork
+testing --> testing: update | write -deny,@projectAdmin,SS_PMO,@approver,@analyst,@projectApprover,@projectMember,@solver,@tester,@slaRequestTask,FIN_PPCGHEAD,FIN_PRJCONTROLLING
+testing --> completed: complete | Set Completed
+completed --> canceled: cancel
+completed --> testing: forTesting
+completed --> inProgress: backToWork
+completed --> approved: approve | syncSlaItem
+completed --> completed: update | write -deny,@projectAdmin,SS_PMO,@approver,@analyst,@projectApprover,@projectMember,@solver,@tester,@slaRequestTask,FIN_PPCGHEAD,FIN_PRJCONTROLLING

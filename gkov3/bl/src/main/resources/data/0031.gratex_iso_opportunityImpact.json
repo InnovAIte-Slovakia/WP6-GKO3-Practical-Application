@@ -1,0 +1,147 @@
+{
+  "service": "opportunityImpactService",
+  "flags": {
+    "force": false
+  },
+  "data":[
+    {
+      "code": "IMPO001",
+      "name": "Získanie obchodných príležitostí" ,
+      "types": ["strategic", "business"]
+    },
+    {
+      "code": "IMPO002",
+      "name": "Zvýšenie kvality poskytovanej služby",
+      "types": ["quality"]
+    },
+    {
+      "code": "IMPO003",
+      "name": "Zvýšenie produktivity",
+      "types": ["operational"]
+    },
+    {
+      "code": "IMPO004",
+      "name": "Spokojnosť pracovníkov",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO005",
+      "name": "Zvýšená kvalitatívna úroveň pracovníkov",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO006",
+      "name": "Vyššia miera zastupiteľnosti",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO007",
+      "name": "Transparentnosť",
+      "types": ["governance", "management"]
+    },
+    {
+      "code": "IMPO008",
+      "name": "Dôvera u obchodných partnerov a verejnosti",
+      "types": ["reputational"]
+    },
+    {
+      "code": "IMPO009",
+      "name": "Zlepšenie reputácie a zvýšenie konkurencieschopnosti",
+      "types": ["strategic", "reputational"]
+    },
+    {
+      "code": "IMPO010",
+      "name": "Zvýšenie tržieb",
+      "types": ["financial"]
+    },
+    {
+      "code": "IMPO011",
+      "name": "Diverzifikácia zdrojov príjmov",
+      "types": ["strategic", "financial"]
+    },
+    {
+      "code": "IMPO012",
+      "name": "Zníženie prevádzkových nákladov",
+      "types": ["operational", "financial"]
+    },
+    {
+      "code": "IMPO013",
+      "name": "Posilnenie trhovej pozície",
+      "types": ["strategic", "business"]
+    },
+    {
+      "code": "IMPO014",
+      "name": "Vstup na nové trhy",
+      "types": ["strategic", "business"]
+    },
+    {
+      "code": "IMPO015",
+      "name": "Rozšírenie portfólia služieb",
+      "types": ["strategic", "business"]
+    },
+    {
+      "code": "IMPO016",
+      "name": "Budovanie dlhodobej konkurenčnej výhody",
+      "types": ["strategic", "business"]
+    },
+    {
+      "code": "IMPO017",
+      "name": "Zvýšenie technologickej nezávislosti",
+      "types": ["technological"]
+    },
+    {
+      "code": "IMPO018",
+      "name": "Zníženie chybovosti",
+      "types": ["quality", "operational"]
+    },
+    {
+      "code": "IMPO019",
+      "name": "Lepšia škálovateľnosť riešení",
+      "types": ["technological"]
+    },
+    {
+      "code": "IMPO020",
+      "name": "Vyššia miera automatizácie",
+      "types": ["technological"]
+    },
+    {
+      "code": "IMPO021",
+      "name": "Zlepšenie kybernetickej bezpečnosti",
+      "types": ["informationSecurity"]
+    },
+    {
+      "code": "IMPO022",
+      "name": "Zníženie fluktuácie",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO023",
+      "name": "Rast odborných kompetencií",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO024",
+      "name": "Posilnenie firemnej kultúry",
+      "types": ["hr"]
+    },
+    {
+      "code": "IMPO025",
+      "name": "Dlhodobé kontrakty",
+      "types": ["contractual", "business"]
+    },
+    {
+      "code": "IMPO026",
+      "name": "Zníženie regulačnej neistoty",
+      "types": ["compliance", "legal"]
+    },
+    {
+      "code": "IMPO027",
+      "name": "Vyššia dôveryhodnosť vo verejnom sektore",
+      "types": ["strategic", "reputational"]
+    },
+    { "code": "IMPO028",
+      "name": "Nové produkty",
+      "types": ["strategic", "business"]
+    }
+  ]
+}

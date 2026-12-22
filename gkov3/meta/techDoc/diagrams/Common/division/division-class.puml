@@ -1,0 +1,11 @@
+@startuml
+hide circle
+division : _migrationFiltered : json
+division : **code** : String [512]
+division : _migration : json
+division : **name** : String [512]
+division : approvers : Array<String<Ref<gkoUserInfo>>>
+division::approvers --> gkoUserInfo::code
+division : disabled : Boolean
+division : _migrationSla : json
+@enduml

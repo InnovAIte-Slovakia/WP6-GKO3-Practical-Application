@@ -1,0 +1,49 @@
+{
+  "service": "currencyEnumService",
+  "flags": {
+    "force": false
+  },
+  "data": [
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "sign": "€",
+      "signPosition": "AFTER_AMOUNT",
+      "decimalPoint": ",",
+      "scale": 2
+    },
+    {
+      "code": "AUD",
+      "name": "Australian Dollar",
+      "sign": "$",
+      "signPosition": "BEFORE_AMOUNT",
+      "decimalPoint": ".",
+      "scale": 2,
+      "isDefault": true
+    },
+    {
+      "code": "USD",
+      "name": "United States Dollar",
+      "sign": "$",
+      "signPosition": "BEFORE_AMOUNT",
+      "decimalPoint": ".",
+      "scale": 2
+    },
+    {
+      "code": "CZK",
+      "name": "Czech Crown",
+      "sign": "CZK",
+      "signPosition": "AFTER_AMOUNT",
+      "decimalPoint": ".",
+      "scale": 2
+    },
+    {
+      "code": "GBP",
+      "name": "Great Britain Pound",
+      "sign": "£",
+      "signPosition": "BEFORE_AMOUNT",
+      "decimalPoint": ".",
+      "scale": 2
+    }
+  ]
+}

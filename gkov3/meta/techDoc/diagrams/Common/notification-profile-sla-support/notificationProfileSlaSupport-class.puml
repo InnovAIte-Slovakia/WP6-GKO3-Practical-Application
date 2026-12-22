@@ -1,0 +1,15 @@
+@startuml
+hide circle
+notificationProfileSlaSupport : generateId() : initRule 
+notificationProfileSlaSupport : releaseNotificationProfiles() : saveRule 
+notificationProfileSlaSupport : excludeAuthor : Boolean
+notificationProfileSlaSupport : //**code**// : String [512]
+notificationProfileSlaSupport : notifyOnSuccess : Boolean
+notificationProfileSlaSupport : transitions : Array<string>
+notificationProfileSlaSupport : states : Array<string>
+notificationProfileSlaSupport : notifyOnFailure : Boolean
+notificationProfileSlaSupport : recipients : Array<string>
+notificationProfileSlaSupport : **name** : String [512]
+notificationProfileSlaSupport : disabled : Boolean
+notificationProfileSlaSupport : fields : Array<string>
+@enduml

@@ -1,0 +1,9 @@
+stateDiagram-v2
+[*] --> initial: start
+approved --> approved: update
+approved --> editioned: edition
+expired --> expired: update
+initial --> approved: approve
+initial --> initial: update
+editioned --> expired: expire
+editioned --> editioned: update

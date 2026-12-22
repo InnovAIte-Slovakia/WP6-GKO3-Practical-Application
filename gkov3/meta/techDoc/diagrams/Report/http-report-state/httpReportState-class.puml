@@ -1,0 +1,58 @@
+@startuml
+hide circle
+httpReportState : initEntity() : initRule 
+httpReportState : reportProgress() : readRule 
+httpReportState : cleanupFiles() : deleteRule 
+httpReportState : server : String [512]
+httpReportState : //**code**// : String [512]
+httpReportState : //workflow// : workflow
+httpReportState "0" *-- "1" workflow
+hide circle
+workflow : action : String<Ref<>> [512]
+workflow::action --> ::code
+workflow : //**state**// : String<Ref<>> [512]
+workflow::state --> ::code
+workflow : //**workflowId**// : String [512]
+httpReportState : **categorization** : categorization
+httpReportState "0" *-- "1" categorization
+hide circle
+categorization : **report** : String<Ref<>> [512]
+categorization::report --> ::code
+categorization : categories : Array<String<Ref<httpReportCategory>>>
+categorization::categories --> httpReportCategory::code
+httpReportState : reportRequestParameters : Object
+httpReportState : displayRequestParameters : Object
+httpReportState : reportOutput : reportOutput
+httpReportState "0" *-- "1" reportOutput
+hide circle
+reportOutput : **fileName** : String [512]
+reportOutput : **dms** : dms
+reportOutput "0" *-- "1" dms
+hide circle
+dms : **dmsId** : String [512]
+dms : //**fileName**// : String [100]
+dms : renameFileName : String [100]
+dms : //fileSize// : Long
+dms : //created// : created
+dms "0" *-- "1" created
+hide circle
+created : **date** : Datetime
+created : user : String [512]
+dms : //thumbnailContentType// : String [512]
+dms : //**contentType**// : String [512]
+dms : //**dmsUrl**// : String [512]
+httpReportState : dates : dates
+httpReportState "0" *-- "1" dates
+hide circle
+dates : processingStart : Datetime
+dates : processedOn : Datetime
+dates : processingFinish : Datetime
+dates : processingDuration : Duration
+httpReportState : requestName : String [512]
+httpReportState : followUp : followUp
+httpReportState "0" *-- "1" followUp
+hide circle
+followUp : reportRequestParameters : Object
+followUp : displayRequestParameters : Object
+httpReportState : //progress// : Long
+@enduml

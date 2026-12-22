@@ -1,0 +1,15 @@
+@startuml
+hide circle
+notificationProfileSlaChr : generateId() : initRule 
+notificationProfileSlaChr : releaseNotificationProfiles() : saveRule 
+notificationProfileSlaChr : excludeAuthor : Boolean
+notificationProfileSlaChr : //**code**// : String [512]
+notificationProfileSlaChr : notifyOnSuccess : Boolean
+notificationProfileSlaChr : transitions : Array<string>
+notificationProfileSlaChr : states : Array<string>
+notificationProfileSlaChr : notifyOnFailure : Boolean
+notificationProfileSlaChr : recipients : Array<string>
+notificationProfileSlaChr : **name** : String [512]
+notificationProfileSlaChr : disabled : Boolean
+notificationProfileSlaChr : fields : Array<string>
+@enduml
